@@ -10,10 +10,10 @@
 
 | 下載 · Download · ดาวน์โหลด | 平台 · Platform | 開啟 · Open |
 |---|---|---|
-| [App 0.4.3 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.3/Stillwater-0.4.3-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
-| [App 0.4.3 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.3/Stillwater-0.4.3-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
-| [App 0.4.3 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.3/Stillwater-0.4.3-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
-| [Mod 1.3.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.3/Stillwater-1.3.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
+| [App 0.4.4 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.4/Stillwater-0.4.4-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
+| [App 0.4.4 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.4/Stillwater-0.4.4-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
+| [App 0.4.4 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.4/Stillwater-0.4.4-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
+| [Mod 1.3.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.4/Stillwater-1.3.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 
 ## 繁體中文
 
@@ -41,7 +41,8 @@ App 在你的電腦上連接伺服器，透過本機瀏覽器面板操作。可�
 
 ### 更新
 
-- **App 0.4.1 或以上**　開啟面板會自動檢查。先中斷遊戲連線，保持登入，按「立即更新」。更新會驗證簽署，保留當次登入和釣點。
+- **由 0.4.1 至 0.4.3 升級**　「立即更新」變灰時，按「返回」→「中斷連線」（或「取消重連」）→「更新」→「立即更新」。暫停釣魚仍然在線，不用登出。
+- **App 0.4.4 或以上**　開啟面板會自動檢查。釣魚中或暫停時可按「中斷連線並更新」。驗證更新包後才會中斷遊戲，保留登入及釣點。完成後按「連線並開始釣魚」。
 - **App 0.4.0 顯示「暫時無法檢查更新」**　展開「更新 → GitHub 更新來源」，填入 `AnsonHui6040/Stillwater`，按「儲存並檢查 → 立即更新」。
 - **App 0.3.0**　從[下載頁](https://github.com/AnsonHui6040/Stillwater/releases/latest)取得一次 `.swupdate`，在「更新 → 選擇更新包」安裝。首次安裝或使用 0.2.0，請下載完整 ZIP。
 - **Mod**　須另外更換 JAR。App 更新不會修改遊戲的 `mods` 資料夾。
@@ -68,7 +69,9 @@ Use Minecraft Java 26.4, Java 25+, Fabric Loader 0.20.1+ and Fabric API 0.169.3+
 
 ### Updates
 
-App 0.4.1+ checks on startup. Disconnect from the game, stay signed in and select **Update now**. Signed updates preserve the current session and fishing spots. Signing in again is necessary after quitting or when the session expires.
+If **Update now** is grey on 0.4.1–0.4.3, select **Back → Disconnect** (or **Cancel retry**), then **Update → Update now**. Pausing keeps you connected. Stay signed in.
+
+App 0.4.4+ checks on startup. While online or paused, select **Disconnect and update**. The app verifies the download before disconnecting, keeps your sign-in and fishing spots, and waits for you to select **Connect & fish**. A full quit or expired session requires a new sign-in.
 
 On 0.4.0, open **Update → GitHub update source**, enter `AnsonHui6040/Stillwater` and select **Save and check → Update now**. On 0.3.0, select the release's `.swupdate` once in **Update**. New installs and 0.2.0 require the full ZIP. Update the mod separately by replacing its JAR.
 
@@ -94,7 +97,9 @@ On 0.4.0, open **Update → GitHub update source**, enter `AnsonHui6040/Stillwat
 
 ### การอัปเดต
 
-แอปตั้งแต่ 0.4.1 ตรวจหารุ่นใหม่เมื่อเปิด ตัดการเชื่อมต่อจากเกมโดยไม่ออกจากบัญชี แล้วเลือก **อัปเดตทันที** โปรแกรมจะตรวจลายเซ็นและเก็บสถานะการเข้าสู่ระบบกับจุดตกปลาไว้ หากปิดโปรแกรมหรือเซสชันหมดอายุต้องลงชื่อเข้าใช้ใหม่
+หากปุ่มอัปเดตในรุ่น 0.4.1–0.4.3 เป็นสีเทา ให้กลับไปเลือก **ตัดการเชื่อมต่อ** หรือยกเลิกการเชื่อมต่อใหม่ แล้วเลือก **อัปเดต → อัปเดตทันที** การพักตกปลายังคงเชื่อมต่ออยู่ ไม่ต้องออกจากบัญชี
+
+ตั้งแต่ 0.4.4 เลือก **ตัดการเชื่อมต่อและอัปเดต** ได้ขณะตกปลาหรือพัก โปรแกรมจะตรวจสอบไฟล์ก่อนตัดการเชื่อมต่อ และเก็บสถานะการเข้าสู่ระบบกับจุดตกปลาไว้ เมื่ออัปเดตเสร็จให้เชื่อมต่อเพื่อตกปลาอีกครั้ง หากปิดโปรแกรมหรือเซสชันหมดอายุต้องลงชื่อเข้าใช้ใหม่
 
 รุ่น 0.4.0 เลือก **อัปเดต → แหล่งอัปเดต GitHub** กรอก `AnsonHui6040/Stillwater` แล้วเลือก **บันทึกและตรวจสอบ → อัปเดตทันที** รุ่น 0.3.0 เลือกไฟล์ `.swupdate` ในเมนูอัปเดตครั้งเดียว ติดตั้งครั้งแรกหรือใช้รุ่น 0.2.0 ให้ดาวน์โหลด ZIP แบบเต็ม อัปเดตม็อดแยกโดยเปลี่ยนไฟล์ JAR
 

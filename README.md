@@ -1,14 +1,10 @@
 # Stillwater · Minecraft Java 26.4
 
-**[下載最新版 · Download · ดาวน์โหลด](https://github.com/AnsonHui6040/Stillwater/releases/latest)**　｜　[繁體中文](#繁體中文)　·　[English](#english)　·　[ภาษาไทย](#ภาษาไทย)
+**[下載最新版](https://github.com/AnsonHui6040/Stillwater/releases/latest)**　｜　[繁體中文](README.md)　·　[English](README.en.md)　·　[ภาษาไทย](README.th.md)
 
 **Stillwater 是 Minecraft Java 版的自動釣魚工具。** 想關掉遊戲視窗繼續釣魚，選獨立 App。想在遊戲中釣魚、整理漁獲或用砂輪批量除魔，選 Fabric Mod。兩款可以分開使用。
 
-**Auto-fishing for Minecraft Java.** Choose the standalone app to fish with Minecraft closed, or the Fabric mod for in-game fishing, chest sorting and batch disenchanting.
-
-**เครื่องมือตกปลาอัตโนมัติสำหรับ Minecraft Java** เลือกแอปแยกเพื่อตกปลาโดยไม่ต้องเปิดเกม หรือเลือกม็อด Fabric เพื่อตกปลา จัดหีบ และลบมนตร์หลายชิ้นในเกม
-
-| 下載 · Download · ดาวน์โหลด | 平台 · Platform | 開啟 · Open |
+| 下載 | 平台 | 開啟 |
 |---|---|---|
 | [App 0.4.4 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.4/Stillwater-0.4.4-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
 | [App 0.4.4 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.4/Stillwater-0.4.4-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
@@ -47,62 +43,6 @@ App 在你的電腦上連接伺服器，透過本機瀏覽器面板操作。可�
 - **App 0.3.0**　從[下載頁](https://github.com/AnsonHui6040/Stillwater/releases/latest)取得一次 `.swupdate`，在「更新 → 選擇更新包」安裝。首次安裝或使用 0.2.0，請下載完整 ZIP。
 - **Mod**　須另外更換 JAR。App 更新不會修改遊戲的 `mods` 資料夾。
 
-## English
-
-No GitHub sign-in is needed to download. Use your own Minecraft Java account and **only play on servers that allow automated fishing**. Bedrock Edition is unsupported.
-
-### Standalone app
-
-1. Join the server in Minecraft, stand somewhere safe facing water, put a rod with more than 5 durability and bread in the hotbar, leave inventory space, then disconnect.
-2. Extract the **entire ZIP** and open the launcher listed above. Keep the computer awake and online. Minecraft can stay closed.
-3. Enter your usual server address in the local browser panel. Choose **Sign in & fish** and authorize your own account on Microsoft's sign-in page. The `prismarine-auth` device flow may show Nintendo Switch during sign-in. Never share the device code, panel URL or `.stillwater` folder.
-4. The app casts, reels in, eats and switches to spare rods. You can set reconnect attempts and save your aim. Saving a spot does not teleport you. Check your collection setup first, as fishing continues with a full inventory.
-5. Closing the browser tab keeps the app running. Select **Disconnect** before joining in Minecraft with the same account, or **Quit** to exit completely.
-
-### In-game Fabric mod
-
-Use Minecraft Java 26.4, Java 25+, Fabric Loader 0.20.1+ and Fabric API 0.169.3+ for 26.4. Close the game, remove any older Stillwater or `batch-grindstone` JAR, put the new JAR in the instance's `mods` folder and launch Fabric. Keep Fabric API installed.
-
-- Right-click to cast and start. Reel in manually to stop. Default keys are `J` for fishing and `K` for auto-eat.
-- Open a chest to take enchanted gear, sort catches or store items by category. Matching items you already carry may also be deposited.
-- Preview gear at an empty grindstone. Click gold outlines to exclude items. **Confirming permanently removes non-curse enchantments.** Stay nearby to collect XP.
-
-### Updates
-
-If **Update now** is grey on 0.4.1–0.4.3, select **Back → Disconnect** (or **Cancel retry**), then **Update → Update now**. Pausing keeps you connected. Stay signed in.
-
-App 0.4.4+ checks on startup. While online or paused, select **Disconnect and update**. The app verifies the download before disconnecting, keeps your sign-in and fishing spots, and waits for you to select **Connect & fish**. A full quit or expired session requires a new sign-in.
-
-On 0.4.0, open **Update → GitHub update source**, enter `AnsonHui6040/Stillwater` and select **Save and check → Update now**. On 0.3.0, select the release's `.swupdate` once in **Update**. New installs and 0.2.0 require the full ZIP. Update the mod separately by replacing its JAR.
-
-## ภาษาไทย
-
-ดาวน์โหลดได้โดยไม่ต้องลงชื่อเข้าใช้ GitHub ใช้บัญชี Minecraft Java ของตัวเองและ **ใช้เฉพาะเซิร์ฟเวอร์ที่อนุญาตให้ตกปลาอัตโนมัติ** ไม่รองรับ Bedrock Edition
-
-### แอปแยก
-
-1. เข้าเซิร์ฟเวอร์ใน Minecraft ยืนในจุดปลอดภัยหันหน้าไปทางน้ำ ใส่เบ็ดที่มีความทนทานเหลือมากกว่า 5 และขนมปังในแถบลัด เว้นที่ในกระเป๋าแล้วออกจากเซิร์ฟเวอร์
-2. แตกไฟล์ ZIP ทั้งหมดแล้วเปิดไฟล์ตามตารางด้านบน ปิดเกมได้ แต่ต้องเปิดคอมพิวเตอร์ไว้ เชื่อมต่ออินเทอร์เน็ต และไม่ให้เครื่องเข้าสู่โหมดสลีป
-3. ใส่ที่อยู่เซิร์ฟเวอร์ในแผงควบคุมบนเบราว์เซอร์ เลือก **เข้าสู่ระบบและตกปลา** แล้วยืนยันบัญชีของคุณบนหน้าลงชื่อเข้าใช้ของ Microsoft หน้าลงชื่อเข้าใช้อาจแสดงชื่อ Nintendo Switch เนื่องจากแอปใช้ขั้นตอนการเข้าสู่ระบบของ `prismarine-auth` อย่าแชร์รหัส ลิงก์แผงควบคุม หรือโฟลเดอร์ `.stillwater`
-4. แอปจะเหวี่ยงเบ็ด ดึงเบ็ด กินอาหาร และเปลี่ยนไปใช้เบ็ดสำรอง ตั้งจำนวนครั้งที่จะเชื่อมต่อใหม่และบันทึกทิศทางได้ การบันทึกจุดจะไม่ย้ายตัวละคร แอปยังตกปลาต่อเมื่อกระเป๋าเต็ม
-5. ปิดแท็บแล้วแอปยังทำงานอยู่ เลือก **ตัดการเชื่อมต่อ** ก่อนเข้าเกมด้วยบัญชีเดิม หรือ **ปิดโปรแกรม** เพื่อออกทั้งหมด
-
-### ม็อด Fabric ในเกม
-
-ใช้ Minecraft Java 26.4, Java 25 ขึ้นไป, Fabric Loader 0.20.1 ขึ้นไป และ Fabric API 0.169.3 ขึ้นไปสำหรับ 26.4 ปิดเกม นำไฟล์ Stillwater หรือ `batch-grindstone` รุ่นเก่าออก ใส่ JAR ใหม่ในโฟลเดอร์ `mods` ของเกม เก็บ Fabric API ไว้แล้วเปิดเกมผ่าน Fabric
-
-- คลิกขวาเพื่อเหวี่ยงเบ็ดและเริ่มตกปลา ดึงเบ็ดเองเพื่อหยุด กด `J` เพื่อสลับการตกปลาอัตโนมัติ หรือ `K` เพื่อสลับการกินอาหารอัตโนมัติ
-- เปิดหีบเพื่อเก็บอุปกรณ์ที่มีมนตร์ จัดของที่ตกได้ หรือฝากของตามหมวดหมู่ ของเดิมในกระเป๋าที่ตรงหมวดอาจถูกฝากด้วย
-- ตรวจรายการที่หินลับมีดก่อนยืนยัน คลิกกรอบสีทองเพื่อเอาของที่ต้องการเก็บออกจากรายการ **เมื่อยืนยันแล้ว มนตร์ที่ไม่ใช่คำสาปจะถูกลบถาวร** อยู่ใกล้ ๆ เพื่อรับค่าประสบการณ์
-
-### การอัปเดต
-
-หากปุ่มอัปเดตในรุ่น 0.4.1–0.4.3 เป็นสีเทา ให้กลับไปเลือก **ตัดการเชื่อมต่อ** หรือยกเลิกการเชื่อมต่อใหม่ แล้วเลือก **อัปเดต → อัปเดตทันที** การพักตกปลายังคงเชื่อมต่ออยู่ ไม่ต้องออกจากบัญชี
-
-ตั้งแต่ 0.4.4 เลือก **ตัดการเชื่อมต่อและอัปเดต** ได้ขณะตกปลาหรือพัก โปรแกรมจะตรวจสอบไฟล์ก่อนตัดการเชื่อมต่อ และเก็บสถานะการเข้าสู่ระบบกับจุดตกปลาไว้ เมื่ออัปเดตเสร็จให้เชื่อมต่อเพื่อตกปลาอีกครั้ง หากปิดโปรแกรมหรือเซสชันหมดอายุต้องลงชื่อเข้าใช้ใหม่
-
-รุ่น 0.4.0 เลือก **อัปเดต → แหล่งอัปเดต GitHub** กรอก `AnsonHui6040/Stillwater` แล้วเลือก **บันทึกและตรวจสอบ → อัปเดตทันที** รุ่น 0.3.0 เลือกไฟล์ `.swupdate` ในเมนูอัปเดตครั้งเดียว ติดตั้งครั้งแรกหรือใช้รุ่น 0.2.0 ให้ดาวน์โหลด ZIP แบบเต็ม อัปเดตม็อดแยกโดยเปลี่ยนไฟล์ JAR
-
 ---
 
-非官方工具，與 Mojang 或 Microsoft 無關。 · Unofficial community tool, unaffiliated with Mojang or Microsoft. · เครื่องมือจากชุมชนที่ไม่เกี่ยวข้องกับ Mojang หรือ Microsoft
+非官方工具，與 Mojang 或 Microsoft 無關。

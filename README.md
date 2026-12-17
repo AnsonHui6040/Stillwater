@@ -1,6 +1,6 @@
 # Stillwater · Minecraft Java 26.4
 
-**[下載最新版 · Download · ดาวน์โหลด](https://github.com/AnsonHui6040/Stillwater-Updates/releases/latest)**　｜　[繁體中文](#繁體中文)　·　[English](#english)　·　[ภาษาไทย](#ภาษาไทย)
+**[下載最新版 · Download · ดาวน์โหลด](https://github.com/AnsonHui6040/Stillwater/releases/latest)**　｜　[繁體中文](#繁體中文)　·　[English](#english)　·　[ภาษาไทย](#ภาษาไทย)
 
 **Stillwater 是 Minecraft Java 版的自動釣魚工具。** 想關掉遊戲視窗繼續釣魚，選獨立 App。想在遊戲中釣魚、整理漁獲或用砂輪批量除魔，選 Fabric Mod。兩款可以分開使用。
 
@@ -10,10 +10,10 @@
 
 | 下載 · Download · ดาวน์โหลด | 平台 · Platform | 開啟 · Open |
 |---|---|---|
-| [App 0.4.2 · ZIP](https://github.com/AnsonHui6040/Stillwater-Updates/releases/download/v0.4.2/Stillwater-0.4.2-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
-| [App 0.4.2 · ZIP](https://github.com/AnsonHui6040/Stillwater-Updates/releases/download/v0.4.2/Stillwater-0.4.2-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
-| [App 0.4.2 · ZIP](https://github.com/AnsonHui6040/Stillwater-Updates/releases/download/v0.4.2/Stillwater-0.4.2-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
-| [Mod 1.3.0 · JAR](https://github.com/AnsonHui6040/Stillwater-Updates/releases/download/v0.4.2/Stillwater-1.3.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
+| [App 0.4.3 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.3/Stillwater-0.4.3-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
+| [App 0.4.3 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.3/Stillwater-0.4.3-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
+| [App 0.4.3 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.3/Stillwater-0.4.3-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
+| [Mod 1.3.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.3/Stillwater-1.3.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 
 ## 繁體中文
 
@@ -42,8 +42,8 @@ App 在你的電腦上連接伺服器，透過本機瀏覽器面板操作。可�
 ### 更新
 
 - **App 0.4.1 或以上**　開啟面板會自動檢查。先中斷遊戲連線，保持登入，按「立即更新」。更新會驗證簽署，保留當次登入和釣點。
-- **App 0.4.0 顯示「暫時無法檢查更新」**　展開「更新 → GitHub 更新來源」，填入 `AnsonHui6040/Stillwater-Updates`，按「儲存並檢查 → 立即更新」。
-- **App 0.3.0**　從[下載頁](https://github.com/AnsonHui6040/Stillwater-Updates/releases/latest)取得一次 `.swupdate`，在「更新 → 選擇更新包」安裝。首次安裝或使用 0.2.0，請下載完整 ZIP。
+- **App 0.4.0 顯示「暫時無法檢查更新」**　展開「更新 → GitHub 更新來源」，填入 `AnsonHui6040/Stillwater`，按「儲存並檢查 → 立即更新」。
+- **App 0.3.0**　從[下載頁](https://github.com/AnsonHui6040/Stillwater/releases/latest)取得一次 `.swupdate`，在「更新 → 選擇更新包」安裝。首次安裝或使用 0.2.0，請下載完整 ZIP。
 - **Mod**　須另外更換 JAR。App 更新不會修改遊戲的 `mods` 資料夾。
 
 ## English
@@ -70,7 +70,7 @@ Use Minecraft Java 26.4, Java 25+, Fabric Loader 0.20.1+ and Fabric API 0.169.3+
 
 App 0.4.1+ checks on startup. Disconnect from the game, stay signed in and select **Update now**. Signed updates preserve the current session and fishing spots. Signing in again is necessary after quitting or when the session expires.
 
-On 0.4.0, open **Update → GitHub update source**, enter `AnsonHui6040/Stillwater-Updates` and select **Save and check → Update now**. On 0.3.0, select the release's `.swupdate` once in **Update**. New installs and 0.2.0 require the full ZIP. Update the mod separately by replacing its JAR.
+On 0.4.0, open **Update → GitHub update source**, enter `AnsonHui6040/Stillwater` and select **Save and check → Update now**. On 0.3.0, select the release's `.swupdate` once in **Update**. New installs and 0.2.0 require the full ZIP. Update the mod separately by replacing its JAR.
 
 ## ภาษาไทย
 
@@ -96,7 +96,7 @@ On 0.4.0, open **Update → GitHub update source**, enter `AnsonHui6040/Stillwat
 
 แอปตั้งแต่ 0.4.1 ตรวจหารุ่นใหม่เมื่อเปิด ตัดการเชื่อมต่อจากเกมโดยไม่ออกจากบัญชี แล้วเลือก **อัปเดตทันที** โปรแกรมจะตรวจลายเซ็นและเก็บสถานะการเข้าสู่ระบบกับจุดตกปลาไว้ หากปิดโปรแกรมหรือเซสชันหมดอายุต้องลงชื่อเข้าใช้ใหม่
 
-รุ่น 0.4.0 เลือก **อัปเดต → แหล่งอัปเดต GitHub** กรอก `AnsonHui6040/Stillwater-Updates` แล้วเลือก **บันทึกและตรวจสอบ → อัปเดตทันที** รุ่น 0.3.0 เลือกไฟล์ `.swupdate` ในเมนูอัปเดตครั้งเดียว ติดตั้งครั้งแรกหรือใช้รุ่น 0.2.0 ให้ดาวน์โหลด ZIP แบบเต็ม อัปเดตม็อดแยกโดยเปลี่ยนไฟล์ JAR
+รุ่น 0.4.0 เลือก **อัปเดต → แหล่งอัปเดต GitHub** กรอก `AnsonHui6040/Stillwater` แล้วเลือก **บันทึกและตรวจสอบ → อัปเดตทันที** รุ่น 0.3.0 เลือกไฟล์ `.swupdate` ในเมนูอัปเดตครั้งเดียว ติดตั้งครั้งแรกหรือใช้รุ่น 0.2.0 ให้ดาวน์โหลด ZIP แบบเต็ม อัปเดตม็อดแยกโดยเปลี่ยนไฟล์ JAR
 
 ---
 

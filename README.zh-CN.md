@@ -8,35 +8,52 @@
 
 ## 介绍
 
-**Stillwater** 是一款 Minecraft Java 版 Fabric 客户端模组。选好装备和附魔等级，就能查看书在哪个箱子里、合成顺序以及需要多少级经验。拿着钓鱼竿对准水面右击即可自动钓鱼。
+**Stillwater 是 Minecraft Java 版的自动钓鱼模组。** 拿着钓鱼竿对准水面，单击右键。鱼上钩后会自动收竿并再次抛竿，无须按住鼠标或再按 J。
 
-![附魔规划](mod/docs/screenshots/zh_cn/planner.png)
-
-*简体中文游戏画面。钻石镐选了四项附魔，两本效率 IV 可以合成效率 V。星号表示推荐项。*
+![钓鱼竿对准水面 → 单击右键 → 等待鱼上钩 → 自动收竿 → 自动抛竿](mod/docs/flows/zh_cn-fishing.png)
 
 ## 功能
 
-在“选项 → 控制 → 按键绑定”里找到 **Stillwater** 分组即可改键。界面跟随游戏语言切换。
-
 | 默认按键 | 功能 |
 | :--- | :--- |
-| `J` | 自动钓鱼并锁定视角 |
-| `K` | 自动进食 |
-| `Y` | 附魔规划 |
+| 鼠标右键 | 抛竿开始，手动收竿停止 |
+| `J` | 切换自动钓鱼，开始时锁定视角 |
+| `K` | 切换自动进食，每次钓鱼默认开启 |
+| `Y` | 打开附魔规划 |
 
-[默认按键 · Stillwater](mod/docs/screenshots/zh_cn/controls.png)
+在“选项 → 控制 → 按键绑定”里找到 **Stillwater** 分组即可改键。界面跟随游戏语言切换。 [默认按键 · Stillwater](mod/docs/screenshots/zh_cn/controls.png)
 
-### 钓鱼、收纳与砂轮
+钓鱼竿剩余耐久度要大于 5。备用竿放快捷栏，面包放快捷栏或副手。在静止的矿车或船里也能钓鱼。移动超过一格、下车或更换载具会停止。钩到生物后请收竿，再对准水面抛竿。
 
-右击抛竿开始，手动收竿停止。坐在静止的矿车或船上也能钓鱼。下车、更换载具或离开起点超过一格会停止钓鱼。
+![自动钓鱼](mod/docs/screenshots/fishing.png)
 
-开箱后可以一键拿取附魔工具、整理渔获或分类存入。存入前先检查背包里的同类物品。砂轮预览时点击金框可排除工具，**确认后会永久移除非诅咒附魔**。
+### 整理渔获
+
+| 打开箱子后点击右侧按钮 | 功能 |
+| :--- | :--- |
+| `整理箱子` | 堆叠并分类箱内渔获 |
+| `存入渔获` → `鱼类` / `宝物` | 选择类别，将背包中的同类物品存入箱子 |
+| `取出附魔工具` | 取出箱内的附魔工具、武器和钓鱼竿 |
+
+清空砂轮和光标，点击金框可排除要保留的工具。
+
+`预览批量祛魔` → `确认祛魔 N 件`  
+**确认后会永久移除非诅咒附魔。留在附近收取经验。**
 
 ### 附魔规划
 
-1. **[附近书本](mod/docs/screenshots/zh_cn/nearby.png)**　开关一次箱子、木桶或潜影盒，再按 **Y** 查看同一维度内 10 格范围的记录。重新开箱可刷新内容，退出世界或切换维度会清除记录。
-2. **[取书步骤](mod/docs/screenshots/zh_cn/pickup.png)**　选择装备和目标等级，点击“自动取书”查看坐标和槽位。可以手动取书，也可以再次确认让角色沿平路取书。移动或按 Esc 可取消。
-3. **[铁砧步骤](mod/docs/screenshots/zh_cn/anvil.png)**　检查每一步的材料和等级消耗。取书不消耗经验，需要另外打开空铁砧预览并确认合成。已完成的步骤无法撤销。
+![开箱后关闭 → Y → 手动取书 / 确认自动取书 → 铁砧预览](mod/docs/flows/zh_cn-enchanting.png)
+
+先停止钓鱼、离开载具并腾出背包空间。打开再关闭箱子。只列出同一维度 10 格内打开过的箱子，重新开箱可刷新。 [附近书本](mod/docs/screenshots/zh_cn/nearby.png)
+
+*示例数字随物品而变。*
+
+1. **`Y` → [选取附魔](mod/docs/screenshots/zh_cn/planner.png) → `应用推荐`**  
+   选择装备，勾选附魔，用 − / + 调整等级，或使用推荐组合。
+2. **`自动取书` → [取书步骤](mod/docs/screenshots/zh_cn/pickup.png) → `自动取书 × 5`**  
+   查看坐标和槽位，按金框手动拿取，或再次点击带数量的按钮沿平路自动取书。移动或按 Esc 取消。
+3. **[铁砧步骤](mod/docs/screenshots/zh_cn/anvil.png) → `Stillwater · 自动合成预览` → `确认合成 · 29 级`**  
+   取书不消耗经验。打开空铁砧，检查材料、结果和等级后再确认。已完成的步骤无法撤销。
 
 ### 独立应用
 
@@ -72,7 +89,7 @@ Minecraft Java **26.4** · Java **25+** · Fabric Loader **0.20.1+** · Fabric A
 
 [语言](#语言) · [介绍](#介绍) · [功能](#功能) · [下载](#下载) · [更新](#更新)
 
-[七张游戏图解](mod/docs/GALLERY.md) · [历史版本](https://github.com/AnsonHui6040/Stillwater/releases)
+[自动钓鱼](mod/docs/flows/zh_cn-fishing.png) · [附魔规划](mod/docs/flows/zh_cn-enchanting.png) · [游戏图解](mod/docs/GALLERY.md) · [历史版本](https://github.com/AnsonHui6040/Stillwater/releases)
 
 [源代码](mod/) · [构建指南](mod/README.md) · [文件结构](mod/docs/FILES.md) · [AGENTS.md](mod/AGENTS.md) · [MIT](mod/LICENSE)
 

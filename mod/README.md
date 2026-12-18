@@ -2,7 +2,7 @@
 
 Client-side Fabric mod for Minecraft Java Edition 26.4. Right-click a fishing rod to start, or use **J** to toggle fishing and lock aim. **K** toggles eating and **Y** opens the enchantment planner. Rebind them together under **Options → Controls → Key Binds → Stillwater**.
 
-[遊戲截圖與操作 · Screenshots](docs/GALLERY.md) · [檔案及流程 · Source map](docs/FILES.md) · [AI handoff](AGENTS.md) · [MIT](LICENSE)
+[Fishing flow](docs/flows/en_us-fishing.png) · [Enchanting flow](docs/flows/en_us-enchanting.png) · [遊戲截圖與操作 · Screenshots](docs/GALLERY.md) · [檔案及流程 · Source map](docs/FILES.md) · [AI handoff](AGENTS.md) · [MIT](LICENSE)
 
 ## Build from source · 從原始碼建構
 

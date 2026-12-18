@@ -8,35 +8,52 @@
 
 ## Introdução
 
-**Stillwater** é um mod Fabric para o cliente do Minecraft Java. Escolha o equipamento e os encantamentos desejados. O plano mostra em quais baús estão os livros, como combiná-los e quantos níveis cada etapa custa. Para pescar automaticamente, aponte a vara para a água e clique com o botão direito.
+**Stillwater automatiza a pesca no Minecraft Java.** Mire a vara na água e clique uma vez com o botão direito. Quando o peixe fisgar, o mod recolhe a linha e lança de novo. Não precisa segurar o botão nem apertar J depois.
 
-![Plano de encantamentos](mod/docs/screenshots/pt_br/planner.png)
-
-*O exemplo mostra quatro encantamentos para uma picareta de diamante. Dois livros de Eficiência IV formam um de Eficiência V. As estrelas indicam as recomendações.*
+![Mire na água → Um clique direito → Espere a fisgada → Recolher a linha → Lançar de novo](mod/docs/flows/pt_br-fishing.png)
 
 ## Recursos
 
-Altere as teclas em **Opções → Controles → Teclas → Stillwater**. A interface acompanha o idioma do jogo.
-
 | Teclas padrão | Ação |
 | :--- | :--- |
-| `J` | Pesca automática e mira fixa |
-| `K` | Alimentação automática |
-| `Y` | Plano de encantamentos |
+| Botão direito | Lance para iniciar. Recolha à mão para parar |
+| `J` | Liga ou desliga a pesca. A mira fica fixa ao começar |
+| `K` | Alterna a alimentação automática. Ela começa ligada em cada sessão |
+| `Y` | Abre o plano de encantamentos |
 
-[Teclas padrão · Stillwater](mod/docs/screenshots/pt_br/controls.png)
+Altere as teclas em **Opções → Controles → Teclas → Stillwater**. A interface acompanha o idioma do jogo. [Teclas padrão · Stillwater](mod/docs/screenshots/pt_br/controls.png)
 
-### Pesca, organização e rebolo
+Use uma vara com mais de 5 pontos de durabilidade. Deixe uma reserva na barra rápida e pão na barra ou na mão secundária. Você pode pescar em um barco ou carrinho parado. Descer, trocar de veículo ou se afastar mais de um bloco interrompe a pesca. Se fisgar uma criatura, recolha a linha e mire na água livre.
 
-Clique com o botão direito para lançar a linha. Recolha a linha manualmente para parar. Você também pode pescar em um barco ou carrinho parado. A pesca para ao descer, trocar de veículo ou se afastar mais de um bloco do ponto inicial.
+![Pesca automática](mod/docs/screenshots/fishing.png)
 
-Abra um baú para pegar ferramentas encantadas, organizar a pesca ou guardar itens por categoria. Confira os outros itens da mesma categoria no inventário. Na prévia do rebolo, clique nas bordas douradas para excluir itens. **A confirmação remove permanentemente os encantamentos, exceto as maldições.**
+### Organize a pesca
+
+| Botões à direita do baú | Ação |
+| :--- | :--- |
+| `Organizar` | Empilha e separa os itens pescados dentro do baú |
+| `Guardar` → `Peixes` / `Tesouros` | Escolha uma categoria para guardar os itens correspondentes do inventário |
+| `Pegar equip.` | Transfere ferramentas, armas e varas encantadas para o inventário |
+
+Esvazie o rebolo e o cursor. Na prévia, clique na borda dourada para excluir um item.
+
+`Prévia do desencantamento` → `Desencantar N`  
+**Ao confirmar, os encantamentos são removidos permanentemente, exceto as maldições. Fique por perto para ganhar experiência.**
 
 ### Plano de encantamentos
 
-1. **[Próximos](mod/docs/screenshots/pt_br/nearby.png)**　Abra e feche um baú, barril ou caixa de shulker. Pressione **Y** para ver os livros registrados em um raio de dez blocos na mesma dimensão. Abra o recipiente novamente para atualizar o registro. Sair do mundo ou mudar de dimensão apaga os registros.
-2. **[Buscar](mod/docs/screenshots/pt_br/pickup.png)**　Escolha o equipamento e os níveis. Clique em **Coleta auto.** para conferir as coordenadas e os espaços. Pegue os livros manualmente ou confirme novamente para percorrer um caminho plano. Mova-se ou pressione Esc para cancelar.
-3. **[Bigorna](mod/docs/screenshots/pt_br/anvil.png)**　Confira os materiais e o custo de cada etapa. Buscar livros não gasta experiência. Abra uma bigorna vazia para revisar e confirmar a combinação separadamente. As etapas concluídas não podem ser desfeitas.
+![Abra e feche → Y → Pegue à mão / Coleta automática → Prévia na bigorna](mod/docs/flows/pt_br-enchanting.png)
+
+Pare de pescar, desça do veículo e libere espaço no inventário. Abra e feche os baús. Só aparecem os que você já abriu na mesma dimensão a até dez blocos. Abra de novo para atualizar. [Próximos](mod/docs/screenshots/pt_br/nearby.png)
+
+*As quantidades e os níveis são exemplos.*
+
+1. **`Y` → [Encantar](mod/docs/screenshots/pt_br/planner.png) → `Usar sugestões`**  
+   Escolha o equipamento e os encantamentos. Ajuste os níveis com − / + ou use as sugestões.
+2. **`Coleta auto.` → [Buscar](mod/docs/screenshots/pt_br/pickup.png) → `Coleta auto. × 5`**  
+   Confira as coordenadas e os espaços. Pegue os livros com borda dourada ou clique no botão com a quantidade para seguir um caminho plano. Mova-se ou pressione Esc para cancelar.
+3. **[Bigorna](mod/docs/screenshots/pt_br/anvil.png) → `Stillwater · Prévia da combinação` → `Confirmar · 29 nív.`**  
+   Buscar livros não gasta experiência. Abra uma bigorna vazia e confira materiais, resultado e custo antes de confirmar. As etapas concluídas são irreversíveis.
 
 ### Aplicativo independente
 
@@ -72,7 +89,7 @@ Extraia todo o ZIP e execute o arquivo do seu sistema. Entre com sua própria co
 
 [Idioma](#idioma) · [Introdução](#introdução) · [Recursos](#recursos) · [Downloads](#downloads) · [Atualizações](#atualizações)
 
-[Sete exemplos no jogo](mod/docs/GALLERY.md) · [Histórico de versões](https://github.com/AnsonHui6040/Stillwater/releases)
+[Pesca automática](mod/docs/flows/pt_br-fishing.png) · [Plano de encantamentos](mod/docs/flows/pt_br-enchanting.png) · [Guia ilustrado](mod/docs/GALLERY.md) · [Histórico de versões](https://github.com/AnsonHui6040/Stillwater/releases)
 
 [Código-fonte](mod/) · [Guia de compilação](mod/README.md) · [Estrutura dos arquivos](mod/docs/FILES.md) · [AGENTS.md](mod/AGENTS.md) · [MIT](mod/LICENSE)
 

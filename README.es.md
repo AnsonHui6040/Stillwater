@@ -8,35 +8,52 @@
 
 ## Introducción
 
-**Stillwater** es un mod de Fabric para el cliente de Minecraft Java. Elige el equipo y los encantamientos que quieres. El plan te indica en qué cofres están los libros, cómo combinarlos y cuántos niveles cuesta cada paso. Para pescar automáticamente, apunta al agua con la caña y haz clic derecho.
+**Stillwater automatiza la pesca en Minecraft Java.** Apunta la caña al agua y haz clic derecho una vez. Cuando pique un pez, el mod recogerá el sedal y volverá a lanzar la caña. Puedes soltar el botón sin pulsar J después.
 
-![Plan de encantamientos](mod/docs/screenshots/es_es/planner.png)
-
-*El ejemplo muestra cuatro encantamientos para un pico de diamante. Dos libros de Eficiencia IV permiten obtener Eficiencia V. Las estrellas indican las recomendaciones.*
+![Apunta al agua → Un clic derecho → Espera el pique → Recogida automática → Lanzar de nuevo](mod/docs/flows/es_es-fishing.png)
 
 ## Funciones
 
-Cambia las teclas en **Opciones → Controles → Asignación de teclas → Stillwater**. La interfaz utiliza el idioma del juego.
-
 | Teclas predeterminadas | Acción |
 | :--- | :--- |
-| `J` | Pesca automática y fijar vista |
-| `K` | Comida automática |
-| `Y` | Plan de encantamientos |
+| Clic derecho | Lanza para empezar. Recoge a mano para parar |
+| `J` | Activa o detén la pesca. Al empezar se fija la vista |
+| `K` | Activa o desactiva la comida automática. Cada sesión empieza con ella activada |
+| `Y` | Abre el plan de encantamientos |
 
-[Teclas predeterminadas · Stillwater](mod/docs/screenshots/es_es/controls.png)
+Cambia las teclas en **Opciones → Controles → Asignación de teclas → Stillwater**. La interfaz utiliza el idioma del juego. [Teclas predeterminadas · Stillwater](mod/docs/screenshots/es_es/controls.png)
 
-### Pesca, almacenamiento y afiladora
+Usa una caña con más de 5 puntos de durabilidad. Pon otra en la barra rápida y pan en esa barra o en la mano secundaria. Puedes pescar en una barca o vagoneta inmóvil. Si te bajas, cambias de vehículo o te alejas más de un bloque, la pesca se detiene. Si enganchas a una criatura, recoge el sedal y apunta al agua libre.
 
-Haz clic derecho para lanzar la caña y recoge el sedal manualmente para parar. También puedes pescar desde una barca o vagoneta inmóvil. La pesca se detiene si te bajas, cambias de vehículo o te alejas más de un bloque del punto inicial.
+![Pesca automática](mod/docs/screenshots/fishing.png)
 
-Abre un cofre para recoger herramientas encantadas, ordenar la pesca o guardar objetos por categoría. Comprueba si llevas otros objetos de la misma categoría. En la vista previa de la afiladora, haz clic en los marcos dorados para excluir objetos. **Al confirmar se eliminan definitivamente los encantamientos, salvo las maldiciones.**
+### Organiza la pesca
+
+| Botones a la derecha del cofre | Acción |
+| :--- | :--- |
+| `Ordenar` | Apila y clasifica la pesca dentro del cofre |
+| `Guardar` → `Peces` / `Tesoros` | Elige una categoría y guarda los objetos correspondientes del inventario |
+| `Sacar equipo` | Recoge herramientas, armas y cañas encantadas |
+
+Vacía la afiladora y el cursor. Pulsa un marco dorado para excluir el objeto.
+
+`Revisar antes de desencantar` → `Desencantar N`  
+**Al confirmar, se eliminan para siempre los encantamientos salvo las maldiciones. Quédate cerca para recibir la experiencia.**
 
 ### Plan de encantamientos
 
-1. **[Cercanos](mod/docs/screenshots/es_es/nearby.png)**　Abre y cierra un cofre, un barril o una caja de shulker. Pulsa **Y** para ver los libros registrados a diez bloques o menos en la misma dimensión. Vuelve a abrir el contenedor para actualizarlo. Los registros se borran al salir del mundo o cambiar de dimensión.
-2. **[Recoger](mod/docs/screenshots/es_es/pickup.png)**　Elige el equipo y los niveles. Pulsa **Recoger auto.** para revisar las coordenadas y las casillas. Recoge los libros a mano o confirma de nuevo para recorrer una ruta llana. Muévete o pulsa Esc para cancelar.
-3. **[Yunque](mod/docs/screenshots/es_es/anvil.png)**　Revisa los materiales y el coste de cada paso. Recoger libros no consume experiencia. Abre un yunque vacío para revisar y confirmar la combinación por separado. No se pueden deshacer los pasos completados.
+![Abre y cierra → Y → Recoge a mano / Recogida auto. → Vista del yunque](mod/docs/flows/es_es-enchanting.png)
+
+Deja de pescar, bájate del vehículo y haz sitio en el inventario. Abre y cierra los cofres. Solo aparecen los que hayas abierto en la misma dimensión a diez bloques o menos. Vuelve a abrirlos para actualizar los datos. [Cercanos](mod/docs/screenshots/es_es/nearby.png)
+
+*Las cantidades y los niveles son ejemplos.*
+
+1. **`Y` → [Encantar](mod/docs/screenshots/es_es/planner.png) → `Sugeridos`**  
+   Elige equipo y encantamientos. Ajusta los niveles con − / + o aplica las recomendaciones.
+2. **`Recoger auto.` → [Recoger](mod/docs/screenshots/es_es/pickup.png) → `Recogida × 5`**  
+   Comprueba las coordenadas y las casillas. Toma los libros con marco dorado o pulsa el botón con la cantidad para recorrer una ruta llana. Muévete o pulsa Esc para cancelar.
+3. **[Yunque](mod/docs/screenshots/es_es/anvil.png) → `Stillwater · Ver combinación auto.` → `Confirmar · 29 niv.`**  
+   Recoger libros no cuesta experiencia. En un yunque vacío comprueba los materiales, el resultado y el coste antes de confirmar. Los pasos terminados son irreversibles.
 
 ### Aplicación independiente
 
@@ -72,7 +89,7 @@ Extrae el ZIP completo y ejecuta el archivo de tu sistema. Inicia sesión con tu
 
 [Idioma](#idioma) · [Introducción](#introducción) · [Funciones](#funciones) · [Descargas](#descargas) · [Actualizaciones](#actualizaciones)
 
-[Siete ejemplos en el juego](mod/docs/GALLERY.md) · [Historial de versiones](https://github.com/AnsonHui6040/Stillwater/releases)
+[Pesca automática](mod/docs/flows/es_es-fishing.png) · [Plan de encantamientos](mod/docs/flows/es_es-enchanting.png) · [Guía visual](mod/docs/GALLERY.md) · [Historial de versiones](https://github.com/AnsonHui6040/Stillwater/releases)
 
 [Código fuente](mod/) · [Guía de compilación](mod/README.md) · [Estructura de archivos](mod/docs/FILES.md) · [AGENTS.md](mod/AGENTS.md) · [MIT](mod/LICENSE)
 

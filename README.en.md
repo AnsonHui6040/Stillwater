@@ -8,47 +8,55 @@
 
 ## Introduction
 
-**Stillwater** is a client-side Fabric mod. Pick a tool and the enchantments you want. See which chests hold the books, how to combine them and how many levels each step costs. For automatic fishing, aim a rod at the water and right-click.
+**Stillwater is an auto-fishing mod for Minecraft Java.** Aim your rod at the water and right-click once. When a fish bites, Stillwater reels it in and casts again. You can release the mouse straight away. No extra key press is needed.
 
-![Enchantment planner](mod/docs/screenshots/en_us/planner.png)
-
-*The planner shows four goals for a diamond pickaxe. Two Efficiency IV books can make Efficiency V. Stars mark recommended enchantments.*
+![Aim at water → Right-click once → Wait for a bite → Auto-reel → Auto-recast](mod/docs/flows/en_us-fishing.png)
 
 ## Features
 
-Reassign the keys under **Options → Controls → Key Binds → Stillwater**. The interface follows the language you select in Minecraft.
-
 | Default keys | Action |
 | :--- | :--- |
-| `J` | Auto-fish and lock aim |
-| `K` | Auto-eat |
-| `Y` | Enchantment planner |
+| Right-click | Cast to start. Reel in manually to stop |
+| `J` | Toggle auto-fishing and lock your aim when starting |
+| `K` | Toggle auto-eat. It starts on for each fishing session |
+| `Y` | Open the enchantment planner |
 
-[Default keys · Stillwater](mod/docs/screenshots/en_us/controls.png)
+Reassign the keys under **Options → Controls → Key Binds → Stillwater**. The interface follows the language you select in Minecraft. [Default keys · Stillwater](mod/docs/screenshots/en_us/controls.png)
 
-### Fishing, storage and the grindstone
+Use a rod with more than 5 durability left. Put a spare rod in your hotbar and bread in your hotbar or offhand. A stationary boat or minecart works too. Moving over one block, dismounting or switching vehicles stops fishing. If you hook a mob, reel in and cast toward clear water.
 
-Right-click to cast and start. Reel in manually to stop. Fishing also works in a stationary boat or minecart. Dismounting, switching vehicles or moving more than one block from the starting point stops it.
+![Auto-fishing](mod/docs/screenshots/fishing.png)
 
-Open a chest to take enchanted tools, sort catches or deposit by category. Check your bag for matching items before depositing. In the grindstone preview, click gold outlines to exclude items. **Confirming permanently removes non-curse enchantments.**
+### Manage your catch
+
+| Buttons to the right of an open chest | Action |
+| :--- | :--- |
+| `Sort chest` | Stack and group catches inside the chest |
+| `Store loot` → `Fish` / `Treasure` | Choose a category to deposit matching items from your bag |
+| `Take gear` | Move enchanted tools, weapons and rods into your inventory |
+
+Clear the grindstone and your cursor. Click a gold outline in the preview to spare that item.
+
+`Preview disenchanting` → `Disenchant N`  
+**Confirming permanently removes non-curse enchantments. Stay nearby to collect XP.**
 
 ### Enchantment planner
 
-1. **[Nearby](mod/docs/screenshots/en_us/nearby.png)**　Open and close a chest, barrel or shulker box. Press **Y** to see recorded books within ten blocks in the same dimension. Reopen a container to refresh it. Leaving the world or changing dimensions clears the records.
-2. **[Get books](mod/docs/screenshots/en_us/pickup.png)**　Select gear and target levels. Choose **Auto fetch** to review coordinates and slots. Collect books manually or confirm again to walk a flat route. Move or press Esc to cancel.
-3. **[Anvil](mod/docs/screenshots/en_us/anvil.png)**　Check the ingredients and level cost for each step. Fetching costs no XP. Open an empty anvil to preview and confirm crafting separately. Completed steps cannot be undone.
+![Open, then close → Y → Take books / Confirm auto fetch → Anvil preview](mod/docs/flows/en_us-enchanting.png)
+
+Stop fishing, dismount and free up inventory space. Open and close nearby chests to record books. Only previously opened containers within ten blocks in the same dimension appear. Reopen one to refresh it. [Nearby](mod/docs/screenshots/en_us/nearby.png)
+
+*Counts and costs below are examples.*
+
+1. **`Y` → [Enchants](mod/docs/screenshots/en_us/planner.png) → `Use picks`**  
+   Choose gear, tick enchantments and set levels with − / +, or apply the recommended set.
+2. **`Auto fetch` → [Get books](mod/docs/screenshots/en_us/pickup.png) → `Auto fetch × 5`**  
+   Review coordinates and slots. Take gold-outlined books yourself or click the button with the book count to walk a level path. Move or press Esc to cancel.
+3. **[Anvil](mod/docs/screenshots/en_us/anvil.png) → `Stillwater · Auto craft preview` → `Confirm · 29 Lv`**  
+   Fetching costs no XP. Open an empty anvil and check the materials, result and cost before confirming. Completed steps cannot be undone.
 
 <details>
 <summary>Detailed walkthrough and troubleshooting</summary>
-
-#### Auto fetch
-
-**Press `Y` to open the enchantment planner. Auto fetch sits immediately left of Close at the bottom of every page.** Fetching books costs no XP. Anvil crafting starts only when you confirm it separately.
-
-1. **Record containers.** Open and close nearby chests, barrels or shulker boxes. The planner uses last-seen contents within 10 blocks in the same dimension. Reopen a container to refresh it. Leaving the world or changing dimensions clears the records.
-2. **Choose a goal.** Close other screens, press `Y` and select your gear or **Books only**. Pick enchantments and adjust levels with `− / +`, or select **Use picks**. The planner skips cursed books. Example gear is for estimates only.
-3. **Review the list.** From **Enchants**, press **Auto fetch** to see coordinates, slots and book names. To take books manually, open the listed containers and look for gold outlines.
-4. **Start walking.** On **Get books**, press **Auto fetch × count**. Your character walks on level ground, opens the containers, takes only the missing books and tries to return to the start. Move or press `Esc` to stop.
 
 | What you see | What to do |
 |---|---|
@@ -57,21 +65,6 @@ Open a chest to take enchanted tools, sort catches or deposit by category. Check
 | Missing books or no records | Move closer, open and close the containers, then press `Y`. Check the listed shortages, supply the missing books or lower the target level. |
 | Full inventory or offhand book | Free up enough slots, move offhand books into your inventory and reopen the planner. |
 | Fetch stops on the way | Check for a level path to each container. Reopen any container whose contents changed. |
-
-#### Anvil crafting
-
-Already have the materials? Skip fetching. For manual crafting, hover over each step on **Anvil** to see the left and right inputs, result and level cost.
-
-1. Put books and gear in your inventory or hotbar. Press `Y`, select the actual item or **Books only**, then set your goals.
-2. Open an anvil, clear both input slots and your cursor, then select **Stillwater · Auto craft preview**.
-3. Check the materials, result and total level cost before selecting **Confirm**. A changed cost or result stops the run. **Completed steps cannot be undone.**
-
-#### Fishing, storage and the grindstone
-
-- **Seated fishing**　Sit in a stationary minecart or boat, aim a rod at the water and right-click or press `J`. Dismounting, changing vehicles or moving more than one block from the start stops fishing.
-- Right-click to cast and start. Reel in manually to stop. Default keys are `J` for fishing and `K` for auto-eat.
-- Open a chest to take enchanted gear, sort catches or store items by category. Matching items you already carry may also be deposited.
-- Preview gear at an empty grindstone. Click gold outlines to exclude items. **Confirming permanently removes non-curse enchantments.** Stay nearby to collect XP.
 
 </details>
 
@@ -133,7 +126,7 @@ On 0.4.0, open **Update → GitHub update source**, enter `AnsonHui6040/Stillwat
 
 [Language](#language) · [Introduction](#introduction) · [Features](#features) · [Downloads](#downloads) · [Updates](#updates)
 
-[Seven in-game examples](mod/docs/GALLERY.md) · [All releases](https://github.com/AnsonHui6040/Stillwater/releases)
+[Auto-fishing](mod/docs/flows/en_us-fishing.png) · [Enchantment planner](mod/docs/flows/en_us-enchanting.png) · [In-game guide](mod/docs/GALLERY.md) · [All releases](https://github.com/AnsonHui6040/Stillwater/releases)
 
 [Source](mod/) · [Build guide](mod/README.md) · [File guide](mod/docs/FILES.md) · [AGENTS.md](mod/AGENTS.md) · [MIT](mod/LICENSE)
 

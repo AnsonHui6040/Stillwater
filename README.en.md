@@ -8,10 +8,10 @@
 
 | App · ZIP | Platform | Open |
 |---|---|---|
-| [App 0.4.5 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.5/Stillwater-0.4.5-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
-| [App 0.4.5 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.5/Stillwater-0.4.5-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
-| [App 0.4.5 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.5/Stillwater-0.4.5-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
-| [Mod 1.3.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.5/Stillwater-1.3.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
+| [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
+| [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
+| [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
+| [Mod 1.3.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-1.3.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 
 No GitHub sign-in is needed to download. Use your own Minecraft Java account and **only play on servers that allow automated fishing**. Bedrock Edition is unsupported.
 
@@ -23,7 +23,7 @@ No GitHub sign-in is needed to download. Use your own Minecraft Java account and
 4. The app casts, reels in, eats and switches to spare rods. You can set reconnect attempts and save your aim. Saving a spot does not teleport you. Check your collection setup first, as fishing continues with a full inventory.
 5. Closing the browser tab keeps the app running. Select **Disconnect** before joining in Minecraft with the same account, or **Quit** to exit completely.
 
-Fishing spot → Auto-recover snags is on by default. If the hook catches a player or mob, the app switches away from the rod, waits for the server to remove the hook and casts in the original direction. It waits 3, 10 and 30 seconds on consecutive retries, then pauses if the hook snags again. Use a main-hand rod, keep rods out of the offhand and leave one hotbar slot empty or with a different item. If switching is impossible or the hook remains after 5 seconds, your reconnect setting applies. Manual pauses and taking damage still stop fishing.
+Fishing spot → Auto-recover snags is on by default. When the hook catches a player or mob, the app switches away from the rod, waits for the server to remove the hook and casts in the original direction. Consecutive snags trigger waits of 3 seconds, 30 seconds, 15 minutes and 30 minutes, then the cycle repeats from 3 seconds. A bite resets the cycle. Auto-reconnect preserves the remaining wait. Use a main-hand rod, keep rods out of the offhand and leave one hotbar slot empty or with a different item. If the hook stays stuck, your reconnect setting applies. Manual pauses and taking damage still stop fishing.
 
 ### In-game Fabric mod
 

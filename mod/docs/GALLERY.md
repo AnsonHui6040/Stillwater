@@ -2,7 +2,7 @@
 
 以下原圖由 Minecraft 26.4 單人測試世界截取。物品、箱子記錄與等級為教學而預設。示範工具沒有隨模組發佈。請只在允許自動化的伺服器使用。
 
-These are in-game captures of the release JAR in a local test world with staged items, container records and levels. The fixture is excluded from the download. Open each English image or follow the Hong Kong Chinese link for the full resolution.
+These are in-game captures of the release JAR in a local test world with staged items, container records and levels. The fixture is excluded from the download. Select a language below each example for a full-size screenshot. The planner and key bindings are available in nine languages. The chest and grindstone examples are available in English and Hong Kong Chinese.
 
 ## 1. 獨立按鍵分類 · Key bindings
 
@@ -12,7 +12,7 @@ Scroll to Stillwater. Rebind J for fishing and aim lock, K for eating or Y for t
 
 เลื่อนไปที่ Stillwater แล้วตั้งปุ่ม J ตกปลาและล็อกทิศทาง K กินอาหาร และ Y วางแผนมนตร์
 
-[香港繁中原圖](screenshots/zh_hk/controls.png) · [English](screenshots/en_us/controls.png)
+[繁體中文（香港）](screenshots/zh_hk/controls.png) · [繁體中文（台灣）](screenshots/zh_tw/controls.png) · [简体中文](screenshots/zh_cn/controls.png) · [English](screenshots/en_us/controls.png) · [日本語](screenshots/ja_jp/controls.png) · [한국어](screenshots/ko_kr/controls.png) · [ภาษาไทย](screenshots/th_th/controls.png) · [Español](screenshots/es_es/controls.png) · [Português (Brasil)](screenshots/pt_br/controls.png)
 
 ![Key bindings](screenshots/en_us/controls.png)
 
@@ -24,7 +24,7 @@ Press Y, choose the diamond pickaxe and tick the enchantments you want. Adjust e
 
 กด Y เลือกอุปกรณ์ ติ๊กมนตร์ที่ต้องการ แล้วกด − หรือ + เพื่อปรับระดับ ดาวหมายถึงรายการแนะนำ
 
-[香港繁中原圖](screenshots/zh_hk/planner.png) · [English](screenshots/en_us/planner.png)
+[繁體中文（香港）](screenshots/zh_hk/planner.png) · [繁體中文（台灣）](screenshots/zh_tw/planner.png) · [简体中文](screenshots/zh_cn/planner.png) · [English](screenshots/en_us/planner.png) · [日本語](screenshots/ja_jp/planner.png) · [한국어](screenshots/ko_kr/planner.png) · [ภาษาไทย](screenshots/th_th/planner.png) · [Español](screenshots/es_es/planner.png) · [Português (Brasil)](screenshots/pt_br/planner.png)
 
 ![Choose gear and levels](screenshots/en_us/planner.png)
 
@@ -36,7 +36,7 @@ Open and close containers first. This tab shows the last recorded books, coordin
 
 เปิดแล้วปิดหีบเพื่อบันทึกหนังสือในระยะ 10 บล็อกในมิติเดียวกัน เปิดอีกครั้งเพื่ออัปเดต
 
-[香港繁中原圖](screenshots/zh_hk/nearby.png) · [English](screenshots/en_us/nearby.png)
+[繁體中文（香港）](screenshots/zh_hk/nearby.png) · [繁體中文（台灣）](screenshots/zh_tw/nearby.png) · [简体中文](screenshots/zh_cn/nearby.png) · [English](screenshots/en_us/nearby.png) · [日本語](screenshots/ja_jp/nearby.png) · [한국어](screenshots/ko_kr/nearby.png) · [ภาษาไทย](screenshots/th_th/nearby.png) · [Español](screenshots/es_es/nearby.png) · [Português (Brasil)](screenshots/pt_br/nearby.png)
 
 ![Check nearby books](screenshots/en_us/nearby.png)
 
@@ -48,7 +48,7 @@ Follow the coordinates and slot numbers, or confirm Auto fetch on Get books. Thi
 
 หยิบเองตามพิกัดหรือยืนยันให้เดินไปหยิบอัตโนมัติบนทางราบ ขยับเพื่อยกเลิก การหยิบไม่เริ่มใช้ทั่ง
 
-[香港繁中原圖](screenshots/zh_hk/pickup.png) · [English](screenshots/en_us/pickup.png)
+[繁體中文（香港）](screenshots/zh_hk/pickup.png) · [繁體中文（台灣）](screenshots/zh_tw/pickup.png) · [简体中文](screenshots/zh_cn/pickup.png) · [English](screenshots/en_us/pickup.png) · [日本語](screenshots/ja_jp/pickup.png) · [한국어](screenshots/ko_kr/pickup.png) · [ภาษาไทย](screenshots/th_th/pickup.png) · [Español](screenshots/es_es/pickup.png) · [Português (Brasil)](screenshots/pt_br/pickup.png)
 
 ![Collect the missing books](screenshots/en_us/pickup.png)
 
@@ -60,7 +60,7 @@ Two Efficiency IV books make Efficiency V. Here five steps cost 29 levels with 3
 
 หนังสือ Efficiency IV สองเล่มรวมเป็น V ได้ ตัวอย่างนี้ใช้ 29 ระดับจาก 36 ระดับ ตรวจสอบและยืนยันที่ทั่งแยกต่างหาก
 
-[香港繁中原圖](screenshots/zh_hk/anvil.png) · [English](screenshots/en_us/anvil.png)
+[繁體中文（香港）](screenshots/zh_hk/anvil.png) · [繁體中文（台灣）](screenshots/zh_tw/anvil.png) · [简体中文](screenshots/zh_cn/anvil.png) · [English](screenshots/en_us/anvil.png) · [日本語](screenshots/ja_jp/anvil.png) · [한국어](screenshots/ko_kr/anvil.png) · [ภาษาไทย](screenshots/th_th/anvil.png) · [Español](screenshots/es_es/anvil.png) · [Português (Brasil)](screenshots/pt_br/anvil.png)
 
 ![Review anvil steps](screenshots/en_us/anvil.png)
 

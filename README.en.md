@@ -2,7 +2,7 @@
 
 [繁體中文](README.md)　·　**English**　·　[ภาษาไทย](README.th.md)
 
-**[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/latest) · [Mod 1.6.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.6.0)**
+**[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/latest) · [Mod 1.6.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.6.1)**
 
 **Auto-fishing for Minecraft Java.** Choose the standalone app to fish with Minecraft closed, or the Fabric mod for in-game fishing, chest sorting, batch disenchanting and automatic anvil crafting.
 
@@ -11,7 +11,7 @@
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
-| [Mod 1.6.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.6.0/Stillwater-1.6.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
+| [Mod 1.6.1 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.6.1/Stillwater-1.6.1-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 
 No GitHub sign-in is needed to download. Use your own Minecraft Java account and **only play on servers that allow automated fishing**. Bedrock Edition is unsupported.
 
@@ -30,7 +30,7 @@ Fishing spot → Auto-recover snags is on by default. When the hook catches a pl
 Use Minecraft Java 26.4, Java 25+, Fabric Loader 0.20.1+ and Fabric API 0.169.3+ for 26.4. Close the game, remove any older Stillwater or `batch-grindstone` JAR, put the new JAR in the instance's `mods` folder and launch Fabric. Keep Fabric API installed.
 
 - **Enchantment planner (Y)**　Open and close nearby chests, barrels or shulker boxes. Press `Y` to select gear or Books only. Pick enchantments and adjust levels with `− / +`, or use the recommended picks. The planner skips cursed books. Example gear is for estimates only.
-- **Auto fetch**　Select **Get books → Auto fetch**. The button appears when all required books are accounted for and some are in containers. Your character walks on level ground, opens the containers, takes only the missing books and tries to return to the start. Move or press `Esc` to stop. A blocked route, a full inventory or changed books stop the run. The guide uses containers opened within 10 blocks in the same dimension. Open and close each container once to record it, and repeat to refresh. Leaving the world or changing dimensions clears the records. You can still take gold-outlined books manually. Fetching never starts the anvil or spends XP.
+- **Auto fetch**　Press `Y`. Every page has **Auto fetch** immediately left of **Close**. Choose enchantments and levels, press **Auto fetch** to review the list, then press **Auto fetch × count** on the **Get books** page to start. If disabled, the panel explains why. Open and close containers once to record them. Only containers within 10 blocks in the same dimension are considered. Changing dimensions or leaving the world clears the records. Your character walks on level ground, opens containers, takes only the required books and tries to return. Move or press `Esc` to stop. Fetching never starts the anvil or spends XP.
 - **Auto craft at an anvil**　Follow the Anvil steps manually or run Auto craft separately. Put the books and gear in your bag or hotbar. In `Y`, select your actual item or Books only. Clear the anvil and cursor. Select **Auto craft preview**, check the inputs, result and total level cost, then confirm. You can stop between steps. Completed steps cannot be undone. Only use automation where allowed.
 - **Seated fishing**　Sit in a stationary minecart or boat, aim a rod at the water and right-click or press `J`. Dismounting, changing vehicles or moving more than one block from the start stops fishing.
 - Right-click to cast and start. Reel in manually to stop. Default keys are `J` for fishing and `K` for auto-eat.

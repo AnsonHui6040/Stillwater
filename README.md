@@ -1,6 +1,6 @@
 # Stillwater · Minecraft Java 26.4
 
-**[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/latest) · [Mod 1.6.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.6.0)**　｜　[繁體中文](README.md)　·　[English](README.en.md)　·　[ภาษาไทย](README.th.md)
+**[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/latest) · [Mod 1.6.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.6.1)**　｜　[繁體中文](README.md)　·　[English](README.en.md)　·　[ภาษาไทย](README.th.md)
 
 **Stillwater 是 Minecraft Java 版的自動釣魚工具。** 想關掉遊戲視窗繼續釣魚，選獨立 App。想在遊戲中釣魚、整理漁獲、批量除魔或用鐵砧自動合成，選 Fabric Mod。兩款可以分開使用。
 
@@ -9,7 +9,7 @@
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
-| [Mod 1.6.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.6.0/Stillwater-1.6.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
+| [Mod 1.6.1 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.6.1/Stillwater-1.6.1-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 
 ## 繁體中文
 
@@ -34,7 +34,7 @@ App 在你的電腦上連接伺服器，透過本機瀏覽器面板操作。可�
 安裝 Minecraft Java 26.4、Java 25 或以上、Fabric Loader 0.20.1 或以上，以及適用於 26.4 的 Fabric API 0.169.3 或以上。關閉遊戲，移除舊版 Stillwater 或 `batch-grindstone`，將新 JAR 放入遊戲實例的 `mods` 資料夾，保留 Fabric API，再用 Fabric 啟動。
 
 - **附魔規劃（Y）**　打開再關閉附近嘅箱、木桶或界伏盒。按 `Y` 選裝備或「只合書」，剔選附魔，再用 `− / +` 調整目標等級。亦可以按「套用推薦」。規劃會略過詛咒書，裝備範例只供估算。
-- **自動取書**　揀好附魔後，按「取書步驟」→「自動取書」。材料齊全而且有書需要從箱取出時，先會顯示按鈕。角色會沿同層平路自動行去開箱，只攞計劃欠缺嘅書，再嘗試返回起點。移動或按 `Esc` 可以停止。遇到無路、背包滿或書本有變會停低。只會用同一維度 10 格內開過嘅容器記錄，離線或轉維度會清除。首次使用或換咗位置，先開箱再關閉更新記錄。亦可以手動攞金框內嘅書。取書唔會自動合成或扣經驗。
+- **自動取書**　按 `Y`，每頁底部「關閉」左邊都有「自動取書」。先揀附魔及等級，按「自動取書」查看清單，再喺「取書步驟」按「自動取書 × 數量」出發。按鈕變灰時，畫面會顯示原因。只用同一維度 10 格內開過嘅箱子記錄，首次使用請先開箱再關閉。換維度或離線會清除記錄。角色會沿同層平路開箱，只攞計劃所需嘅書，再嘗試行返起點。移動或按 `Esc` 可以停止。取書唔會自動合成或扣經驗。
 - **鐵砧自動合成**　可以照「鐵砧步驟」手動合成，亦可以獨立使用自動合成。將書同目標裝備放喺背包或快捷欄，按 `Y` 選實際裝備或「只合書」。清空鐵砧同游標，按「自動合成（預覽）」核對材料、成品同總費用，再按「確認合成」。途中可以停止，已完成嘅步驟無法復原。只喺允許自動操作嘅伺服器使用。
 - **坐低釣魚**　坐定礦車或船後，手持釣竿望向水面按右鍵，或者按 `J` 開始。離座、轉乘、離開起點超過一格都會停止。
 - **釣魚**　手持釣竿對準水面，按右鍵拋竿即啟動，手動收竿會停止。預設按 `J` 切換自動釣魚，按 `K` 切換自動進食。

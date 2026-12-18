@@ -2,16 +2,16 @@
 
 [繁體中文](README.md)　·　**English**　·　[ภาษาไทย](README.th.md)
 
-**[Download the latest release](https://github.com/AnsonHui6040/Stillwater/releases/latest)**
+**[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/latest) · [Mod 1.5.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.5.0)**
 
-**Auto-fishing for Minecraft Java.** Choose the standalone app to fish with Minecraft closed, or the Fabric mod for in-game fishing, chest sorting and batch disenchanting.
+**Auto-fishing for Minecraft Java.** Choose the standalone app to fish with Minecraft closed, or the Fabric mod for in-game fishing, chest sorting, batch disenchanting and automatic anvil crafting.
 
-| App · ZIP | Platform | Open |
+| Download | Platform | Open |
 |---|---|---|
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
-| [Mod 1.4.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.4.0/Stillwater-1.4.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
+| [Mod 1.5.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.5.0/Stillwater-1.5.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 
 No GitHub sign-in is needed to download. Use your own Minecraft Java account and **only play on servers that allow automated fishing**. Bedrock Edition is unsupported.
 
@@ -29,7 +29,9 @@ Fishing spot → Auto-recover snags is on by default. When the hook catches a pl
 
 Use Minecraft Java 26.4, Java 25+, Fabric Loader 0.20.1+ and Fabric API 0.169.3+ for 26.4. Close the game, remove any older Stillwater or `batch-grindstone` JAR, put the new JAR in the instance's `mods` folder and launch Fabric. Keep Fabric API installed.
 
-- **Enchantment planner (Y)**　Open and close nearby chests, barrels or shulker boxes. Press `Y` and choose your own gear, an example or books only. Select enchantments, adjust target levels with `− / +` or use the recommended picks. Books nearby lists inventory slots and container coordinates. Hover over Anvil steps to see left and right inputs, level costs and the result. Perform the steps manually. The client uses last-seen contents of opened containers within 10 blocks. Reopen to refresh. Leaving the world or changing dimensions clears the cache. Cursed books are skipped. Check actual costs at the anvil.
+- **Enchantment planner (Y)**　Open and close nearby chests, barrels or shulker boxes. Press `Y` to select gear or Books only. Pick enchantments and adjust levels with `− / +`, or use the recommended picks. The planner skips cursed books. Example gear is for estimates only.
+- **Get books**　Follow the container coordinates, rows and slots. Take the gold-outlined books manually. The guide uses last-seen contents of containers opened within 10 blocks in the same dimension. Open and close containers to refresh. Leaving the world or changing dimensions clears the history. Viewing the guide costs no XP.
+- **Auto craft at an anvil**　Follow the Anvil steps manually or run Auto craft separately. Put the books and gear in your bag or hotbar. In `Y`, select your actual item or Books only. Clear the anvil and cursor. Select **Auto craft preview**, check the inputs, result and total level cost, then confirm. You can stop between steps. Completed steps cannot be undone. Only use automation where allowed.
 - **Seated fishing**　Sit in a stationary minecart or boat, aim a rod at the water and right-click or press `J`. Dismounting, changing vehicles or moving more than one block from the start stops fishing.
 - Right-click to cast and start. Reel in manually to stop. Default keys are `J` for fishing and `K` for auto-eat.
 - Open a chest to take enchanted gear, sort catches or store items by category. Matching items you already carry may also be deposited.

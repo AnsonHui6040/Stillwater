@@ -6,10 +6,10 @@
 
 | 下載 | 平台 | 開啟 |
 |---|---|---|
-| [App 0.4.5 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.5/Stillwater-0.4.5-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
-| [App 0.4.5 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.5/Stillwater-0.4.5-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
-| [App 0.4.5 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.5/Stillwater-0.4.5-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
-| [Mod 1.3.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.5/Stillwater-1.3.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
+| [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
+| [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
+| [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
+| [Mod 1.3.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-1.3.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 
 ## 繁體中文
 
@@ -27,7 +27,7 @@ App 在你的電腦上連接伺服器，透過本機瀏覽器面板操作。可�
 
 **注意**　背包滿了不會自動停止。建議先試釣幾竿，確認魚鉤落水和收集裝置正常。請勿分享登入碼、面板網址或 `.stillwater` 資料夾。登入憑證只保留在程式記憶體，完全退出或授權到期後需要重新登入。
 
-「釣點設定 → 卡鉤自動恢復」預設開啟。勾到玩家或生物時，App 會切走釣竿，等伺服器確認魚鉤消失，再按原方向重拋。連續重試分別等 3、10、30 秒，三次後仍卡鉤就會暫停。請用主手拿竿，副手不要放釣竿，快捷欄留一格空位或放其他物品。無法切換或 5 秒內未確認鬆鉤時，會按自動重連設定處理。手動暫停或受傷後不會自行恢復。
+「釣點設定 → 卡鉤自動恢復」預設開啟。勾到玩家或生物時，App 會切走釣竿，等伺服器確認魚鉤消失，再按原方向重拋。連續卡鉤時依次等 3 秒、30 秒、15 分鐘、30 分鐘，之後由 3 秒重新循環。有魚上鉤亦會重設。自動重連會保留剩餘時間。請用主手拿竿，副手不要放釣竿，快捷欄留一格空位或放其他物品。無法鬆鉤時會按自動重連設定處理。手動暫停或受傷後不會自行恢復。
 
 ### Fabric Mod · 在遊戲內使用
 

@@ -1,21 +1,59 @@
 # Stillwater · Minecraft Java 26.4
 
-[繁體中文](README.md)　·　**English**　·　[ภาษาไทย](README.th.md)
+[繁體中文](README.md)　·　[English](README.en.md)　·　[ภาษาไทย](README.th.md)
 
-**[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/latest) · [Mod 1.6.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.6.1)**
-
-**Auto-fishing for Minecraft Java.** Choose the standalone app to fish with Minecraft closed, or the Fabric mod for in-game fishing, chest sorting, batch disenchanting and automatic anvil crafting.
+Use the **Fabric mod** in Minecraft to fetch enchanted books, craft at an anvil, fish and sort chests. Choose the **standalone app** to fish with Minecraft closed. Each works independently.
 
 | Download | Platform | Open |
 |---|---|---|
+| [Mod 1.6.1 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.6.1/Stillwater-1.6.1-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
-| [Mod 1.6.1 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.6.1/Stillwater-1.6.1-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 
-No GitHub sign-in is needed to download. Use your own Minecraft Java account and **only play on servers that allow automated fishing**. Bedrock Edition is unsupported.
+[Mod 1.6.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.6.1) · [JAR SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.6.1/Stillwater-1.6.1-SHA256.txt) · [App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)
 
-### Standalone app
+Downloads require no GitHub sign-in. Use your own Minecraft Java account and only automate actions allowed by your server. Bedrock Edition is unsupported.
+
+## Fabric Mod 1.6.1
+
+**Requirements**　Minecraft Java 26.4, Java 25+, Fabric Loader 0.20.1+ and Fabric API 0.169.3+ for 26.4.
+
+Close the game. In the `mods` folder of the instance you play, remove the previous Stillwater or `batch-grindstone` JAR and add `Stillwater-1.6.1-fabric-26.4.jar`. Keep Fabric API installed. Launch the game with Fabric. Only the client needs the mod.
+
+### Auto fetch
+
+**Press `Y` to open the enchantment planner. Auto fetch sits immediately left of Close at the bottom of every page.** Fetching books costs no XP. Anvil crafting starts only when you confirm it separately.
+
+1. **Record containers.** Open and close nearby chests, barrels or shulker boxes. The planner uses last-seen contents within 10 blocks in the same dimension. Reopen a container to refresh it. Leaving the world or changing dimensions clears the records.
+2. **Choose a goal.** Close other screens, press `Y` and select your gear or **Books only**. Pick enchantments and adjust levels with `− / +`, or select **Use picks**. The planner skips cursed books. Example gear is for estimates only.
+3. **Review the list.** From **Enchants**, press **Auto fetch** to see coordinates, slots and book names. To take books manually, open the listed containers and look for gold outlines.
+4. **Start walking.** On **Get books**, press **Auto fetch × count**. Your character walks on level ground, opens the containers, takes only the missing books and tries to return to the start. Move or press `Esc` to stop.
+
+| What you see | What to do |
+|---|---|
+| No button | Check that the title shows `Stillwater 1.6.1`. If `Y` opens another mod, search for Stillwater in Key Binds and reassign the enchantment planner. |
+| Grey button | Read the message below the list. Select a goal first. If all books are in your inventory, go straight to the anvil. |
+| Missing books or no records | Move closer, open and close the containers, then press `Y`. Check the listed shortages, supply the missing books or lower the target level. |
+| Full inventory or offhand book | Free up enough slots, move offhand books into your inventory and reopen the planner. |
+| Fetch stops on the way | Check for a level path to each container. Reopen any container whose contents changed. |
+
+### Anvil crafting
+
+Already have the materials? Skip fetching. For manual crafting, hover over each step on **Anvil** to see the left and right inputs, result and level cost.
+
+1. Put books and gear in your inventory or hotbar. Press `Y`, select the actual item or **Books only**, then set your goals.
+2. Open an anvil, clear both input slots and your cursor, then select **Stillwater · Auto craft preview**.
+3. Check the materials, result and total level cost before selecting **Confirm**. A changed cost or result stops the run. **Completed steps cannot be undone.**
+
+### Fishing, storage and the grindstone
+
+- **Seated fishing**　Sit in a stationary minecart or boat, aim a rod at the water and right-click or press `J`. Dismounting, changing vehicles or moving more than one block from the start stops fishing.
+- Right-click to cast and start. Reel in manually to stop. Default keys are `J` for fishing and `K` for auto-eat.
+- Open a chest to take enchanted gear, sort catches or store items by category. Matching items you already carry may also be deposited.
+- Preview gear at an empty grindstone. Click gold outlines to exclude items. **Confirming permanently removes non-curse enchantments.** Stay nearby to collect XP.
+
+## Standalone app
 
 1. Join the server in Minecraft, stand somewhere safe facing water, put a rod with more than 5 durability and bread in the hotbar, leave inventory space, then disconnect.
 2. Extract the **entire ZIP** and open the launcher listed above. Keep the computer awake and online. Minecraft can stay closed.
@@ -25,19 +63,7 @@ No GitHub sign-in is needed to download. Use your own Minecraft Java account and
 
 Fishing spot → Auto-recover snags is on by default. When the hook catches a player or mob, the app switches away from the rod, waits for the server to remove the hook and casts in the original direction. Consecutive snags trigger waits of 3 seconds, 30 seconds, 15 minutes and 30 minutes, then the cycle repeats from 3 seconds. A bite resets the cycle. Auto-reconnect preserves the remaining wait. Use a main-hand rod, keep rods out of the offhand and leave one hotbar slot empty or with a different item. If the hook stays stuck, your reconnect setting applies. Manual pauses and taking damage still stop fishing.
 
-### In-game Fabric mod
-
-Use Minecraft Java 26.4, Java 25+, Fabric Loader 0.20.1+ and Fabric API 0.169.3+ for 26.4. Close the game, remove any older Stillwater or `batch-grindstone` JAR, put the new JAR in the instance's `mods` folder and launch Fabric. Keep Fabric API installed.
-
-- **Enchantment planner (Y)**　Open and close nearby chests, barrels or shulker boxes. Press `Y` to select gear or Books only. Pick enchantments and adjust levels with `− / +`, or use the recommended picks. The planner skips cursed books. Example gear is for estimates only.
-- **Auto fetch**　Press `Y`. Every page has **Auto fetch** immediately left of **Close**. Choose enchantments and levels, press **Auto fetch** to review the list, then press **Auto fetch × count** on the **Get books** page to start. If disabled, the panel explains why. Open and close containers once to record them. Only containers within 10 blocks in the same dimension are considered. Changing dimensions or leaving the world clears the records. Your character walks on level ground, opens containers, takes only the required books and tries to return. Move or press `Esc` to stop. Fetching never starts the anvil or spends XP.
-- **Auto craft at an anvil**　Follow the Anvil steps manually or run Auto craft separately. Put the books and gear in your bag or hotbar. In `Y`, select your actual item or Books only. Clear the anvil and cursor. Select **Auto craft preview**, check the inputs, result and total level cost, then confirm. You can stop between steps. Completed steps cannot be undone. Only use automation where allowed.
-- **Seated fishing**　Sit in a stationary minecart or boat, aim a rod at the water and right-click or press `J`. Dismounting, changing vehicles or moving more than one block from the start stops fishing.
-- Right-click to cast and start. Reel in manually to stop. Default keys are `J` for fishing and `K` for auto-eat.
-- Open a chest to take enchanted gear, sort catches or store items by category. Matching items you already carry may also be deposited.
-- Preview gear at an empty grindstone. Click gold outlines to exclude items. **Confirming permanently removes non-curse enchantments.** Stay nearby to collect XP.
-
-### Updates
+## Updates
 
 If **Update now** is grey on 0.4.1–0.4.3, select **Back → Disconnect** (or **Cancel retry**), then **Update → Update now**. Pausing keeps you connected. Stay signed in.
 

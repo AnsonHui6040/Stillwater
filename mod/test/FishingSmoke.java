@@ -1,0 +1,162 @@
+package hk.anson.grind;
+import static org.mockito.Mockito.*;
+import net.minecraft.client.*;
+import net.minecraft.client.gui.Gui;
+import net.minecraft.client.multiplayer.*;
+import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.world.*;
+import net.minecraft.world.entity.EntityEquipment;
+import net.minecraft.world.entity.player.*;
+import net.minecraft.world.food.FoodData;
+import net.minecraft.world.item.*;
+import net.minecraft.world.phys.Vec3;
+import static hk.anson.grind.BatchFishingPlan.Action.*;
+
+/** Exercise fishing decisions and recovery timing. */
+final class FishingSmoke {
+    static void run() throws Exception {
+        var plan=new BatchFishingPlan();
+        assert plan.advance(false,false,false,false)==CAST;
+        for(int i=0;i<60;i++) assert plan.advance(false,false,false,false)==WAIT;
+        assert plan.advance(false,false,false,false)==CAST;
+        assert plan.advance(true,true,false,false)==WAIT;
+        assert plan.advance(true,true,true,false)==REEL;
+        assert plan.advance(true,true,true,false)==WAIT;
+        for(int i=0;i<20;i++) assert plan.advance(false,false,false,false)==WAIT;
+        assert plan.advance(false,false,false,false)==CAST;
+        for(int i=0;i<1799;i++) assert plan.advance(true,true,false,false)==WAIT;
+        assert plan.advance(true,true,false,false)==REEL;
+        plan.reset();
+        for(int f=0;f<3;f++) {
+            for(int i=0;i<59;i++) assert plan.advance(true,false,false,false)==WAIT;
+            assert plan.advance(true,false,false,false)==REEL;
+            for(int i=0;i<20;i++) assert plan.advance(false,false,false,false)==WAIT;
+            assert plan.advance(false,false,false,false)==(f<2?CAST:STOP);
+        }
+        plan.reset();
+        assert plan.advance(true,true,false,true)==STOP;
+        for(Item bad:new Item[]{Items.PUFFERFISH,Items.ROTTEN_FLESH,Items.GOLDEN_APPLE,Items.CHORUS_FRUIT,Items.SPIDER_EYE,Items.SUSPICIOUS_STEW})
+            assert !BatchFishing.food(new ItemStack(bad));
+        assert BatchFishing.food(new ItemStack(Items.BREAD));
+        assert BatchFishing.food(new ItemStack(Items.COOKED_COD));
+        var rod=new ItemStack(Items.FISHING_ROD);
+        rod.setDamageValue(rod.getMaxDamage()-5);
+        assert !BatchFishing.goodRod(rod);
+        rod.setDamageValue(0);
+        System.out.println("PASS: fishing bite, lag, timeout, wall, snag, safe food, low durability");
+        var p=mock(LocalPlayer.class);
+        var mc=mock(Minecraft.class);
+        mc.player=p; mc.gameMode=mock(MultiPlayerGameMode.class); mc.level=mock(ClientLevel.class);
+        var opt=mock(Options.class);
+        field(Minecraft.class,mc,"options",opt);
+        field(Minecraft.class,mc,"gui",mock(Gui.class));
+        var use=new ToggleKeyMapping("test.use",14,KeyMapping.Category.GAMEPLAY,()->true,false);
+        field(Options.class,opt,"keyUse",use);
+        field(Options.class,opt,"keyAttack",mock(KeyMapping.class));
+        var f=new BatchFishing();
+        var key=mock(KeyMapping.class);
+        when(key.consumeClick()).thenReturn(true,false);
+        field(BatchFishing.class,f,"fishKey",key);
+        field(BatchFishing.class,f,"eatKey",mock(KeyMapping.class));
+        var inv=new Inventory(p,new EntityEquipment());
+        inv.setSelectedSlot(2); inv.setItem(2,rod); inv.setItem(0,new ItemStack(Items.PUFFERFISH)); inv.setItem(6,new ItemStack(Items.BREAD));
+        when(p.getInventory()).thenReturn(inv);
+        when(p.isAlive()).thenReturn(true);
+        when(p.getMainHandItem()).thenAnswer(x->inv.getSelectedItem());
+        when(p.getItemInHand(InteractionHand.MAIN_HAND)).thenAnswer(x->inv.getSelectedItem());
+        when(p.getOffhandItem()).thenReturn(ItemStack.EMPTY);
+        when(p.position()).thenReturn(Vec3.ZERO);
+        when(p.getXRot()).thenReturn(19f);
+        when(p.getYRot()).thenReturn(41f);
+        when(p.getAbilities()).thenReturn(new Abilities());
+        var hunger=new FoodData();
+        hunger.setFoodLevel(15);
+        when(p.getFoodData()).thenReturn(hunger);
+        when(p.getUsedItemHand()).thenReturn(InteractionHand.MAIN_HAND);
+        boolean[] chewing={false};
+        when(p.isUsingItem()).thenAnswer(x->chewing[0]);
+        int[] casts={0};
+        when(mc.gameMode.useItem(p,InteractionHand.MAIN_HAND)).thenAnswer(x->{
+            if (inv.getSelectedSlot()==6) chewing[0]=true;
+            else if(inv.getSelectedSlot()==2) casts[0]++;
+            else throw new AssertionError();
+            return InteractionResult.SUCCESS;
+        });
+        f.tick(mc);
+        assert inv.getSelectedSlot()==6 && use.isDown() && chewing[0];
+        f.tick(mc); chewing[0]=false; hunger.setFoodLevel(20); f.tick(mc);
+        assert inv.getSelectedSlot()==2 && !use.isDown();
+        when(p.getXRot()).thenReturn(-52f); when(p.getYRot()).thenReturn(128f);
+        for(int i=0;i<10;i++) f.tick(mc);
+        verify(p,atLeast(10)).setXRot(19f);
+        verify(p,atLeast(10)).setYRot(41f);
+        assert casts[0]==1;
+        when(p.position()).thenReturn(new Vec3(5,0,0));
+        for(int i=0;i<80;i++) f.tick(mc);
+        assert casts[0]==1;
+        // No J presses from this point on. Failed actions must not arm fishing.
+        int[] manual={0};
+        java.util.function.Supplier<InteractionResult> cast=()->{manual[0]++;return InteractionResult.SUCCESS;};
+        f.onRodUse(mc,InteractionHand.MAIN_HAND,()->InteractionResult.PASS);
+        f.tick(mc);
+        assert casts[0]==1;
+        use.setDown(true);
+        f.onRodUse(mc,InteractionHand.MAIN_HAND,cast);
+        for(int i=0;i<8;i++) f.tick(mc);
+        f.onRodUse(mc,InteractionHand.MAIN_HAND,cast);
+        assert manual[0]==1;
+        use.setDown(true); // toggle-use released
+        for(int i=0;i<60;i++) f.tick(mc);
+        assert casts[0]==1;
+        f.tick(mc);
+        assert casts[0]==2;
+        p.fishing=mock(net.minecraft.world.entity.projectile.FishingHook.class);
+        f.onRodUse(mc,InteractionHand.MAIN_HAND,cast);
+        p.fishing=null;
+        for(int i=0;i<75;i++) f.tick(mc);
+        assert manual[0]==2 && casts[0]==2;
+        when(p.getItemInHand(InteractionHand.OFF_HAND)).thenReturn(rod);
+        when(mc.gameMode.useItem(p,InteractionHand.OFF_HAND)).thenReturn(InteractionResult.SUCCESS);
+        f.onRodUse(mc,InteractionHand.OFF_HAND,cast);
+        for(int i=0;i<61;i++) f.tick(mc);
+        verify(mc.gameMode,times(1)).useItem(p,InteractionHand.OFF_HAND);
+        assert manual[0]==3 && casts[0]==2;
+        var cart=mock(net.minecraft.world.entity.vehicle.minecart.Minecart.class);
+        var boat=mock(net.minecraft.world.entity.vehicle.boat.Boat.class);
+        when(p.isPassenger()).thenReturn(true);
+        when(p.getVehicle()).thenReturn(cart);
+        when(p.position()).thenReturn(Vec3.ZERO);
+        f.onRodUse(mc,InteractionHand.MAIN_HAND,cast);
+        var bite=mock(net.minecraft.world.entity.projectile.FishingHook.class,
+                withSettings().extraInterfaces(hk.anson.grind.mixin.BatchHookAccessor.class));
+        when(((hk.anson.grind.mixin.BatchHookAccessor)bite).batchGrindstone$biting()).thenReturn(true);
+        when(bite.blockPosition()).thenReturn(net.minecraft.core.BlockPos.ZERO);
+        when(mc.level.getFluidState(net.minecraft.core.BlockPos.ZERO)).thenReturn(mock(net.minecraft.world.level.material.FluidState.class));
+        p.fishing=bite;
+        int start=casts[0];
+        f.tick(mc);
+        assert casts[0]==start+1 : "reel in cart";
+        p.fishing=null;
+        when(p.position()).thenReturn(new Vec3(0.2,0,0));
+        for(int i=0;i<21;i++) f.tick(mc);
+        assert casts[0]==start+2 : "recast in cart";
+        when(p.getVehicle()).thenReturn(null);
+        when(p.isPassenger()).thenReturn(false);
+        for (int i=0;i<65;i++) f.tick(mc);
+        assert casts[0]==start+2 : "dismount stops";
+        when(p.getVehicle()).thenReturn(boat);
+        when(p.isPassenger()).thenReturn(true);
+        when(key.consumeClick()).thenReturn(true,false);
+        f.tick(mc);
+        assert casts[0]==start+3 : "J starts while seated";
+        when(p.position()).thenReturn(new Vec3(1.3,0,0));
+        for (int i=0;i<65;i++) f.tick(mc);
+        assert casts[0]==start+3 : "drift stops";
+        System.out.println("PASS: minecart right-click, bite, reel, recast, dismount, boat J and drift protection");
+        System.out.println("PASS: manual use, key repeat suppression, spawn delay, recovery, manual reel stop, offhand");
+        System.out.println("PASS: hunger 15, meal, release toggle-use, restore rod, correct mouse drift, cast, stop on movement");
+    }
+    static void field(Class<?> c,Object o,String name,Object value) throws Exception {
+        var field=c.getDeclaredField(name);field.setAccessible(true);field.set(o,value);
+    }
+}

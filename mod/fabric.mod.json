@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "batch_grindstone",
+  "version": "1.7.1",
+  "license": "MIT",
+  "authors": ["AnsonHui6040"],
+  "contact": {
+    "sources": "https://github.com/AnsonHui6040/Stillwater/tree/main/mod"
+  },
+  "icon": "assets/batch_grindstone/icon.png",
+  "name": "Stillwater",
+  "description": "Automatic book retrieval, automatic anvil crafting, enchantment planner, auto-fishing, auto-eating, catch sorting and batch disenchanting. / 自動取書、鐵砧自動合成、附魔規劃、自動釣魚、進食、漁獲整理及批量除魔。 / หยิบหนังสืออัตโนมัติ ตีบวกอัตโนมัติ วางแผนมนตร์ ตกปลาและกินอัตโนมัติ จัดของและลบมนตร์หลายชิ้น",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "hk.anson.grind.BatchClient"
+    ]
+  },
+  "depends": {
+    "minecraft": "26.4",
+    "fabricloader": ">=0.20.1",
+    "fabric-screen-api-v1": ">=6.0.8",
+    "java": ">=25",
+    "fabric-api": ">=0.169.3"
+  },
+  "mixins": [
+    "batch-grindstone.mixins.json"
+  ]
+}

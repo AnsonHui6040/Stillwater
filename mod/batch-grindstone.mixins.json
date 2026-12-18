@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "hk.anson.grind.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["BatchRodUseMixin", "BatchHookAccessor", "BatchXPlusMixin", "BatchCostMixin", "BatchWalkMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -8,10 +8,10 @@
 
 | ดาวน์โหลด · ZIP | แพลตฟอร์ม | เปิดไฟล์ |
 |---|---|---|
-| [App 0.4.5 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.5/Stillwater-0.4.5-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
-| [App 0.4.5 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.5/Stillwater-0.4.5-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
-| [App 0.4.5 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.5/Stillwater-0.4.5-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
-| [Mod 1.3.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.5/Stillwater-1.3.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
+| [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
+| [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
+| [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
+| [Mod 1.3.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-1.3.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 
 ดาวน์โหลดได้โดยไม่ต้องลงชื่อเข้าใช้ GitHub ใช้บัญชี Minecraft Java ของตัวเองและ **ใช้เฉพาะเซิร์ฟเวอร์ที่อนุญาตให้ตกปลาอัตโนมัติ** ไม่รองรับ Bedrock Edition
 
@@ -23,7 +23,7 @@
 4. แอปจะเหวี่ยงเบ็ด ดึงเบ็ด กินอาหาร และเปลี่ยนไปใช้เบ็ดสำรอง ตั้งจำนวนครั้งที่จะเชื่อมต่อใหม่และบันทึกทิศทางได้ การบันทึกจุดจะไม่ย้ายตัวละคร แอปยังตกปลาต่อเมื่อกระเป๋าเต็ม
 5. ปิดแท็บแล้วแอปยังทำงานอยู่ เลือก **ตัดการเชื่อมต่อ** ก่อนเข้าเกมด้วยบัญชีเดิม หรือ **ปิดโปรแกรม** เพื่อออกทั้งหมด
 
-จุดตกปลา → แก้เบ็ดเกี่ยวอัตโนมัติ เปิดไว้โดยค่าเริ่มต้น เมื่อเบ็ดเกี่ยวผู้เล่นหรือม็อบ แอปจะสลับไปช่องอื่น รอให้เซิร์ฟเวอร์นำเบ็ดออก แล้วเหวี่ยงใหม่ในทิศเดิม โดยรอ 3, 10 และ 30 วินาทีตามลำดับ หากยังเกี่ยวอีกจะหยุดพัก ให้ถือเบ็ดในมือหลักเท่านั้นและเว้นช่องว่างหรือใส่ของอื่นไว้หนึ่งช่องในแถบลัด หากสลับช่องไม่ได้หรือเบ็ดไม่หลุดใน 5 วินาที แอปจะทำตามการตั้งค่าเชื่อมต่อใหม่ หากกดพักเองหรือได้รับความเสียหาย แอปจะไม่เริ่มตกปลาเอง
+จุดตกปลา → แก้เบ็ดเกี่ยวอัตโนมัติ เปิดไว้โดยค่าเริ่มต้น เมื่อเบ็ดเกี่ยวผู้เล่นหรือม็อบ แอปจะสลับไปช่องอื่น รอให้เซิร์ฟเวอร์นำเบ็ดออก แล้วเหวี่ยงใหม่ในทิศเดิม หากเบ็ดเกี่ยวติดกันจะรอ 3 วินาที 30 วินาที 15 นาที และ 30 นาที แล้ววนกลับไปเริ่มที่ 3 วินาที เมื่อปลากินเบ็ดจะเริ่มนับใหม่ การเชื่อมต่อใหม่อัตโนมัติจะรักษาเวลารอที่เหลือไว้ ให้ถือเบ็ดในมือหลักเท่านั้นและเว้นช่องว่างหรือใส่ของอื่นไว้หนึ่งช่องในแถบลัด หากเบ็ดไม่หลุด แอปจะทำตามการตั้งค่าเชื่อมต่อใหม่ หากกดพักเองหรือได้รับความเสียหาย แอปจะไม่เริ่มตกปลาเอง
 
 ### ม็อด Fabric ในเกม
 

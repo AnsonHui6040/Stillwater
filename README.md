@@ -9,7 +9,7 @@
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
-| [Mod 1.3.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-1.3.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
+| [Mod 1.4.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.4.0/Stillwater-1.4.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 
 ## 繁體中文
 
@@ -33,6 +33,8 @@ App 在你的電腦上連接伺服器，透過本機瀏覽器面板操作。可�
 
 安裝 Minecraft Java 26.4、Java 25 或以上、Fabric Loader 0.20.1 或以上，以及適用於 26.4 的 Fabric API 0.169.3 或以上。關閉遊戲，移除舊版 Stillwater 或 `batch-grindstone`，將新 JAR 放入遊戲實例的 `mods` 資料夾，保留 Fabric API，再用 Fabric 啟動。
 
+- **附魔規劃（Y）**　先打開再關閉附近嘅箱、木桶或界伏盒。按 `Y`，揀實際裝備、全新裝備範例或者「只合書」。剔選附魔，用 `− / +` 調目標等級，或者按「套用推薦」。在「附近附魔書」查看背包、箱座標及格位。「鐵砧步驟」顯示左右材料、每步費用、總級數同欠幾級，指向各步可睇詳情。請自己操作鐵砧。只用同一維度、距離 10 格內曾開過嘅箱嘅最後記錄，重開箱更新，離線或轉維度會清除。計劃會跳過帶詛咒嘅書，費用以實際鐵砧為準。
+- **坐低釣魚**　坐定礦車或船後，手持釣竿望向水面按右鍵，或者按 `J` 開始。離座、轉乘、離開起點超過一格都會停止。
 - **釣魚**　手持釣竿對準水面，按右鍵拋竿即啟動，手動收竿會停止。預設按 `J` 切換自動釣魚，按 `K` 切換自動進食。
 - **開箱**　一鍵收取附魔工具、整理箱內漁獲，或按類別存入物品。存入前留意背包內原有的弓、釣竿及附魔書也可能符合分類。
 - **砂輪**　先清空砂輪和游標上的物品，再預覽。點擊金框可排除要保留的裝備。**確認後會永久移除非詛咒附魔**，請留在砂輪旁拾取經驗。

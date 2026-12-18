@@ -11,7 +11,7 @@
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
-| [Mod 1.3.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-1.3.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
+| [Mod 1.4.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.4.0/Stillwater-1.4.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 
 No GitHub sign-in is needed to download. Use your own Minecraft Java account and **only play on servers that allow automated fishing**. Bedrock Edition is unsupported.
 
@@ -29,6 +29,8 @@ Fishing spot → Auto-recover snags is on by default. When the hook catches a pl
 
 Use Minecraft Java 26.4, Java 25+, Fabric Loader 0.20.1+ and Fabric API 0.169.3+ for 26.4. Close the game, remove any older Stillwater or `batch-grindstone` JAR, put the new JAR in the instance's `mods` folder and launch Fabric. Keep Fabric API installed.
 
+- **Enchantment planner (Y)**　Open and close nearby chests, barrels or shulker boxes. Press `Y` and choose your own gear, an example or books only. Select enchantments, adjust target levels with `− / +` or use the recommended picks. Books nearby lists inventory slots and container coordinates. Hover over Anvil steps to see left and right inputs, level costs and the result. Perform the steps manually. The client uses last-seen contents of opened containers within 10 blocks. Reopen to refresh. Leaving the world or changing dimensions clears the cache. Cursed books are skipped. Check actual costs at the anvil.
+- **Seated fishing**　Sit in a stationary minecart or boat, aim a rod at the water and right-click or press `J`. Dismounting, changing vehicles or moving more than one block from the start stops fishing.
 - Right-click to cast and start. Reel in manually to stop. Default keys are `J` for fishing and `K` for auto-eat.
 - Open a chest to take enchanted gear, sort catches or store items by category. Matching items you already carry may also be deposited.
 - Preview gear at an empty grindstone. Click gold outlines to exclude items. **Confirming permanently removes non-curse enchantments.** Stay nearby to collect XP.

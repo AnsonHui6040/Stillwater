@@ -1,3 +1,5 @@
+<img src="assets/stillwater.png" alt="Stillwater" width="96" height="96" />
+
 # Stillwater · Minecraft Java 26.4
 
 [繁體中文](README.md)　·　[English](README.en.md)　·　[ภาษาไทย](README.th.md)
@@ -6,20 +8,22 @@
 
 | 下載 | 平台 | 開啟 |
 |---|---|---|
-| [Mod 1.6.1 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.6.1/Stillwater-1.6.1-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
+| [Mod 1.7.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.0/Stillwater-1.7.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
 
-[Mod 1.6.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.6.1) · [JAR SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.6.1/Stillwater-1.6.1-SHA256.txt) · [App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)
+[Mod 1.7.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.0) · [JAR SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.0/Stillwater-1.7.0-SHA256.txt) · [App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)
 
 下載毋須登入 GitHub。請使用自己嘅 Minecraft Java 帳號，只喺伺服器允許嘅範圍內使用自動功能。唔支援基岩版。
 
-## Fabric Mod 1.6.1
+## Fabric Mod 1.7.0
+
+**語言**　在 Minecraft「選項 → 語言」揀好語言並套用，再按 `Y` 開啟面板。Stillwater 會跟住遊戲轉，毋須另外裝語言包。支援繁體中文（香港）、繁體中文（台灣）、簡體中文、英文（美國）、泰文、日文、韓文、西班牙文（西班牙）同葡萄牙文（巴西）。香港版用「魚竿、三文魚」，台灣版用「釣竿、鮭魚」。未支援嘅語言會顯示英文。
 
 **安裝要求**　Minecraft Java 26.4、Java 25 或以上、Fabric Loader 0.20.1 或以上、適用於 26.4 嘅 Fabric API 0.169.3 或以上。
 
-關閉遊戲，喺你使用嘅遊戲實例 `mods` 資料夾移走舊版 Stillwater 或 `batch-grindstone`，放入 `Stillwater-1.6.1-fabric-26.4.jar`。保留 Fabric API，再用 Fabric 啟動遊戲。只需安裝喺客戶端。
+關閉遊戲，喺你使用嘅遊戲實例 `mods` 資料夾移走舊版 Stillwater 或 `batch-grindstone`，放入 `Stillwater-1.7.0-fabric-26.4.jar`。保留 Fabric API，再用 Fabric 啟動遊戲。只需安裝喺客戶端。
 
 ### 自動取書
 
@@ -32,7 +36,7 @@
 
 | 遇到嘅情況 | 點處理 |
 |---|---|
-| 搵唔到按鈕 | 確認面板標題有 `Stillwater 1.6.1`。如果 `Y` 開咗其他模組，到按鍵設定搜尋 Stillwater，重新指定「附魔規劃」。 |
+| 搵唔到按鈕 | 確認面板標題有 `Stillwater 1.7.0`。如果 `Y` 開咗其他模組，到按鍵設定搜尋 Stillwater，重新指定「附魔規劃」。 |
 | 按鈕變灰 | 睇清單下方嘅提示。未揀目標就先選附魔。如果書已經喺背包，直接去鐵砧。 |
 | 缺書或未有記錄 | 企近箱子，重新開箱再關閉。按 `Y` 查看仲差幾多本，補齊材料或調低目標等級。 |
 | 背包滿或書喺副手 | 騰出足夠空格，將副手嘅書放入背包，再按 `Y`。 |

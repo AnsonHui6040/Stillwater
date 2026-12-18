@@ -1,3 +1,5 @@
+<img src="assets/stillwater.png" alt="Stillwater" width="96" height="96" />
+
 # Stillwater · Minecraft Java 26.4
 
 [繁體中文](README.md)　·　[English](README.en.md)　·　[ภาษาไทย](README.th.md)
@@ -6,20 +8,22 @@ Use the **Fabric mod** in Minecraft to fetch enchanted books, craft at an anvil,
 
 | Download | Platform | Open |
 |---|---|---|
-| [Mod 1.6.1 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.6.1/Stillwater-1.6.1-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
+| [Mod 1.7.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.0/Stillwater-1.7.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
 
-[Mod 1.6.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.6.1) · [JAR SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.6.1/Stillwater-1.6.1-SHA256.txt) · [App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)
+[Mod 1.7.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.0) · [JAR SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.0/Stillwater-1.7.0-SHA256.txt) · [App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)
 
 Downloads require no GitHub sign-in. Use your own Minecraft Java account and only automate actions allowed by your server. Bedrock Edition is unsupported.
 
-## Fabric Mod 1.6.1
+## Fabric Mod 1.7.0
+
+**Language**　Choose a language in Minecraft under **Options → Language**, apply it and press `Y` to open the planner. The mod follows the game automatically. It includes English (US), Traditional Chinese (Hong Kong and Taiwan, with separate wording), Simplified Chinese, Thai, Japanese, Korean, Spanish (Spain) and Portuguese (Brazil). Other locales fall back to English.
 
 **Requirements**　Minecraft Java 26.4, Java 25+, Fabric Loader 0.20.1+ and Fabric API 0.169.3+ for 26.4.
 
-Close the game. In the `mods` folder of the instance you play, remove the previous Stillwater or `batch-grindstone` JAR and add `Stillwater-1.6.1-fabric-26.4.jar`. Keep Fabric API installed. Launch the game with Fabric. Only the client needs the mod.
+Close the game. In the `mods` folder of the instance you play, remove the previous Stillwater or `batch-grindstone` JAR and add `Stillwater-1.7.0-fabric-26.4.jar`. Keep Fabric API installed. Launch the game with Fabric. Only the client needs the mod.
 
 ### Auto fetch
 
@@ -32,7 +36,7 @@ Close the game. In the `mods` folder of the instance you play, remove the previo
 
 | What you see | What to do |
 |---|---|
-| No button | Check that the title shows `Stillwater 1.6.1`. If `Y` opens another mod, search for Stillwater in Key Binds and reassign the enchantment planner. |
+| No button | Check that the title shows `Stillwater 1.7.0`. If `Y` opens another mod, search for Stillwater in Key Binds and reassign the enchantment planner. |
 | Grey button | Read the message below the list. Select a goal first. If all books are in your inventory, go straight to the anvil. |
 | Missing books or no records | Move closer, open and close the containers, then press `Y`. Check the listed shortages, supply the missing books or lower the target level. |
 | Full inventory or offhand book | Free up enough slots, move offhand books into your inventory and reopen the planner. |

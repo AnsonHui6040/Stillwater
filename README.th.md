@@ -1,3 +1,5 @@
+<img src="assets/stillwater.png" alt="Stillwater" width="96" height="96" />
+
 # Stillwater · Minecraft Java 26.4
 
 [繁體中文](README.md)　·　[English](README.en.md)　·　[ภาษาไทย](README.th.md)
@@ -6,20 +8,22 @@
 
 | ดาวน์โหลด | แพลตฟอร์ม | เปิดไฟล์ |
 |---|---|---|
-| [Mod 1.6.1 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.6.1/Stillwater-1.6.1-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
+| [Mod 1.7.0 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.0/Stillwater-1.7.0-fabric-26.4.jar) | Fabric · Java Edition 26.4 | `mods/` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | Windows x64 | `Stillwater.exe` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | macOS · Apple silicon | `Stillwater.command` |
 | [App 0.4.6 · ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | Linux x64 | `./Stillwater.sh` |
 
-[Mod 1.6.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.6.1) · [JAR SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.6.1/Stillwater-1.6.1-SHA256.txt) · [App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)
+[Mod 1.7.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.0) · [JAR SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.0/Stillwater-1.7.0-SHA256.txt) · [App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)
 
 ดาวน์โหลดได้โดยไม่ต้องลงชื่อเข้าใช้ GitHub ใช้บัญชี Minecraft Java ของคุณเอง และใช้ระบบอัตโนมัติเฉพาะที่เซิร์ฟเวอร์อนุญาต ไม่รองรับ Bedrock Edition
 
-## Fabric Mod 1.6.1
+## Fabric Mod 1.7.0
+
+**ภาษา**　เลือกภาษาใน Minecraft ที่ **ตัวเลือก → ภาษา** แล้วกดยืนยันและกด `Y` เพื่อเปิดหน้าวางแผน ม็อดจะเปลี่ยนตามเกมโดยอัตโนมัติ รองรับภาษาไทย อังกฤษ (สหรัฐฯ) จีนตัวเต็ม (ฮ่องกงและไต้หวัน แยกสำนวนกัน) จีนตัวย่อ ญี่ปุ่น เกาหลี สเปน (สเปน) และโปรตุเกส (บราซิล) หากยังไม่รองรับภาษาที่เลือก ม็อดจะแสดงภาษาอังกฤษ
 
 **สิ่งที่ต้องใช้**　Minecraft Java 26.4, Java 25 ขึ้นไป, Fabric Loader 0.20.1 ขึ้นไป และ Fabric API 0.169.3 ขึ้นไปสำหรับ 26.4
 
-ปิดเกม เปิดโฟลเดอร์ `mods` ของโปรไฟล์ที่ใช้เล่น นำไฟล์ Stillwater หรือ `batch-grindstone` รุ่นเก่าออก แล้วใส่ `Stillwater-1.6.1-fabric-26.4.jar` เก็บ Fabric API ไว้และเปิดเกมผ่าน Fabric ติดตั้งเฉพาะฝั่งผู้เล่น
+ปิดเกม เปิดโฟลเดอร์ `mods` ของโปรไฟล์ที่ใช้เล่น นำไฟล์ Stillwater หรือ `batch-grindstone` รุ่นเก่าออก แล้วใส่ `Stillwater-1.7.0-fabric-26.4.jar` เก็บ Fabric API ไว้และเปิดเกมผ่าน Fabric ติดตั้งเฉพาะฝั่งผู้เล่น
 
 ### หยิบหนังสืออัตโนมัติ
 
@@ -32,7 +36,7 @@
 
 | ปัญหา | วิธีแก้ |
 |---|---|
-| ไม่พบปุ่ม | ตรวจว่าชื่อหน้าจอแสดง `Stillwater 1.6.1` หากกด `Y` แล้วเปิดม็อดอื่น ให้ค้นหา Stillwater ในหน้าตั้งค่าปุ่มและเปลี่ยนปุ่มวางแผนมนตร์ |
+| ไม่พบปุ่ม | ตรวจว่าชื่อหน้าจอแสดง `Stillwater 1.7.0` หากกด `Y` แล้วเปิดม็อดอื่น ให้ค้นหา Stillwater ในหน้าตั้งค่าปุ่มและเปลี่ยนปุ่มวางแผนมนตร์ |
 | ปุ่มเป็นสีเทา | อ่านข้อความใต้รายการ เลือกเป้าหมายก่อน หากมีหนังสือครบในกระเป๋าแล้วให้ไปที่ทั่งได้เลย |
 | หนังสือไม่ครบหรือไม่มีข้อมูล | เข้าใกล้กล่อง เปิดแล้วปิดกล่อง จากนั้นกด `Y` ตรวจรายการที่ขาด หาหนังสือเพิ่มหรือลดระดับเป้าหมาย |
 | กระเป๋าเต็มหรือหนังสืออยู่ในมือรอง | เว้นช่องว่างให้พอ ย้ายหนังสือจากมือรองเข้ากระเป๋า แล้วเปิดหน้าวางแผนอีกครั้ง |

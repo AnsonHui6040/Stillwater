@@ -61,9 +61,9 @@
 
 ## 다운로드
 
-### Fabric Mod 1.7.3-beta.1
+### Fabric Mod 1.7.3
 
-**[Stillwater 1.7.3-beta.1 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-SHA256.txt) · [소스 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [소스 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
@@ -83,7 +83,7 @@ ZIP 전체를 풀고 운영 체제에 맞는 파일을 실행하세요. 본인�
 
 ## 업데이트
 
-**[Mod 1.7.3-beta.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3-beta.1)**　계획 화면을 세 단계로 간소화했습니다. 자동 수집 시 틈새로 보이는 상자를 열고 한 블록씩 오르내릴 수 있습니다.
+**[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　계획 화면을 세 단계로 간소화했습니다. 자동 수집 시 틈새로 보이는 상자를 열고 한 블록씩 오르내릴 수 있습니다.
 
 **[App 0.5.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.5.0)**　시작할 때 업데이트를 확인합니다. 연결을 끊고 업데이트하면 로그인 상태와 낚시 지점이 유지됩니다. 완전히 종료하거나 인증이 만료되면 다시 로그인하세요.
 

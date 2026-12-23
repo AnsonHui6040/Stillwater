@@ -61,9 +61,9 @@ Para pescar con Minecraft cerrado, deja el ordenador encendido y conectado a Int
 
 ## Descargas
 
-### Fabric Mod 1.7.3-beta.1
+### Fabric Mod 1.7.3
 
-**[Stillwater 1.7.3-beta.1 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-SHA256.txt) · [Código en ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [Código en ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
@@ -83,7 +83,7 @@ Extrae el ZIP completo y ejecuta el archivo de tu sistema. Inicia sesión con tu
 
 ## Actualizaciones
 
-**[Mod 1.7.3-beta.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3-beta.1)**　El planificador tiene tres pasos. La recogida automática permite abrir cofres visibles por rendijas y subir o bajar un bloque por paso.
+**[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　El planificador tiene tres pasos. La recogida automática permite abrir cofres visibles por rendijas y subir o bajar un bloque por paso.
 
 **[App 0.5.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.5.0)**　La aplicación busca actualizaciones al iniciar. La opción de desconectar y actualizar conserva la sesión y los puntos de pesca. Si cierras la aplicación por completo o caduca la sesión, vuelve a iniciar sesión.
 

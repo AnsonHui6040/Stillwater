@@ -61,9 +61,9 @@
 
 ## 下载
 
-### Fabric Mod 1.7.3-beta.1
+### Fabric Mod 1.7.3
 
-**[Stillwater 1.7.3-beta.1 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-SHA256.txt) · [源码 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [源码 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
@@ -83,7 +83,7 @@ Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](ht
 
 ## 更新
 
-**[Mod 1.7.3-beta.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3-beta.1)**　附魔规划简化为三步。自动取书可从缝隙开箱，每步最多上下一格。
+**[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　附魔规划简化为三步。自动取书可从缝隙开箱，每步最多上下一格。
 
 **[App 0.5.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.5.0)**　启动时自动检查更新。在线时选择“断开连接并更新”可保留登录状态和钓点。完全退出或授权过期后需要重新登录。
 

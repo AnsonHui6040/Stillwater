@@ -60,7 +60,7 @@
 
 | 遇到嘅情況 | 點處理 |
 |---|---|
-| 搵唔到按鈕 | 確認面板標題有 `Stillwater 1.7.3-beta.1`。如果 `Y` 開咗其他模組，到按鍵設定搵 Stillwater 分類，重新指定「附魔規劃」。 |
+| 搵唔到按鈕 | 確認面板標題有 `Stillwater 1.7.3`。如果 `Y` 開咗其他模組，到按鍵設定搵 Stillwater 分類，重新指定「附魔規劃」。 |
 | 按鈕變灰 | 睇清單下方嘅提示。未揀目標就先選附魔。如果書已經喺背包，直接去鐵砧。 |
 | 缺書或未有記錄 | 企近箱子，重新開箱再關閉。按 `Y` 查看仲差幾多本，補齊材料或調低目標等級。 |
 | 背包滿或書喺副手 | 騰出足夠空格，將副手嘅書放入背包，再按 `Y`。 |
@@ -74,9 +74,9 @@
 
 ## 下載
 
-### Fabric Mod 1.7.3-beta.1
+### Fabric Mod 1.7.3
 
-**[Stillwater 1.7.3-beta.1 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-SHA256.txt) · [原始碼 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [原始碼 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
@@ -113,7 +113,7 @@ App 在你的電腦上連接伺服器，透過本機瀏覽器面板操作。可�
 
 ## 更新
 
-**[Mod 1.7.3-beta.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3-beta.1)**　選附魔、取書、睇鐵砧步驟分成三步。自動取書會試箱邊嘅縫隙，每步最多上落一格。
+**[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　選附魔、取書、睇鐵砧步驟分成三步。自動取書會試箱邊嘅縫隙，每步最多上落一格。
 
 **[App 0.5.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.5.0)**　啟動時自動檢查更新。在線時揀「中斷連線並更新」可以保留登入同釣點。完全退出或登入過期後要重新登入。
 

@@ -61,9 +61,9 @@
 
 ## ダウンロード
 
-### Fabric Mod 1.7.3-beta.1
+### Fabric Mod 1.7.3
 
-**[Stillwater 1.7.3-beta.1 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-SHA256.txt) · [ソース ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [ソース ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
@@ -83,7 +83,7 @@ ZIP 全体を展開し、環境に合ったファイルを実行します。自�
 
 ## 更新
 
-**[Mod 1.7.3-beta.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3-beta.1)**　計画画面を3段階に整理しました。自動回収では隙間から見えるチェストを開き、1ブロックずつ段差を上り下りできます。
+**[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　計画画面を3段階に整理しました。自動回収では隙間から見えるチェストを開き、1ブロックずつ段差を上り下りできます。
 
 **[App 0.5.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.5.0)**　起動時に更新を確認します。接続中は切断して更新する操作でログイン状態と釣り場を保持できます。完全終了後や認証期限切れの際は再ログインが必要です。
 

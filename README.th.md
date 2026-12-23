@@ -60,7 +60,7 @@
 
 | ปัญหา | วิธีแก้ |
 |---|---|
-| ไม่พบปุ่ม | ตรวจว่าชื่อหน้าจอแสดง `Stillwater 1.7.3-beta.1` หากกด `Y` แล้วเปิดม็อดอื่น ให้เลื่อนไปที่หมวด Stillwater ในหน้าตั้งค่าปุ่มและเปลี่ยนปุ่มวางแผนมนตร์ |
+| ไม่พบปุ่ม | ตรวจว่าชื่อหน้าจอแสดง `Stillwater 1.7.3` หากกด `Y` แล้วเปิดม็อดอื่น ให้เลื่อนไปที่หมวด Stillwater ในหน้าตั้งค่าปุ่มและเปลี่ยนปุ่มวางแผนมนตร์ |
 | ปุ่มเป็นสีเทา | อ่านข้อความใต้รายการ เลือกเป้าหมายก่อน หากมีหนังสือครบในกระเป๋าแล้วให้ไปที่ทั่งได้เลย |
 | หนังสือไม่ครบหรือไม่มีข้อมูล | เข้าใกล้กล่อง เปิดแล้วปิดกล่อง จากนั้นกด `Y` ตรวจรายการที่ขาด หาหนังสือเพิ่มหรือลดระดับเป้าหมาย |
 | กระเป๋าเต็มหรือหนังสืออยู่ในมือรอง | เว้นช่องว่างให้พอ ย้ายหนังสือจากมือรองเข้ากระเป๋า แล้วเปิดหน้าวางแผนอีกครั้ง |
@@ -74,9 +74,9 @@
 
 ## ดาวน์โหลด
 
-### Fabric Mod 1.7.3-beta.1
+### Fabric Mod 1.7.3
 
-**[Stillwater 1.7.3-beta.1 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-SHA256.txt) · [ซอร์สโค้ด ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [ซอร์สโค้ด ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
@@ -109,7 +109,7 @@ Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](ht
 
 ## อัปเดต
 
-**[Mod 1.7.3-beta.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3-beta.1)**　หน้าวางแผนเหลือสามขั้นตอน ระบบหยิบหนังสืออัตโนมัติเปิดกล่องผ่านช่องว่างที่มองเห็นได้และเดินขึ้นลงทีละหนึ่งบล็อก
+**[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　หน้าวางแผนเหลือสามขั้นตอน ระบบหยิบหนังสืออัตโนมัติเปิดกล่องผ่านช่องว่างที่มองเห็นได้และเดินขึ้นลงทีละหนึ่งบล็อก
 
 **[App 0.5.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.5.0)**　แอปตรวจสอบรุ่นใหม่เมื่อเปิด เลือกตัดการเชื่อมต่อและอัปเดตเพื่อเก็บสถานะการเข้าสู่ระบบและจุดตกปลา หากปิดแอปทั้งหมดหรือเซสชันหมดอายุ ต้องเข้าสู่ระบบใหม่
 

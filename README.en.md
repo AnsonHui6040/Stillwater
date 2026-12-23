@@ -60,7 +60,7 @@ Stop fishing, dismount and free up inventory space. Open and close nearby chests
 
 | What you see | What to do |
 |---|---|
-| No button | Check that the title shows `Stillwater 1.7.3-beta.1`. If `Y` opens another mod, scroll to the Stillwater category in Key Binds and reassign the enchantment planner. |
+| No button | Check that the title shows `Stillwater 1.7.3`. If `Y` opens another mod, scroll to the Stillwater category in Key Binds and reassign the enchantment planner. |
 | Grey button | Read the message below the list. Select a goal first. If all books are in your inventory, go straight to the anvil. |
 | Missing books or no records | Move closer, open and close the containers, then press `Y`. Check the listed shortages, supply the missing books or lower the target level. |
 | Full inventory or offhand book | Free up enough slots, move offhand books into your inventory and reopen the planner. |
@@ -74,9 +74,9 @@ To fish with Minecraft closed, run the app on a computer that stays awake and on
 
 ## Downloads
 
-### Fabric Mod 1.7.3-beta.1
+### Fabric Mod 1.7.3
 
-**[Stillwater 1.7.3-beta.1 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-SHA256.txt) · [Source ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [Source ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
@@ -109,7 +109,7 @@ Fishing spot → Auto-recover snags is on by default. When the hook catches a pl
 
 ## Updates
 
-**[Mod 1.7.3-beta.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3-beta.1)**　The planner now has three stages. Auto fetch can reach visible chest edges through gaps and climb or descend one block at a time.
+**[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　The planner now has three stages. Auto fetch can reach visible chest edges through gaps and climb or descend one block at a time.
 
 **[App 0.5.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.5.0)**　The app checks at startup. Choose **Disconnect and update** while connected to preserve your session and fishing spots. A full quit or expired session requires another sign-in.
 

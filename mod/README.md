@@ -1,4 +1,4 @@
-# Stillwater Mod 1.7.3-beta.1
+# Stillwater Mod 1.7.3
 
 Client-side Fabric mod for Minecraft Java Edition 1.21–26.4.1. Right-click a fishing rod to start, or use **J** to toggle fishing and lock aim. **K** toggles eating and **Y** opens the enchantment planner. Rebind them together under **Options → Controls → Key Binds → Stillwater**.
 
@@ -34,7 +34,7 @@ Windows PowerShell
 py -3 build.py --minecraft "$env:APPDATA\.minecraft" --fabric-api "$HOME\Downloads\fabric-api-0.169.3+26.4.jar" --fetch-tools --test
 ~~~
 
-**Output**　build/Stillwater-1.7.3-beta.1-fabric-26.4.jar. Choose a different destination with `--out`. On POSIX, `./build.sh` forwards the same arguments. A build never installs the mod. Omit `--test` for compile and resource checks only.
+**Output**　build/Stillwater-1.7.3-fabric-26.4.jar. Choose a different destination with `--out`. On POSIX, `./build.sh` forwards the same arguments. A build never installs the mod. Omit `--test` for compile and resource checks only.
 
 **Offline builds**　The first `--fetch-tools` downloads Eclipse ECJ 3.43.0 from Maven Central and, for tests, Mockito Core 5.18.0, Byte Buddy and its agent 1.17.7, and Objenesis 3.3. SHA-256 values and filenames are pinned in build.py. For subsequent builds omit the flag. Alternatively set ECJ to the compiler JAR and TEST_DEPS to a directory holding the four test JARs. An unexpected hash stops the build. Use trusted game files and libraries.
 

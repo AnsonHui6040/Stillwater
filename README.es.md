@@ -50,8 +50,8 @@ Deja de pescar, bájate del vehículo y haz sitio en el inventario. Abre y cierr
 
 1. **`Y` → [Encantar](mod/docs/screenshots/es_es/planner.png) → `Sugeridos`**  
    Elige equipo y encantamientos. Ajusta los niveles con − / + o aplica las recomendaciones.
-2. **`Recoger auto.` → [Recoger](mod/docs/screenshots/es_es/pickup.png) → `Recogida × 5`**  
-   Comprueba las coordenadas y las casillas. Toma los libros con marco dorado o pulsa el botón con la cantidad para recorrer una ruta llana. Muévete o pulsa Esc para cancelar.
+2. **[Recoger](mod/docs/screenshots/es_es/pickup.png) → `Recogida × 5`**<br>
+   Comprueba las coordenadas y las casillas. Toma los libros con marco dorado o pulsa el botón con la cantidad para iniciar la recogida. Muévete o pulsa Esc para cancelar.
 3. **[Yunque](mod/docs/screenshots/es_es/anvil.png) → `Stillwater · Ver combinación auto.` → `Confirmar · 29 niv.`**  
    Recoger libros no cuesta experiencia. En un yunque vacío comprueba los materiales, el resultado y el coste antes de confirmar. Los pasos terminados son irreversibles.
 
@@ -61,9 +61,9 @@ Para pescar con Minecraft cerrado, deja el ordenador encendido y conectado a Int
 
 ## Descargas
 
-### Fabric Mod 1.7.1
+### Fabric Mod 1.7.2
 
-**[Stillwater 1.7.1 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-SHA256.txt) · [Código en ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.2 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-SHA256.txt) · [Código en ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
 Minecraft Java **26.4** · Java **25+** · Fabric Loader **0.20.1+** · Fabric API **0.169.3+** (26.4)
 
@@ -81,7 +81,7 @@ Extrae el ZIP completo y ejecuta el archivo de tu sistema. Inicia sesión con tu
 
 ## Actualizaciones
 
-**[Mod 1.7.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.1)**　Las teclas tienen su propia categoría y se conservan las asignaciones anteriores. Las indicaciones muestran la tecla elegida en los nueve idiomas. Sustituye el JAR para actualizar el mod.
+**[Mod 1.7.2](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.2)**　El planificador tiene tres pasos. La recogida automática permite abrir cofres visibles por rendijas y subir o bajar un bloque por paso.
 
 **[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)**　La aplicación busca actualizaciones al iniciar. La opción de desconectar y actualizar conserva la sesión y los puntos de pesca. Si cierras la aplicación por completo o caduca la sesión, vuelve a iniciar sesión.
 

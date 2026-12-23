@@ -50,8 +50,8 @@
 
 1. **`Y` → [เลือกมนตร์](mod/docs/screenshots/th_th/planner.png) → `ใช้ชุดแนะนำ`**  
    เลือกอุปกรณ์ ติ๊กมนตร์ แล้วปรับระดับด้วย − / + หรือใช้ชุดแนะนำ
-2. **`หยิบอัตโนมัติ` → [หยิบหนังสือ](mod/docs/screenshots/th_th/pickup.png) → `หยิบอัตโนมัติ × 5`**  
-   ดูพิกัดและช่อง หยิบตามกรอบสีทองเองหรือกดปุ่มที่มีจำนวนหนังสือเพื่อเดินไปหยิบบนทางราบ ขยับหรือกด Esc เพื่อยกเลิก
+2. **[หยิบหนังสือ](mod/docs/screenshots/th_th/pickup.png) → `หยิบอัตโนมัติ × 5`**<br>
+   ดูพิกัดและช่อง หยิบตามกรอบสีทองเองหรือกดปุ่มที่มีจำนวนหนังสือเพื่อเดินไปหยิบ ขยับหรือกด Esc เพื่อยกเลิก
 3. **[ขั้นตอนทั่ง](mod/docs/screenshots/th_th/anvil.png) → `Stillwater · ดูตัวอย่างรวมอัตโนมัติ` → `ยืนยัน · 29 เลเวล`**  
    การหยิบไม่เสียค่าประสบการณ์ เปิดทั่งที่ว่าง ตรวจวัตถุดิบ ผลลัพธ์ และค่าใช้จ่ายก่อนยืนยัน ขั้นตอนที่เสร็จแล้วจะย้อนกลับไม่ได้
 
@@ -60,11 +60,11 @@
 
 | ปัญหา | วิธีแก้ |
 |---|---|
-| ไม่พบปุ่ม | ตรวจว่าชื่อหน้าจอแสดง `Stillwater 1.7.1` หากกด `Y` แล้วเปิดม็อดอื่น ให้เลื่อนไปที่หมวด Stillwater ในหน้าตั้งค่าปุ่มและเปลี่ยนปุ่มวางแผนมนตร์ |
+| ไม่พบปุ่ม | ตรวจว่าชื่อหน้าจอแสดง `Stillwater 1.7.2` หากกด `Y` แล้วเปิดม็อดอื่น ให้เลื่อนไปที่หมวด Stillwater ในหน้าตั้งค่าปุ่มและเปลี่ยนปุ่มวางแผนมนตร์ |
 | ปุ่มเป็นสีเทา | อ่านข้อความใต้รายการ เลือกเป้าหมายก่อน หากมีหนังสือครบในกระเป๋าแล้วให้ไปที่ทั่งได้เลย |
 | หนังสือไม่ครบหรือไม่มีข้อมูล | เข้าใกล้กล่อง เปิดแล้วปิดกล่อง จากนั้นกด `Y` ตรวจรายการที่ขาด หาหนังสือเพิ่มหรือลดระดับเป้าหมาย |
 | กระเป๋าเต็มหรือหนังสืออยู่ในมือรอง | เว้นช่องว่างให้พอ ย้ายหนังสือจากมือรองเข้ากระเป๋า แล้วเปิดหน้าวางแผนอีกครั้ง |
-| หยุดระหว่างทาง | ตรวจว่ามีทางเดินระดับเดียวกันไปถึงกล่อง หากของในกล่องเปลี่ยนไปให้เปิดกล่องอีกครั้ง |
+| หยุดระหว่างทาง | ตรวจว่ามีทางเดินที่ปลอดภัยไปถึงกล่อง หากของในกล่องเปลี่ยนไปให้เปิดกล่องอีกครั้ง |
 
 </details>
 
@@ -74,9 +74,9 @@
 
 ## ดาวน์โหลด
 
-### Fabric Mod 1.7.1
+### Fabric Mod 1.7.2
 
-**[Stillwater 1.7.1 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-SHA256.txt) · [ซอร์สโค้ด ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.2 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-SHA256.txt) · [ซอร์สโค้ด ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
 Minecraft Java **26.4** · Java **25+** · Fabric Loader **0.20.1+** · Fabric API **0.169.3+** (26.4)
 
@@ -107,7 +107,7 @@ Minecraft Java **26.4** · Java **25+** · Fabric Loader **0.20.1+** · Fabric A
 
 ## อัปเดต
 
-**[Mod 1.7.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.1)**　เพิ่มหมวด Stillwater แยกต่างหากและเก็บปุ่มเดิมไว้ คำแนะนำทั้ง 9 ภาษาจะแสดงปุ่มวางแผนที่ตั้งไว้ เปลี่ยนไฟล์ JAR เพื่ออัปเดตม็อด
+**[Mod 1.7.2](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.2)**　หน้าวางแผนเหลือสามขั้นตอน ระบบหยิบหนังสืออัตโนมัติเปิดกล่องผ่านช่องว่างที่มองเห็นได้และเดินขึ้นลงทีละหนึ่งบล็อก
 
 **[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)**　แอปตรวจสอบรุ่นใหม่เมื่อเปิด เลือกตัดการเชื่อมต่อและอัปเดตเพื่อเก็บสถานะการเข้าสู่ระบบและจุดตกปลา หากปิดแอปทั้งหมดหรือเซสชันหมดอายุ ต้องเข้าสู่ระบบใหม่
 

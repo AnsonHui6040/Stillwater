@@ -50,8 +50,8 @@
 
 1. **`Y` → [마법 선택](mod/docs/screenshots/ko_kr/planner.png) → `추천 적용`**  
    장비와 마법을 선택하고 − / + 로 레벨을 조절하거나 추천 조합을 적용하세요.
-2. **`자동 수집` → [책 가져오기](mod/docs/screenshots/ko_kr/pickup.png) → `자동 수집 × 5`**  
-   좌표와 칸을 보고 금색 테두리의 책을 직접 가져오거나 권수가 적힌 버튼을 눌러 평지에서 자동 수집하세요. 이동하거나 Esc를 누르면 취소됩니다.
+2. **[책 가져오기](mod/docs/screenshots/ko_kr/pickup.png) → `자동 수집 × 5`**<br>
+   좌표와 칸을 보고 금색 테두리의 책을 직접 가져오거나 권수가 적힌 버튼을 눌러 자동 수집하세요. 이동하거나 Esc를 누르면 취소됩니다.
 3. **[모루](mod/docs/screenshots/ko_kr/anvil.png) → `Stillwater · 자동 결합 미리 보기` → `결합 확인 · 29레벨`**  
    책을 가져올 때는 경험치를 쓰지 않습니다. 빈 모루에서 재료와 결과, 비용을 확인한 뒤 확정하세요. 완료된 단계는 되돌릴 수 없습니다.
 
@@ -61,9 +61,9 @@
 
 ## 다운로드
 
-### Fabric Mod 1.7.1
+### Fabric Mod 1.7.2
 
-**[Stillwater 1.7.1 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-SHA256.txt) · [소스 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.2 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-SHA256.txt) · [소스 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
 Minecraft Java **26.4** · Java **25+** · Fabric Loader **0.20.1+** · Fabric API **0.169.3+** (26.4)
 
@@ -81,7 +81,7 @@ ZIP 전체를 풀고 운영 체제에 맞는 파일을 실행하세요. 본인�
 
 ## 업데이트
 
-**[Mod 1.7.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.1)**　기존 키 설정을 유지하면서 전용 분류를 추가했습니다. 9개 언어에서 실제 설정한 계획 화면 키를 안내합니다. 모드는 JAR을 교체해 업데이트하세요.
+**[Mod 1.7.2](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.2)**　계획 화면을 세 단계로 간소화했습니다. 자동 수집 시 틈새로 보이는 상자를 열고 한 블록씩 오르내릴 수 있습니다.
 
 **[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)**　시작할 때 업데이트를 확인합니다. 연결을 끊고 업데이트하면 로그인 상태와 낚시 지점이 유지됩니다. 완전히 종료하거나 인증이 만료되면 다시 로그인하세요.
 

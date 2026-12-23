@@ -24,10 +24,10 @@ import static hk.anson.grind.FishingSmoke.field;
 final class FetchSmoke {
     static void run(Holder<Enchantment> power) throws Exception {
         var zero=BlockPos.ZERO;
-        var detour=BatchRoute.find(zero,zero,p->!p.equals(zero.east()),p->p.equals(zero.east(2)));
+        var detour=BatchRoute.search(zero,zero,(from,p)->p.getY()==0 && !p.equals(zero.east()),p->p.equals(zero.east(2)));
         assert detour.size()==5 && !detour.contains(zero.east());
-        assert BatchRoute.find(zero,zero,p->p.getX()!=1,p->p.getX()==2)==null;
-        assert BatchRoute.find(zero,zero,p->true,p->p.getX()>10)==null;
+        assert BatchRoute.search(zero,zero,(from,p)->p.getY()==0 && p.getX()!=1,p->p.getX()==2)==null;
+        assert BatchRoute.search(zero,zero,(from,p)->p.getY()==0,p->p.getX()>10)==null;
         System.out.println("PASS: walk detour, blocked path and ten-block search limit");
         var old=Minecraft.getInstance();
         var mc=mock(Minecraft.class);
@@ -83,10 +83,51 @@ final class FetchSmoke {
             if (x.equals(a)||x.equals(b)) return Blocks.BARREL.defaultBlockState();
             return x.getY()==69 ? Blocks.STONE.defaultBlockState() : Blocks.AIR.defaultBlockState();
         });
-        when(world.clip(any(ClipContext.class))).thenAnswer(c->{
+        var tile=new BlockPos(0,70,0);
+        doReturn(Blocks.MOSS_CARPET.defaultBlockState()).when(world).getBlockState(tile);
+        doReturn(Blocks.WALL_TORCH.defaultBlockState()).when(world).getBlockState(tile.above());
+        assert BatchRoute.safe(world,tile);
+        assert Math.abs(BatchRoute.eye(world,tile,1.62f).y-71.6825)<.0001;
+        doReturn(Blocks.STONE.defaultBlockState()).when(world).getBlockState(tile.above());
+        assert !BatchRoute.safe(world,tile);
+        doReturn(Blocks.AIR.defaultBlockState()).when(world).getBlockState(tile.above());
+        doReturn(Blocks.LAVA.defaultBlockState()).when(world).getBlockState(tile);
+        assert !BatchRoute.safe(world,tile);
+        doReturn(Blocks.TORCH.defaultBlockState()).when(world).getBlockState(tile);
+        assert BatchRoute.safe(world,tile);
+        System.out.println("PASS: carpet, torch, low ceiling and lava checks");
+        var ledge=tile.south();
+        doReturn(Blocks.STONE.defaultBlockState()).when(world).getBlockState(ledge);
+        assert BatchRoute.canStep(world,tile,ledge.above());
+        assert BatchRoute.canStep(world,ledge.above(),tile);
+        assert !BatchRoute.canStep(world,ledge.above(2),tile);
+        doReturn(Blocks.STONE.defaultBlockState()).when(world).getBlockState(tile.above(2));
+        assert !BatchRoute.canStep(world,tile,ledge.above());
+        doReturn(Blocks.AIR.defaultBlockState()).when(world).getBlockState(tile.above(2));
+        doReturn(Blocks.AIR.defaultBlockState()).when(world).getBlockState(ledge);
+        var eye=start.add(0,1.62,0);
+        var wall=tile.east().above();
+        var blocked=new BlockHitResult(Vec3.atCenterOf(wall),Direction.WEST,wall,false);
+        doReturn(blocked).when(world).clip(any(ClipContext.class));
+        assert BatchRoute.visible(world,p,eye,one)==null;
+        var aimed=new BlockHitResult(new Vec3(2,71.62,.5),Direction.WEST,a,false);
+        when(p.getYRot()).thenReturn(-90f);
+        doAnswer(c->((ClipContext)c.getArgument(0)).getTo().x>4.9?aimed:blocked)
+            .when(world).clip(any(ClipContext.class));
+        assert BatchRoute.fromPlayer(world,p,one)==aimed;
+        assert BatchRoute.visible(world,p,eye,one)==null;
+        doAnswer(c->{
+            var aim=((ClipContext)c.getArgument(0)).getTo();
+            return aim.z<0.04 ? new BlockHitResult(aim,Direction.WEST,a,false) : blocked;
+        }).when(world).clip(any(ClipContext.class));
+        var edge=BatchRoute.visible(world,p,eye,one);
+        assert edge!=null && edge.getLocation().z<0.04;
+        assert BatchRoute.visible(world,p,eye,two)==null;
+        System.out.println("PASS: exposed edge, wall occlusion, reach, one-block ascent/descent and headroom");
+        doAnswer(c->{
             var aim=((ClipContext)c.getArgument(0)).getTo();
             return new BlockHitResult(aim,Direction.WEST,BlockPos.containing(aim),false);
-        });
+        }).when(world).clip(any(ClipContext.class));
         var screen=mock(Screen.class);
         when(mc.gui.screen()).thenAnswer(c->p.containerMenu==menu?null:screen);
         var visits=new ArrayList<BlockPos>();
@@ -116,14 +157,21 @@ final class FetchSmoke {
             BatchFetch.tick(mc,true);
             assert !BatchFetch.busy() && visits.isEmpty();
             assert BatchFetch.begin(mc,lib,books)==null;
+            boolean obstructed=false;
             for(int tick=0;tick<550 && BatchFetch.busy();tick++) {
                 BatchFetch.tick(mc,false);
                 var speed=BatchFetch.forward(Input.EMPTY)*.098;
+                if (!obstructed && speed>0) {
+                    doReturn(Blocks.STONE.defaultBlockState()).when(world).getBlockState(tile.east());
+                    obstructed=true;
+                }
+                assert !BlockPos.containing(pos[0]).equals(tile.east());
                 double r=Math.toRadians(yaw[0]);
                 v[0]=v[0].scale(.546).add(-Math.sin(r)*speed,0,Math.cos(r)*speed);
                 pos[0]=pos[0].add(v[0]);
             }
             assert !BatchFetch.busy();
+            assert obstructed;
             assert visits.equals(List.of(a,b)):visits;
             assert BatchFetch.count(inv,stack)==3;
             assert BatchFetch.horizontal(pos[0],start)<.25:pos[0];

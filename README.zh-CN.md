@@ -50,8 +50,8 @@
 
 1. **`Y` → [选取附魔](mod/docs/screenshots/zh_cn/planner.png) → `应用推荐`**  
    选择装备，勾选附魔，用 − / + 调整等级，或使用推荐组合。
-2. **`自动取书` → [取书步骤](mod/docs/screenshots/zh_cn/pickup.png) → `自动取书 × 5`**  
-   查看坐标和槽位，按金框手动拿取，或再次点击带数量的按钮沿平路自动取书。移动或按 Esc 取消。
+2. **[取书](mod/docs/screenshots/zh_cn/pickup.png) → `自动取书 × 5`**<br>
+   查看坐标和槽位，按金框手动拿取，或再次点击带数量的按钮自动取书。移动或按 Esc 取消。
 3. **[铁砧步骤](mod/docs/screenshots/zh_cn/anvil.png) → `Stillwater · 自动合成预览` → `确认合成 · 29 级`**  
    取书不消耗经验。打开空铁砧，检查材料、结果和等级后再确认。已完成的步骤无法撤销。
 
@@ -61,9 +61,9 @@
 
 ## 下载
 
-### Fabric Mod 1.7.1
+### Fabric Mod 1.7.2
 
-**[Stillwater 1.7.1 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-SHA256.txt) · [源码 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.2 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-SHA256.txt) · [源码 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
 Minecraft Java **26.4** · Java **25+** · Fabric Loader **0.20.1+** · Fabric API **0.169.3+** (26.4)
 
@@ -81,7 +81,7 @@ Minecraft Java **26.4** · Java **25+** · Fabric Loader **0.20.1+** · Fabric A
 
 ## 更新
 
-**[Mod 1.7.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.1)**　新增独立按键分组，保留自定义按键。九种语言的提示都会显示当前设置的规划键。请手动替换 JAR 更新模组。
+**[Mod 1.7.2](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.2)**　附魔规划简化为三步。自动取书可从缝隙开箱，每步最多上下一格。
 
 **[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)**　启动时自动检查更新。在线时选择“断开连接并更新”可保留登录状态和钓点。完全退出或授权过期后需要重新登录。
 

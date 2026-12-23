@@ -1,4 +1,4 @@
-# Stillwater 1.7.1 · Minecraft Java 26.4
+# Stillwater 1.7.2 · Minecraft Java 26.4
 
 ## 1. 釣魚 · Fishing · ตกปลา
 
@@ -86,11 +86,11 @@ Open and close containers first. This tab shows the last recorded books, coordin
 
 ## 7. 按箱取書 · Collect the missing books
 
-按座標和欄位手動取書，或在取書頁確認自動取書。示例需要從兩個箱取五本。請保持路面平坦，移動可取消。取書不會啟動鐵砧。
+按座標和欄位手動取書，或在取書頁確認自動取書。示例需要從兩個箱取五本。每步可上落一格，移動可取消。取書不會啟動鐵砧。
 
-Follow the coordinates and slot numbers, or confirm Auto fetch on Get books. This example needs five books from two chests. Keep a level path. Move to cancel. Crafting is a separate action.
+Follow the coordinates and slot numbers, or confirm Auto fetch on Get books. This example needs five books from two chests. Allow space to jump up or down one block. Move to cancel. Crafting is a separate action.
 
-หยิบเองตามพิกัดหรือยืนยันให้เดินไปหยิบอัตโนมัติบนทางราบ ขยับเพื่อยกเลิก การหยิบไม่เริ่มใช้ทั่ง
+หยิบเองตามพิกัดหรือยืนยันให้เดินไปหยิบอัตโนมัติ ขึ้นลงได้ทีละหนึ่งบล็อก ขยับเพื่อยกเลิก การหยิบไม่เริ่มใช้ทั่ง
 
 [繁體中文（香港）](screenshots/zh_hk/pickup.png) · [繁體中文（台灣）](screenshots/zh_tw/pickup.png) · [简体中文](screenshots/zh_cn/pickup.png) · [English](screenshots/en_us/pickup.png) · [日本語](screenshots/ja_jp/pickup.png) · [한국어](screenshots/ko_kr/pickup.png) · [ภาษาไทย](screenshots/th_th/pickup.png) · [Español](screenshots/es_es/pickup.png) · [Português (Brasil)](screenshots/pt_br/pickup.png)
 

@@ -16,7 +16,7 @@ import static hk.anson.grind.BatchText.tr;
 import static hk.anson.grind.BatchLibrary.*;
 import static hk.anson.grind.BatchPlan.*;
 
-/** Render the four planner tabs. Keep selected goals distinct from the snapshot used to plan a run. */
+/** Render the three planner stages. Keep selected goals distinct from the snapshot used to plan a run. */
 final class BatchPlannerScreen extends Screen {
     static final class Prefs {
         int slot=-2;
@@ -218,7 +218,11 @@ final class BatchPlannerScreen extends Screen {
     // Always reserve the same footer position. Opening the guide must not move the player.
     private void fetchButton(int left,int y,int width) {
         if (tab!=2) {
-            button(left,y,width,tr("fetch.label"),tr("fetch.open"),()->show(2));
+            if (prefs.goals.isEmpty()) {
+                button(left,y,width,tr(tab==1?"lib.enchants":"lib.books"),tr("lib.cache"),()->show(tab==1?0:1));
+            } else {
+                button(left,y,width,tr("pickup.tab"),tr("fetch.open"),()->show(2));
+            }
             return;
         }
         String reason=null;
@@ -227,8 +231,13 @@ final class BatchPlannerScreen extends Screen {
         else if (!plan.missing.isEmpty())
             reason=tr(snapshot.boxes()==0?"fetch.scan":"fetch.shortage");
         else if (plan.used.stream().anyMatch(s->s.box()==null && s.slot()>=36)) reason=tr("fetch.hand");
-        else if (plan.used.stream().noneMatch(s->s.box()!=null))
-            reason=tr(plan.steps.isEmpty()?"lib.ready":"pickup.ready");
+        else if (plan.used.stream().noneMatch(s->s.box()!=null)) {
+            if (!plan.steps.isEmpty()) {
+                button(left,y,width,tr("lib.anvil"),tr("auto.hint"),()->show(3));
+                return;
+            }
+            reason=tr("lib.ready");
+        }
         int count=(int)plan.used.stream().filter(s->s.box()!=null).count();
         if (reason==null && BatchFetch.free(minecraft.player.getInventory())<count) reason=tr("fetch.full");
         if (reason!=null) {
@@ -281,15 +290,20 @@ final class BatchPlannerScreen extends Screen {
         top=(height-(per*21+128))/2;
         entries.clear(); visible.clear();
         accent=ICE;
-        int fourth=(w-9)/4;
-        String[] tabs={tr("lib.enchants"),tr("lib.books"),tr("pickup.tab"),tr("lib.anvil")};
-        for (int i=0;i<4;i++) {
-            final int n=i;
-            button(x+(fourth+3)*i,top+17,fourth,tabs[i],null,()->show(n)).active=tab!=i;
+        int third=(w-6)/3;
+        int books=prefs.goals.isEmpty()?1:2;
+        int[] stages={0,books,3};
+        String[] tabs={tr("lib.enchants"),tr("pickup.tab"),tr("lib.anvil")};
+        for (int i=0;i<stages.length;i++) {
+            final int n=stages[i];
+            button(x+(third+3)*i,top+17,third,(i+1)+"  "+tabs[i],null,()->show(n))
+                .active=tab!=n && !(i==1 && tab==1);
         }
         String label=title(target);
         button(x,top+39,w-143,"▼ "+label,tr("lib.pick")+"\n"+label,()->show(4));
-        button(x+w-140,top+39,90,tr("lib.recommend"),tr("lib.picktip"),this::recommend).active=target!=BOOKS;
+        if (tab==2 || tab==1 && !prefs.goals.isEmpty())
+            button(x+w-140,top+39,90,tr(tab==2?"lib.books":"pickup.tab"),null,()->show(tab==2?1:2));
+        else button(x+w-140,top+39,90,tr("lib.recommend"),tr("lib.picktip"),this::recommend).active=target!=BOOKS;
         button(x+w-47,top+39,47,tr("lib.reset"),null,()->{ prefs.goals.clear(); prefs.forgetPlan(); plan=null; show(0); });
         summary=tr("lib.chosen",prefs.goals.size(),snapshot.books().size(),snapshot.boxes());
         hint=tr("lib.star");
@@ -321,7 +335,7 @@ final class BatchPlannerScreen extends Screen {
         int bottom=top+80+per*21;
         g.fill(x-6,top-4,x+w+6,bottom+39,0xf3111e2a);
         g.fill(x-6,top-4,x+w+6,top-2,ICE);
-        g.centeredText(font,fit("Stillwater 1.7.1   ·   "+tr("lib.title"),w),width/2,top+3,GOLD);
+        g.centeredText(font,fit("Stillwater 1.7.2   ·   "+tr("lib.title"),w),width/2,top+3,GOLD);
         g.text(font,fit(summary,w),x,top+63,accent);
         g.text(font,fit(hint,w),x,bottom,DIM);
         g.centeredText(font,(page+1)+" / "+Math.max(1,(entries.size()+per-1)/per),x+59,bottom+20,ICE);

@@ -50,8 +50,8 @@
 
 1. **`Y` → [選取附魔](mod/docs/screenshots/zh_tw/planner.png) → `套用推薦`**  
    選裝備、勾選附魔，用 − / + 調整等級，或套用推薦組合。
-2. **`自動取書` → [取書步驟](mod/docs/screenshots/zh_tw/pickup.png) → `自動取書 × 5`**  
-   查看座標與欄位，依金框手動拿取，或再按有數量的按鈕沿平路自動取書。移動或按 Esc 取消。
+2. **[取書](mod/docs/screenshots/zh_tw/pickup.png) → `自動取書 × 5`**<br>
+   查看座標與欄位，依金框手動拿取，或再按有數量的按鈕自動取書。移動或按 Esc 取消。
 3. **[鐵砧步驟](mod/docs/screenshots/zh_tw/anvil.png) → `Stillwater · 自動合成預覽` → `確認合成 · 29 級`**  
    取書不消耗經驗。開啟空的鐵砧，核對材料、結果與等級後再確認。完成的步驟無法復原。
 
@@ -61,9 +61,9 @@
 
 ## 下載
 
-### Fabric Mod 1.7.1
+### Fabric Mod 1.7.2
 
-**[Stillwater 1.7.1 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-SHA256.txt) · [原始碼 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.2 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-SHA256.txt) · [原始碼 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
 Minecraft Java **26.4** · Java **25+** · Fabric Loader **0.20.1+** · Fabric API **0.169.3+** (26.4)
 
@@ -81,7 +81,7 @@ Minecraft Java **26.4** · Java **25+** · Fabric Loader **0.20.1+** · Fabric A
 
 ## 更新
 
-**[Mod 1.7.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.1)**　新增獨立按鍵分類並保留自訂按鍵。九種語言的提示都會顯示實際設定的規劃鍵。請手動替換 JAR 更新模組。
+**[Mod 1.7.2](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.2)**　附魔規劃簡化為三步。自動取書可從縫隙開箱，每步最多上下一格。
 
 **[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)**　啟動時自動檢查更新。上線時選擇「中斷連線並更新」可保留登入狀態和釣點。完全結束或授權過期後須重新登入。
 

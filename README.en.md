@@ -50,8 +50,8 @@ Stop fishing, dismount and free up inventory space. Open and close nearby chests
 
 1. **`Y` → [Enchants](mod/docs/screenshots/en_us/planner.png) → `Use picks`**  
    Choose gear, tick enchantments and set levels with − / +, or apply the recommended set.
-2. **`Auto fetch` → [Get books](mod/docs/screenshots/en_us/pickup.png) → `Auto fetch × 5`**  
-   Review coordinates and slots. Take gold-outlined books yourself or click the button with the book count to walk a level path. Move or press Esc to cancel.
+2. **[Get books](mod/docs/screenshots/en_us/pickup.png) → `Auto fetch × 5`**<br>
+   Review coordinates and slots. Take gold-outlined books yourself or click the button with the book count to start auto fetch. Move or press Esc to cancel.
 3. **[Anvil](mod/docs/screenshots/en_us/anvil.png) → `Stillwater · Auto craft preview` → `Confirm · 29 Lv`**  
    Fetching costs no XP. Open an empty anvil and check the materials, result and cost before confirming. Completed steps cannot be undone.
 
@@ -60,11 +60,11 @@ Stop fishing, dismount and free up inventory space. Open and close nearby chests
 
 | What you see | What to do |
 |---|---|
-| No button | Check that the title shows `Stillwater 1.7.1`. If `Y` opens another mod, scroll to the Stillwater category in Key Binds and reassign the enchantment planner. |
+| No button | Check that the title shows `Stillwater 1.7.2`. If `Y` opens another mod, scroll to the Stillwater category in Key Binds and reassign the enchantment planner. |
 | Grey button | Read the message below the list. Select a goal first. If all books are in your inventory, go straight to the anvil. |
 | Missing books or no records | Move closer, open and close the containers, then press `Y`. Check the listed shortages, supply the missing books or lower the target level. |
 | Full inventory or offhand book | Free up enough slots, move offhand books into your inventory and reopen the planner. |
-| Fetch stops on the way | Check for a level path to each container. Reopen any container whose contents changed. |
+| Fetch stops on the way | Check for a safe path to each container. Reopen any container whose contents changed. |
 
 </details>
 
@@ -74,9 +74,9 @@ To fish with Minecraft closed, run the app on a computer that stays awake and on
 
 ## Downloads
 
-### Fabric Mod 1.7.1
+### Fabric Mod 1.7.2
 
-**[Stillwater 1.7.1 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-SHA256.txt) · [Source ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.2 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-SHA256.txt) · [Source ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
 Minecraft Java **26.4** · Java **25+** · Fabric Loader **0.20.1+** · Fabric API **0.169.3+** (26.4)
 
@@ -107,7 +107,7 @@ Fishing spot → Auto-recover snags is on by default. When the hook catches a pl
 
 ## Updates
 
-**[Mod 1.7.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.1)**　A dedicated Stillwater category keeps existing bindings. Planner hints show your assigned key in all nine locales. Replace the JAR to update the mod.
+**[Mod 1.7.2](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.2)**　The planner now has three stages. Auto fetch can reach visible chest edges through gaps and climb or descend one block at a time.
 
 **[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)**　The app checks at startup. Choose **Disconnect and update** while connected to preserve your session and fishing spots. A full quit or expired session requires another sign-in.
 

@@ -18,7 +18,7 @@ abstract class BatchWalkMixin extends ClientInput {
     private void stillwater$walk(CallbackInfo ci) {
         float amount=BatchFetch.forward(keyPresses);
         if (amount>0) {
-            keyPresses=new Input(true,false,false,false,false,false,false);
+            keyPresses=new Input(true,false,false,false,BatchFetch.jump(),false,false);
             moveVector=new Vec2(0,amount);
         }
     }

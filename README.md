@@ -50,8 +50,8 @@
 
 1. **`Y` → [選附魔](mod/docs/screenshots/zh_hk/planner.png) → `套用推薦`**  
    揀裝備、剔選附魔，用 − / + 調等級，亦可以用推薦組合。
-2. **`自動取書` → [取書步驟](mod/docs/screenshots/zh_hk/pickup.png) → `自動取書 × 5`**  
-   先睇座標同欄位，跟金框自己攞，或者再撳有數量嘅掣沿平路自動攞。郁動或按 Esc 可以取消。
+2. **[取書](mod/docs/screenshots/zh_hk/pickup.png) → `自動取書 × 5`**<br>
+   先睇座標同欄位，跟金框自己攞，或者再撳有數量嘅掣自動攞。郁動或按 Esc 可以取消。
 3. **[鐵砧步驟](mod/docs/screenshots/zh_hk/anvil.png) → `Stillwater · 自動合成（預覽）` → `確認合成 · 29 級`**  
    取書唔扣經驗。開空鐵砧，核對材料、結果同等級先確認。完成咗嘅步驟唔可以復原。
 
@@ -60,11 +60,11 @@
 
 | 遇到嘅情況 | 點處理 |
 |---|---|
-| 搵唔到按鈕 | 確認面板標題有 `Stillwater 1.7.1`。如果 `Y` 開咗其他模組，到按鍵設定搵 Stillwater 分類，重新指定「附魔規劃」。 |
+| 搵唔到按鈕 | 確認面板標題有 `Stillwater 1.7.2`。如果 `Y` 開咗其他模組，到按鍵設定搵 Stillwater 分類，重新指定「附魔規劃」。 |
 | 按鈕變灰 | 睇清單下方嘅提示。未揀目標就先選附魔。如果書已經喺背包，直接去鐵砧。 |
 | 缺書或未有記錄 | 企近箱子，重新開箱再關閉。按 `Y` 查看仲差幾多本，補齊材料或調低目標等級。 |
 | 背包滿或書喺副手 | 騰出足夠空格，將副手嘅書放入背包，再按 `Y`。 |
-| 途中停止 | 確認有同層平路通往箱子。如果箱內物品有變，重新開箱更新記錄。 |
+| 途中停止 | 確認有安全路線通往箱子。如果箱內物品有變，重新開箱更新記錄。 |
 
 </details>
 
@@ -74,9 +74,9 @@
 
 ## 下載
 
-### Fabric Mod 1.7.1
+### Fabric Mod 1.7.2
 
-**[Stillwater 1.7.1 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-SHA256.txt) · [原始碼 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.1/Stillwater-1.7.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.2 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-SHA256.txt) · [原始碼 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
 Minecraft Java **26.4** · Java **25+** · Fabric Loader **0.20.1+** · Fabric API **0.169.3+** (26.4)
 
@@ -111,7 +111,7 @@ App 在你的電腦上連接伺服器，透過本機瀏覽器面板操作。可�
 
 ## 更新
 
-**[Mod 1.7.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.1)**　新增獨立按鍵分類，保留舊有改鍵。九種語言嘅提示會顯示你實際設定嘅規劃鍵。更新 Mod 要自行換 JAR。
+**[Mod 1.7.2](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.2)**　選附魔、取書、睇鐵砧步驟分成三步。自動取書會試箱邊嘅縫隙，每步最多上落一格。
 
 **[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)**　啟動時自動檢查更新。在線時揀「中斷連線並更新」可以保留登入同釣點。完全退出或登入過期後要重新登入。
 

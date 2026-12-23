@@ -30,9 +30,12 @@ public final class BatchFetch {
     private final List<Source> wanted;
     private final List<Source> queue;
     private final int total;
-    private int moved,age,waiting,stuck,pause,before;
+    private int moved,age,waiting,stuck,pause,before,settling,replans;
     private float speed;
-    private boolean cancelled;
+    private boolean cancelled,jumping;
+    private BlockPos stepFrom;
+    private int stepTicks;
+    public static boolean jump() { return active!=null && active.jumping && !active.cancelled; }
     private Phase phase=Phase.TRAVEL;
     private Deque<BlockPos> route;
     private Box box;
@@ -109,7 +112,7 @@ public final class BatchFetch {
     static void tick(Minecraft mc,boolean stop) {
         var job=active;
         if (job==null) return;
-        job.speed=0;
+        job.speed=0; job.jumping=false;
         String end=stop || job.cancelled ? "stopped" : job.step(mc);
         if (end!=null) {
             active=null;
@@ -125,9 +128,24 @@ public final class BatchFetch {
         if (mc.player!=player || mc.level!=world || mc.gameMode==null || !mc.isWindowActive() ||
             mc.isPaused() || mc.gui.overlay()!=null || !player.isAlive() || player.isPassenger() ||
             player.isSpectator() || player.isSleeping() || player.isUsingItem() || player.hurtTime>0 ||
-            player.isInWater() || player.isInLava() || !player.onGround() || player.isShiftKeyDown() ||
-            player.blockPosition().getY()!=origin.getY() || player.position().distanceToSqr(start)>144 ||
+            player.isInWater() || player.isInLava() || player.isShiftKeyDown() ||
+            player.position().distanceToSqr(start)>144 ||
             mc.options.keyAttack.isDown() || mc.options.keyUse.isDown() || ++age>2400) return "stopped";
+        if (stepFrom!=null) {
+            if (mc.gui.screen()!=null || player.containerMenu!=player.inventoryMenu ||
+                !player.containerMenu.getCarried().isEmpty()) return "stopped";
+            if (!player.onGround() || !player.blockPosition().equals(route.getFirst())) return elevation();
+            stepFrom=null;
+        }
+        // Stepping off a carpet can leave the player airborne for a tick. Never drive while airborne.
+        if (!player.onGround()) {
+            var feet=player.blockPosition();
+            double offset=player.position().y-feet.getY();
+            if (phase==Phase.TRAVEL && route!=null && offset>=0 && offset<=0.063 &&
+                player.getDeltaMovement().y<=0 && ++settling<=2 && BatchRoute.safe(world,feet)) return null;
+            return "stopped";
+        }
+        settling=0;
         if (age%12==1) player.sendOverlayMessage(Component.literal(queue.isEmpty() ?
             tr("fetch.return") : tr("fetch.progress",moved,total)));
         if (phase==Phase.OPENING || phase==Phase.TAKING) return transfer(mc);
@@ -149,17 +167,36 @@ public final class BatchFetch {
     static double horizontal(Vec3 a,Vec3 b) {
         return Math.hypot(a.x-b.x,a.z-b.z);
     }
+    // Advance only along a checked one-block edge. Let vanilla physics handle the jump and fall.
+    private String elevation() {
+        var to=route.getFirst();
+        Vec3 pos=player.position(), goal=Vec3.atBottomCenterOf(to);
+        var here=player.blockPosition();
+        boolean up=to.getY()>stepFrom.getY();
+        if (++stepTicks>25 || !BatchRoute.safe(world,stepFrom) || !BatchRoute.canStep(world,stepFrom,to)
+            || pos.y<Math.min(stepFrom.getY(),to.getY())-0.01 || pos.y>Math.max(stepFrom.getY(),to.getY())+0.5
+            || (!here.atY(stepFrom.getY()).equals(stepFrom) && !here.atY(to.getY()).equals(to)))
+            return box==null?"fetch.noReturn":"fetch.path";
+        double distance=horizontal(pos,goal);
+        player.setSprinting(false);
+        if (distance>0.01) player.setYRot((float)Math.toDegrees(Math.atan2(pos.x-goal.x,goal.z-pos.z)));
+        if (up) {
+            jumping=player.onGround() && here.equals(stepFrom) && stepTicks==1;
+            if (distance>0.38) speed=0.67f;
+        } else if (player.onGround()) speed=0.36f;
+        return null;
+    }
     private String travel(Minecraft mc) {
         BlockPos here=player.blockPosition();
         Vec3 pos=player.position();
         boolean moving=player.getDeltaMovement().horizontalDistanceSqr()>0.0009;
-        if (box==null && horizontal(pos,start)<0.24) {
+        if (box==null && here.getY()==origin.getY() && horizontal(pos,start)<0.24) {
             if (moving) return null;
             player.setYRot(yaw); player.setXRot(pitch);
             return "fetch.done";
         }
         if (box!=null) {
-            var hit=BatchRoute.visible(world,player,player.getEyePosition(),box);
+            var hit=BatchRoute.fromPlayer(world,player,box);
             if (hit!=null) {
                 if (moving) return null;
                 var delta=hit.getLocation().subtract(player.getEyePosition());
@@ -171,19 +208,30 @@ public final class BatchFetch {
                 return null;
             }
         }
+        // Replan if the next landing or the space above a jump is obstructed.
+        if (route!=null && !route.isEmpty() && !here.equals(route.getFirst()) &&
+            !BatchRoute.canStep(world,here,route.getFirst())) {
+            if (++replans>3) return box==null?"fetch.noReturn":"fetch.path";
+            route=null;
+        }
         if (route==null) {
-            route=BatchRoute.find(origin,here,p->BatchRoute.safe(world,p),p->box==null ? p.equals(origin) :
-                BatchRoute.visible(world,player,Vec3.atBottomCenterOf(p).add(0,player.getEyeHeight(),0),box)!=null);
+            route=BatchRoute.find(world,origin,here,p->box==null ? p.equals(origin) :
+                BatchRoute.visible(world,player,BatchRoute.eye(world,p,player.getEyeHeight()),box)!=null);
             if (route==null) return box==null?"fetch.noReturn":"fetch.path";
             best=Double.MAX_VALUE; stuck=0;
         }
         while (!route.isEmpty()) {
             var next=route.getFirst();
-            if (!BatchRoute.safe(world,next) || !BatchRoute.safe(world,here) || next.distSqr(here)>1)
+            if (!BatchRoute.safe(world,here) || (!here.equals(next) && !BatchRoute.canStep(world,here,next)))
                 return box==null?"fetch.noReturn":"fetch.path";
+            if (next.getY()!=here.getY()) {
+                stepFrom=here; stepTicks=0;
+                return elevation();
+            }
             Vec3 goal=box==null && next.equals(origin) ? start : Vec3.atBottomCenterOf(next);
             double dist=horizontal(pos,goal);
-            if (dist<0.13) {
+            // A sight line from the cell centre may miss from its edge. Approach more closely.
+            if (dist<(box!=null && route.size()==1 ? 0.035 : 0.13)) {
                 if (moving) return null;
                 route.removeFirst(); best=Double.MAX_VALUE; stuck=0; continue;
             }
@@ -229,7 +277,7 @@ public final class BatchFetch {
         }
         if (next==null) {
             player.closeContainer();
-            opened=null; box=null; route=null;
+            opened=null; box=null; route=null; replans=0;
             phase=Phase.CLOSING; pause=5;
             return null;
         }

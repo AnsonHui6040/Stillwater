@@ -23,7 +23,7 @@ final class PlannerScreenSmoke {
     }
     static Button fetchButton(BatchPlannerScreen ui,boolean enabled) {
         var b=(Button)ui.children().get(ui.children().size()-2);
-        assert b.getMessage().getString().contains("fetch.") : b.getMessage();
+        assert b.getMessage().getString().matches(".*(fetch[.]|pickup.tab|lib.books|lib.enchants|lib.anvil).*") : b.getMessage();
         assert b.active==enabled;
         assert b.getX()>((Button)ui.children().get(ui.children().size()-3)).getRight();
         assert b.getRight()<((Button)ui.children().getLast()).getX();
@@ -55,25 +55,27 @@ final class PlannerScreenSmoke {
             var shortcut=fetchButton(ui,true);
             int fixedX=shortcut.getX(),fixedY=shortcut.getY();
             shortcut.onPress(null);
-            assert fetchButton(ui,false).getY()==fixedY;
+            assert fetchButton(ui,true).getY()==fixedY;
             assert !BatchFetch.busy();
             press(ui,0);
-            press(ui,5);
+            press(ui,4);
             assert state.goals.containsKey(reg.getOrThrow(Enchantments.POWER));
             assert !state.goals.containsKey(reg.getOrThrow(Enchantments.SHARPNESS));
             press(ui,1);
-            assert fetchButton(ui,true).getX()==fixedX;
-            press(ui,2);
             assert fetchButton(ui,false).getX()==fixedX;
+            press(ui,4); // browse nearby books inside the middle stage
+            assert fetchButton(ui,true).getX()==fixedX;
+            press(ui,4);
+            assert !fetchButton(ui,false).active;
+            press(ui,2);
+            assert fetchButton(ui,true).getX()==fixedX;
+            press(ui,0); press(ui,5);
+            assert state.goals.isEmpty();
             press(ui,3);
             assert fetchButton(ui,true).getX()==fixedX;
-            press(ui,0); press(ui,6);
-            assert state.goals.isEmpty();
-            press(ui,4);
-            assert fetchButton(ui,true).getX()==fixedX;
-            press(ui,7);
+            press(ui,6);
             assert state.slot==-1;
-            press(ui,7);
+            press(ui,6);
             assert state.goals.size()==1;
             press(ui,2);
             for(var child:ui.children()) {
@@ -87,12 +89,12 @@ final class PlannerScreenSmoke {
             var lib=new BatchLibrary();
             lib.world(mc.level);
             var fetch=new BatchPlannerScreen(mc,new Snapshot(List.of(source),1),state,lib);
-            fetch.init(320,240); press(fetch,2);
+            fetch.init(320,240); press(fetch,1);
             assert state.guide.size()==1 && !BatchFetch.busy();
             var get=(Button)fetch.children().get(fetch.children().size()-2);
             assert get.getMessage().getString().contains("fetch.start") && get.active;
             assert get.getRight()<((Button)fetch.children().getLast()).getX();
-            press(fetch,3);
+            press(fetch,2);
             assert fetch.children().stream().noneMatch(c->((Button)c).getMessage().getString().contains("fetch.start"));
             fetchButton(fetch,true).onPress(null);
             assert !BatchFetch.busy();
@@ -116,6 +118,16 @@ final class PlannerScreenSmoke {
             BatchFetch.tick(mc,true);
             assert !BatchFetch.busy();
             for (int width:new int[]{320,480,850}) {
+                var bowState=new BatchPlannerScreen.Prefs();
+                bowState.slot=0;
+                bowState.goals.put(reg.getOrThrow(Enchantments.POWER),4);
+                var ready=new BatchPlannerScreen(mc,snapshot,bowState,lib);
+                ready.init(width,width*3/4);
+                press(ready,1);
+                var preview=fetchButton(ready,true);
+                assert preview.getMessage().getString().endsWith("lib.anvil");
+                preview.onPress(null);
+                assert !((Button)ready.children().get(2)).active && !BatchFetch.busy();
                 var carried=new BatchPlannerScreen(mc,snapshot,state,lib);
                 carried.init(width,width*3/4);
                 fetchButton(carried,true).onPress(null);
@@ -125,7 +137,7 @@ final class PlannerScreenSmoke {
                 fetchButton(incomplete,true).onPress(null);
                 assert !fetchButton(incomplete,false).active;
             }
-            System.out.println("PASS: visible on all 5 pages, no goal, missing books, carried, enabled click starts fetch, 3 screen sizes");
+            System.out.println("PASS: three stages and nested nearby books, no goal, missing books, carried, enabled click starts fetch, 3 screen sizes");
             assert inv.getItem(0).is(Items.BOW);
             System.out.println("PASS: 320x240 planner UI, select bow picks, materials, steps, reset and books only");
         } finally { field(Minecraft.class,null,"instance",old); }

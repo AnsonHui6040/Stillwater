@@ -1,4 +1,4 @@
-# <img src="assets/stillwater.png" alt="" width="48" height="48" /> Stillwater · Minecraft Java 26.4
+# <img src="assets/stillwater.png" alt="" width="48" height="48" /> Stillwater · Minecraft Java 1.21–26.4.1
 
 ## 語言
 
@@ -61,29 +61,31 @@
 
 ## 下載
 
-### Fabric Mod 1.7.2
+### Fabric Mod 1.7.3-beta.1
 
-**[Stillwater 1.7.2 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-SHA256.txt) · [原始碼 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.3-beta.1 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-SHA256.txt) · [原始碼 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
-Minecraft Java **26.4** · Java **25+** · Fabric Loader **0.20.1+** · Fabric API **0.169.3+** (26.4)
+Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
+
+只安裝一個與遊戲版本相符的 JAR，以及對應的 Fabric API。桌面版可自動偵測或手動選擇伺服器版本。
 
 關閉遊戲，在遊戲實例的 `mods` 資料夾移除舊版 Stillwater 或 batch-grindstone JAR，放入新版並保留 Fabric API。使用 Fabric 啟動遊戲。
 
-### 獨立應用程式 0.4.6
+### 獨立應用程式 0.5.0
 
 | 作業系統 | 下載 | 啟動檔 |
 | :--- | :--- | :--- |
-| Windows x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | `Stillwater.exe` |
-| macOS · Apple silicon | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | `Stillwater.command` |
-| Linux x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | `./Stillwater.sh` |
+| Windows x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) | `Stillwater.exe` |
+| macOS · Apple silicon | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) | `Stillwater.command` |
+| Linux x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) | `./Stillwater.sh` |
 
 將 ZIP 完整解壓縮後執行啟動檔。使用自己的 Microsoft 帳號登入，請勿分享登入碼。以同一個角色進入遊戲前，請先中斷應用程式的連線。
 
 ## 更新
 
-**[Mod 1.7.2](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.2)**　附魔規劃簡化為三步。自動取書可從縫隙開箱，每步最多上下一格。
+**[Mod 1.7.3-beta.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3-beta.1)**　附魔規劃簡化為三步。自動取書可從縫隙開箱，每步最多上下一格。
 
-**[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)**　啟動時自動檢查更新。上線時選擇「中斷連線並更新」可保留登入狀態和釣點。完全結束或授權過期後須重新登入。
+**[App 0.5.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.5.0)**　啟動時自動檢查更新。上線時選擇「中斷連線並更新」可保留登入狀態和釣點。完全結束或授權過期後須重新登入。
 
 ## 索引
 

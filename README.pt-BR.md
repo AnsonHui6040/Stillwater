@@ -1,4 +1,4 @@
-# <img src="assets/stillwater.png" alt="" width="48" height="48" /> Stillwater · Minecraft Java 26.4
+# <img src="assets/stillwater.png" alt="" width="48" height="48" /> Stillwater · Minecraft Java 1.21–26.4.1
 
 ## Idioma
 
@@ -61,29 +61,31 @@ Para pescar com o Minecraft fechado, deixe o computador ligado e conectado à in
 
 ## Downloads
 
-### Fabric Mod 1.7.2
+### Fabric Mod 1.7.3-beta.1
 
-**[Stillwater 1.7.2 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-SHA256.txt) · [Código em ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.3-beta.1 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-SHA256.txt) · [Código em ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
-Minecraft Java **26.4** · Java **25+** · Fabric Loader **0.20.1+** · Fabric API **0.169.3+** (26.4)
+Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
+
+Instale apenas o JAR da versão exata do jogo e a Fabric API correspondente. O aplicativo detecta a versão do servidor automaticamente. Você também pode escolher a versão manualmente.
 
 Feche o jogo. Remova o JAR antigo do Stillwater ou batch-grindstone da pasta `mods` do seu perfil, coloque o novo JAR, mantenha a Fabric API e inicie o jogo com Fabric.
 
-### Aplicativo independente 0.4.6
+### Aplicativo independente 0.5.0
 
 | Sistema | Downloads | Arquivo de inicialização |
 | :--- | :--- | :--- |
-| Windows x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | `Stillwater.exe` |
-| macOS · Apple silicon | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | `Stillwater.command` |
-| Linux x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | `./Stillwater.sh` |
+| Windows x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) | `Stillwater.exe` |
+| macOS · Apple silicon | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) | `Stillwater.command` |
+| Linux x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) | `./Stillwater.sh` |
 
 Extraia todo o ZIP e execute o arquivo do seu sistema. Entre com sua própria conta Microsoft e mantenha o código em sigilo. Desconecte o aplicativo antes de entrar no Minecraft com a mesma conta.
 
 ## Atualizações
 
-**[Mod 1.7.2](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.2)**　O planejador tem três etapas. A coleta automática abre baús visíveis por frestas e sobe ou desce um bloco por vez.
+**[Mod 1.7.3-beta.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3-beta.1)**　O planejador tem três etapas. A coleta automática abre baús visíveis por frestas e sobe ou desce um bloco por vez.
 
-**[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)**　O aplicativo verifica atualizações ao iniciar. A opção de desconectar e atualizar mantém a sessão e os pontos de pesca. Se você fechar o aplicativo por completo ou a sessão expirar, entre novamente.
+**[App 0.5.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.5.0)**　O aplicativo verifica atualizações ao iniciar. A opção de desconectar e atualizar mantém a sessão e os pontos de pesca. Se você fechar o aplicativo por completo ou a sessão expirar, entre novamente.
 
 ## Índice
 

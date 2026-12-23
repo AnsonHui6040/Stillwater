@@ -1,4 +1,4 @@
-# <img src="assets/stillwater.png" alt="" width="48" height="48" /> Stillwater · Minecraft Java 26.4
+# <img src="assets/stillwater.png" alt="" width="48" height="48" /> Stillwater · Minecraft Java 1.21–26.4.1
 
 ## 언어
 
@@ -61,29 +61,31 @@
 
 ## 다운로드
 
-### Fabric Mod 1.7.2
+### Fabric Mod 1.7.3-beta.1
 
-**[Stillwater 1.7.2 · JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-fabric-26.4.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-SHA256.txt) · [소스 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.2/Stillwater-1.7.2-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.3-beta.1 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-SHA256.txt) · [소스 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3-beta.1/Stillwater-1.7.3-beta.1-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
 
-Minecraft Java **26.4** · Java **25+** · Fabric Loader **0.20.1+** · Fabric API **0.169.3+** (26.4)
+Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
+
+게임 버전에 맞는 JAR 하나와 해당 Fabric API를 설치하세요. 앱은 서버 버전을 자동으로 감지하며 직접 선택할 수도 있습니다.
 
 게임을 종료하고 해당 프로필의 `mods` 폴더에서 이전 Stillwater 또는 batch-grindstone JAR을 제거하세요. 새 JAR을 넣고 Fabric API를 유지한 채 Fabric으로 시작하세요.
 
-### 독립 실행 앱 0.4.6
+### 독립 실행 앱 0.5.0
 
 | 운영 체제 | 다운로드 | 실행 파일 |
 | :--- | :--- | :--- |
-| Windows x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Windows-x64.zip) | `Stillwater.exe` |
-| macOS · Apple silicon | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-macOS-arm64.zip) | `Stillwater.command` |
-| Linux x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.4.6/Stillwater-0.4.6-Linux-x64.zip) | `./Stillwater.sh` |
+| Windows x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) | `Stillwater.exe` |
+| macOS · Apple silicon | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) | `Stillwater.command` |
+| Linux x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) | `./Stillwater.sh` |
 
 ZIP 전체를 풀고 운영 체제에 맞는 파일을 실행하세요. 본인의 Microsoft 계정으로 로그인하고 코드는 공유하지 마세요. 같은 계정으로 게임에 접속하기 전에는 앱 연결을 끊으세요.
 
 ## 업데이트
 
-**[Mod 1.7.2](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.2)**　계획 화면을 세 단계로 간소화했습니다. 자동 수집 시 틈새로 보이는 상자를 열고 한 블록씩 오르내릴 수 있습니다.
+**[Mod 1.7.3-beta.1](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3-beta.1)**　계획 화면을 세 단계로 간소화했습니다. 자동 수집 시 틈새로 보이는 상자를 열고 한 블록씩 오르내릴 수 있습니다.
 
-**[App 0.4.6](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.4.6)**　시작할 때 업데이트를 확인합니다. 연결을 끊고 업데이트하면 로그인 상태와 낚시 지점이 유지됩니다. 완전히 종료하거나 인증이 만료되면 다시 로그인하세요.
+**[App 0.5.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.5.0)**　시작할 때 업데이트를 확인합니다. 연결을 끊고 업데이트하면 로그인 상태와 낚시 지점이 유지됩니다. 완전히 종료하거나 인증이 만료되면 다시 로그인하세요.
 
 ## 색인
 

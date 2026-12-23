@@ -1,10 +1,22 @@
-# Stillwater Mod 1.7.2
+# Stillwater Mod 1.7.3-beta.1
 
-Client-side Fabric mod for Minecraft Java Edition 26.4. Right-click a fishing rod to start, or use **J** to toggle fishing and lock aim. **K** toggles eating and **Y** opens the enchantment planner. Rebind them together under **Options → Controls → Key Binds → Stillwater**.
+Client-side Fabric mod for Minecraft Java Edition 1.21–26.4.1. Right-click a fishing rod to start, or use **J** to toggle fishing and lock aim. **K** toggles eating and **Y** opens the enchantment planner. Rebind them together under **Options → Controls → Key Binds → Stillwater**.
 
 [Fishing flow](docs/flows/en_us-fishing.png) · [Enchanting flow](docs/flows/en_us-enchanting.png) · [遊戲截圖與操作 · Screenshots](docs/GALLERY.md) · [檔案及流程 · Source map](docs/FILES.md) · [AI handoff](AGENTS.md) · [MIT](LICENSE)
 
 ## Build from source · 從原始碼建構
+
+### All 19 releases
+
+Use Java 25, Python 3.10+, curl and a clean Fabric Loader 0.20.1 install for 26.4. On Linux run the following command from this directory for a single target. Omit the final version to build all 19. The build uses the local Fabric libraries and downloads pinned client dependencies from Mojang, Fabric Maven and Maven Central. Keep cache files local. Only the mod and its assets go into the output JARs in `versions/dist/mod`.
+
+~~~sh
+python3 versions/all.py "$HOME/.minecraft" 1.21.1
+~~~
+
+The version adapters apply to the 26.4 base source. For Minecraft 1.21.x the build translates between named and intermediary classes with Tiny Remapper. [Download one file per game version](../VERSIONS.md).
+
+### 26.4 base and smoke tests
 
 Use a clean Minecraft installation. Launch 26.4 with Fabric Loader 0.20.1 once to populate the vanilla client, Fabric and game libraries. Supply the aggregate Fabric API 0.169.3+26.4 JAR separately. No existing Stillwater installation or server is required. For playing, use only one copy of Stillwater in the client mods folder and leave Fabric API installed.
 
@@ -22,7 +34,7 @@ Windows PowerShell
 py -3 build.py --minecraft "$env:APPDATA\.minecraft" --fabric-api "$HOME\Downloads\fabric-api-0.169.3+26.4.jar" --fetch-tools --test
 ~~~
 
-**Output**　build/Stillwater-1.7.2-fabric-26.4.jar. Choose a different destination with `--out`. On POSIX, `./build.sh` forwards the same arguments. A build never installs the mod. Omit `--test` for compile and resource checks only.
+**Output**　build/Stillwater-1.7.3-beta.1-fabric-26.4.jar. Choose a different destination with `--out`. On POSIX, `./build.sh` forwards the same arguments. A build never installs the mod. Omit `--test` for compile and resource checks only.
 
 **Offline builds**　The first `--fetch-tools` downloads Eclipse ECJ 3.43.0 from Maven Central and, for tests, Mockito Core 5.18.0, Byte Buddy and its agent 1.17.7, and Objenesis 3.3. SHA-256 values and filenames are pinned in build.py. For subsequent builds omit the flag. Alternatively set ECJ to the compiler JAR and TEST_DEPS to a directory holding the four test JARs. An unexpected hash stops the build. Use trusted game files and libraries.
 

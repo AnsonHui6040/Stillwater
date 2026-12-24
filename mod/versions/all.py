@@ -24,3 +24,10 @@ for v in selected:
     if not compile(v):
         sys.exit(f'Compilation failed. See cache/{v}/errors')
     pack(v)
+
+# A partial build populates the internal cache only.
+if set(selected)==set(versions):
+    from universal import build
+    from verify_universal import verify
+    build()
+    verify()

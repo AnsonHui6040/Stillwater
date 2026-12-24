@@ -31,7 +31,7 @@
 
 | 開箱後撳右邊嘅掣 | 功能 |
 | :--- | :--- |
-| `整理箱內` | 箱內漁獲疊好再分類 |
+| `整理全箱` (1.7.4) | 合併相同物品，漁獲排先，其他物品按種類排，空格放最後。改名物品都會移動。 |
 | `存入漁獲` → `魚類` / `寶物` | 揀類別，將背包同類物品存入箱 |
 | `收附魔工具` | 將箱內附魔工具、武器同釣竿收落背包 |
 
@@ -43,6 +43,8 @@
 ### 附魔規劃
 
 ![開箱再閂箱 → Y → 自己攞書 / 確認自動取書 → 鐵砧預覽](mod/docs/flows/zh_hk-enchanting.png)
+
+[附魔書 Wiki · 43 種附魔同取得方法](mod/docs/BOOKS.md)　1.7.4 可將滑鼠放喺附魔名或缺書提示睇來源。
 
 停低釣魚，落車，預留背包空位。開完箱再閂返，規劃器只會記低同一維度、10 格內開過嘅箱。重開就更新。 [附近附魔書](mod/docs/screenshots/zh_hk/nearby.png)
 
@@ -60,7 +62,7 @@
 
 | 遇到嘅情況 | 點處理 |
 |---|---|
-| 搵唔到按鈕 | 確認面板標題有 `Stillwater 1.7.3`。如果 `Y` 開咗其他模組，到按鍵設定搵 Stillwater 分類，重新指定「附魔規劃」。 |
+| 搵唔到按鈕 | 確認面板標題有 `Stillwater 1.7.4`。如果 `Y` 開咗其他模組，到按鍵設定搵 Stillwater 分類，重新指定「附魔規劃」。 |
 | 按鈕變灰 | 睇清單下方嘅提示。未揀目標就先選附魔。如果書已經喺背包，直接去鐵砧。 |
 | 缺書或未有記錄 | 企近箱子，重新開箱再關閉。按 `Y` 查看仲差幾多本，補齊材料或調低目標等級。 |
 | 背包滿或書喺副手 | 騰出足夠空格，將副手嘅書放入背包，再按 `Y`。 |
@@ -74,13 +76,13 @@
 
 ## 下載
 
-### Fabric Mod 1.7.3
+### Fabric Mod 1.7.4 Universal
 
-**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [原始碼 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.4 · Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt) · [原始碼 ZIP](https://github.com/AnsonHui6040/Stillwater/archive/refs/tags/mod-v1.7.4.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting) · [1.7.3](VERSIONS.md)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
-揀同遊戲版本完全相同嘅一個 JAR，同埋對應嘅 Fabric API。桌面版會自動偵測伺服器版本，亦可以手動揀。
+19 個版本共用一個通用 JAR。Fabric API 要配合你嘅 Minecraft 版本。桌面版仍然可以自動偵測伺服器版本。
 
 閂遊戲，移走舊版 Stillwater 或 batch-grindstone JAR，將新版放入遊戲實例嘅 `mods` 資料夾。保留 Fabric API，用 Fabric 開遊戲。
 
@@ -112,6 +114,8 @@ App 在你的電腦上連接伺服器，透過本機瀏覽器面板操作。可�
 </details>
 
 ## 更新
+
+**[Mod 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　將滑鼠放喺附魔名或缺書提示，就可以睇取得方法。「整理全箱」會整理埋改名物品同非漁獲，空格排到最後。
 
 **[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　選附魔、取書、睇鐵砧步驟分成三步。自動取書會試箱邊嘅縫隙，每步最多上落一格。
 

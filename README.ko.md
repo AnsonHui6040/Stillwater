@@ -31,7 +31,7 @@
 
 | 상자를 열면 오른쪽에 있는 버튼 | 동작 |
 | :--- | :--- |
-| `상자 정리` | 상자 안에서 낚은 아이템을 모아 분류 |
+| `전체 정리` (1.7.4) | 같은 물품을 합치고 낚시품부터 종류별로 정리합니다. 이름을 붙인 물품도 옮기며 빈칸은 뒤로 보냅니다. |
 | `어획물 보관` → `물고기` / `보물` | 종류를 골라 가방에 있는 같은 종류의 아이템 보관 |
 | `장비 꺼내기` | 마법이 부여된 도구와 무기, 낚싯대를 가방으로 가져오기 |
 
@@ -61,13 +61,13 @@
 
 ## 다운로드
 
-### Fabric Mod 1.7.3
+### Fabric Mod 1.7.4 Universal
 
-**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [소스 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.4 · Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt) · [소스 ZIP](https://github.com/AnsonHui6040/Stillwater/archive/refs/tags/mod-v1.7.4.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting) · [1.7.3](VERSIONS.md)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
-게임 버전에 맞는 JAR 하나와 해당 Fabric API를 설치하세요. 앱은 서버 버전을 자동으로 감지하며 직접 선택할 수도 있습니다.
+19개 버전에서 같은 Universal JAR을 사용합니다. 게임 버전에 맞는 Fabric API를 설치하세요. 앱은 서버 버전을 자동 감지합니다.
 
 게임을 종료하고 해당 프로필의 `mods` 폴더에서 이전 Stillwater 또는 batch-grindstone JAR을 제거하세요. 새 JAR을 넣고 Fabric API를 유지한 채 Fabric으로 시작하세요.
 
@@ -82,6 +82,8 @@ Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](ht
 ZIP 전체를 풀고 운영 체제에 맞는 파일을 실행하세요. 본인의 Microsoft 계정으로 로그인하고 코드는 공유하지 마세요. 같은 계정으로 게임에 접속하기 전에는 앱 연결을 끊으세요.
 
 ## 업데이트
+
+**[Mod 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　마법 부여 이름이나 부족한 책에 마우스를 올려 획득 방법을 확인하세요. 전체 정리로 이름을 붙인 물품까지 상자 안의 모든 물품을 정리합니다.
 
 **[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　계획 화면을 세 단계로 간소화했습니다. 자동 수집 시 틈새로 보이는 상자를 열고 한 블록씩 오르내릴 수 있습니다.
 

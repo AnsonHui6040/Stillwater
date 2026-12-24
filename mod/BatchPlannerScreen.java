@@ -12,6 +12,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.tags.EnchantmentTags;
 import net.minecraft.world.item.*;
 import net.minecraft.world.item.enchantment.Enchantment;
+import net.minecraft.world.item.enchantment.Enchantments;
 import static hk.anson.grind.BatchText.tr;
 import static hk.anson.grind.BatchLibrary.*;
 import static hk.anson.grind.BatchPlan.*;
@@ -111,6 +112,17 @@ final class BatchPlannerScreen extends Screen {
         else if (allowed(e)) prefs.goals.put(e,Math.min(n,e.value().getMaxLevel()));
         prefs.forgetPlan(); plan=null; rebuildWidgets();
     }
+    static String bookSources(Holder<Enchantment> e) {
+        var sources=new StringJoiner("\n");
+        if (e.is(EnchantmentTags.IN_ENCHANTING_TABLE)) sources.add(tr("wiki.table"));
+        if (e.is(EnchantmentTags.TRADEABLE)) sources.add(tr("wiki.trade"));
+        if (e.is(EnchantmentTags.ON_RANDOM_LOOT)) sources.add(tr("wiki.loot"));
+        if (e.is(Enchantments.SOUL_SPEED)) sources.add(tr("wiki.soul"));
+        if (e.is(Enchantments.SWIFT_SNEAK)) sources.add(tr("wiki.swift"));
+        if (e.is(Enchantments.WIND_BURST)) sources.add(tr("wiki.wind"));
+        if (sources.length()==0) sources.add(tr("wiki.custom"));
+        return "\n\n"+tr("wiki.title")+"\n"+sources;
+    }
     private void option(Holder<Enchantment> e,int y) {
         int max=e.value().getMaxLevel(), lv=prefs.goals.getOrDefault(e,0), owned=level(target.stack(),e);
         boolean ok=allowed(e);
@@ -121,6 +133,7 @@ final class BatchPlannerScreen extends Screen {
         String en=(lv>0?"[x] ":"[ ] ")+(pick?"★ ":"")+name(e);
         String tip=name(e)+" · "+tr("lib.max",max)+"\n"+tr("lib.have",owned,n);
         if (!ok) tip+="\n"+tr("lib.conflict");
+        tip+=bookSources(e);
         button(x,y,w-128,en,tip,()->change(e,lv>0?0:max)).active=ok;
         button(x+w-125,y,20,"−",null,()->change(e,(lv==0?max:lv)-1)).active=ok && max>1 && lv!=1;
         button(x+w-103,y,40,tr("lib.level",lv>0?lv:max),tip,()->change(e,lv>0?lv%max+1:max)).active=ok;
@@ -208,7 +221,7 @@ final class BatchPlannerScreen extends Screen {
             summary=tr("pickup.partial"); accent=RED;
             for (var gap:plan.missing) {
                 String msg=tr("lib.missing",name(gap.enchant()),gap.goal(),gap.units());
-                line(bookIcon,msg,RED,msg);
+                line(bookIcon,msg,RED,msg+bookSources(gap.enchant()));
             }
         } else if (ready==plan.used.size()) {
             summary=tr(plan.steps.isEmpty()?"lib.ready":"pickup.ready");
@@ -267,7 +280,7 @@ final class BatchPlannerScreen extends Screen {
         }
         for (Gap gap:plan.missing) {
             String msg=tr("lib.missing",name(gap.enchant()),gap.goal(),gap.units());
-            line(new ItemStack(Items.ENCHANTED_BOOK),msg,RED,msg);
+            line(new ItemStack(Items.ENCHANTED_BOOK),msg,RED,msg+bookSources(gap.enchant()));
         }
         if (!plan.missing.isEmpty()) { hint=tr("lib.partial"); accent=RED; }
         if (plan.steps.isEmpty()) for (var s:plan.used) {
@@ -335,7 +348,7 @@ final class BatchPlannerScreen extends Screen {
         int bottom=top+80+per*21;
         g.fill(x-6,top-4,x+w+6,bottom+39,0xf3111e2a);
         g.fill(x-6,top-4,x+w+6,top-2,ICE);
-        g.centeredText(font,fit("Stillwater 1.7.3   ·   "+tr("lib.title"),w),width/2,top+3,GOLD);
+        g.centeredText(font,fit("Stillwater 1.7.4   ·   "+tr("lib.title"),w),width/2,top+3,GOLD);
         g.text(font,fit(summary,w),x,top+63,accent);
         g.text(font,fit(hint,w),x,bottom,DIM);
         g.centeredText(font,(page+1)+" / "+Math.max(1,(entries.size()+per-1)/per),x+59,bottom+20,ICE);

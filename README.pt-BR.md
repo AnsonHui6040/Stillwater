@@ -31,7 +31,7 @@ Use uma vara com mais de 5 pontos de durabilidade. Deixe uma reserva na barra r�
 
 | Botões à direita do baú | Ação |
 | :--- | :--- |
-| `Organizar` | Empilha e separa os itens pescados dentro do baú |
+| `Organizar tudo` (1.7.4) | Junta pilhas iguais. Primeiro a pesca, depois os demais por tipo e os espaços no fim. Move itens renomeados também. |
 | `Guardar` → `Peixes` / `Tesouros` | Escolha uma categoria para guardar os itens correspondentes do inventário |
 | `Pegar equip.` | Transfere ferramentas, armas e varas encantadas para o inventário |
 
@@ -61,13 +61,13 @@ Para pescar com o Minecraft fechado, deixe o computador ligado e conectado à in
 
 ## Downloads
 
-### Fabric Mod 1.7.3
+### Fabric Mod 1.7.4 Universal
 
-**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [Código em ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.4 · Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt) · [Código em ZIP](https://github.com/AnsonHui6040/Stillwater/archive/refs/tags/mod-v1.7.4.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting) · [1.7.3](VERSIONS.md)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
-Instale apenas o JAR da versão exata do jogo e a Fabric API correspondente. O aplicativo detecta a versão do servidor automaticamente. Você também pode escolher a versão manualmente.
+Um único JAR Universal atende às 19 versões. Instale a Fabric API da sua versão do jogo. O aplicativo detecta a versão do servidor automaticamente.
 
 Feche o jogo. Remova o JAR antigo do Stillwater ou batch-grindstone da pasta `mods` do seu perfil, coloque o novo JAR, mantenha a Fabric API e inicie o jogo com Fabric.
 
@@ -82,6 +82,8 @@ Feche o jogo. Remova o JAR antigo do Stillwater ou batch-grindstone da pasta `mo
 Extraia todo o ZIP e execute o arquivo do seu sistema. Entre com sua própria conta Microsoft e mantenha o código em sigilo. Desconecte o aplicativo antes de entrar no Minecraft com a mesma conta.
 
 ## Atualizações
+
+**[Mod 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　Passe o mouse sobre um encantamento ou livro em falta para ver onde obtê-lo. Organizar tudo agrupa todos os itens do baú, inclusive os renomeados.
 
 **[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　O planejador tem três etapas. A coleta automática abre baús visíveis por frestas e sobe ou desce um bloco por vez.
 

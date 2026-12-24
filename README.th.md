@@ -31,7 +31,7 @@
 
 | ปุ่มด้านขวาเมื่อเปิดหีบ | การทำงาน |
 | :--- | :--- |
-| `จัดหีบ` | รวมกองและแยกประเภทของที่ตกได้ในหีบ |
+| `จัดทั้งหมด` (1.7.4) | รวมกองที่เหมือนกัน เรียงของตกปลาก่อน แล้วจัดของอื่นตามชนิด ย้ายของที่ตั้งชื่อด้วยและเว้นช่องว่างไว้ท้ายสุด |
 | `เก็บของ` → `ปลา` / `สมบัติ` | เลือกประเภทเพื่อฝากของที่ตรงกันจากกระเป๋า |
 | `รับอุปกรณ์` | หยิบเครื่องมือ อาวุธ และเบ็ดที่มีมนตร์เข้ากระเป๋า |
 
@@ -60,7 +60,7 @@
 
 | ปัญหา | วิธีแก้ |
 |---|---|
-| ไม่พบปุ่ม | ตรวจว่าชื่อหน้าจอแสดง `Stillwater 1.7.3` หากกด `Y` แล้วเปิดม็อดอื่น ให้เลื่อนไปที่หมวด Stillwater ในหน้าตั้งค่าปุ่มและเปลี่ยนปุ่มวางแผนมนตร์ |
+| ไม่พบปุ่ม | ตรวจว่าชื่อหน้าจอแสดง `Stillwater 1.7.4` หากกด `Y` แล้วเปิดม็อดอื่น ให้เลื่อนไปที่หมวด Stillwater ในหน้าตั้งค่าปุ่มและเปลี่ยนปุ่มวางแผนมนตร์ |
 | ปุ่มเป็นสีเทา | อ่านข้อความใต้รายการ เลือกเป้าหมายก่อน หากมีหนังสือครบในกระเป๋าแล้วให้ไปที่ทั่งได้เลย |
 | หนังสือไม่ครบหรือไม่มีข้อมูล | เข้าใกล้กล่อง เปิดแล้วปิดกล่อง จากนั้นกด `Y` ตรวจรายการที่ขาด หาหนังสือเพิ่มหรือลดระดับเป้าหมาย |
 | กระเป๋าเต็มหรือหนังสืออยู่ในมือรอง | เว้นช่องว่างให้พอ ย้ายหนังสือจากมือรองเข้ากระเป๋า แล้วเปิดหน้าวางแผนอีกครั้ง |
@@ -74,13 +74,13 @@
 
 ## ดาวน์โหลด
 
-### Fabric Mod 1.7.3
+### Fabric Mod 1.7.4 Universal
 
-**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [ซอร์สโค้ด ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.4 · Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt) · [ซอร์สโค้ด ZIP](https://github.com/AnsonHui6040/Stillwater/archive/refs/tags/mod-v1.7.4.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting) · [1.7.3](VERSIONS.md)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
-ติดตั้ง JAR เพียงไฟล์เดียวที่ตรงกับเวอร์ชันเกม พร้อม Fabric API ที่ตรงกัน แอปตรวจหาเวอร์ชันเซิร์ฟเวอร์อัตโนมัติ หรือจะเลือกเองก็ได้
+ทั้ง 19 เวอร์ชันใช้ไฟล์ Universal JAR เดียวกัน ติดตั้ง Fabric API ให้ตรงกับเกม แอปตรวจหาเวอร์ชันเซิร์ฟเวอร์โดยอัตโนมัติ
 
 ปิดเกม นำไฟล์ JAR รุ่นเก่าของ Stillwater หรือ batch-grindstone ออกจากโฟลเดอร์ `mods` ของโปรไฟล์ที่ใช้ ใส่ไฟล์ใหม่ เก็บ Fabric API ไว้ แล้วเปิดเกมด้วย Fabric
 
@@ -108,6 +108,8 @@ Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](ht
 </details>
 
 ## อัปเดต
+
+**[Mod 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　ชี้ที่ชื่อมนตร์หรือหนังสือที่ขาดเพื่อดูวิธีหา ปุ่มจัดทั้งหมดจะรวมและจัดของทุกชนิดในหีบ รวมทั้งของที่ตั้งชื่อไว้
 
 **[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　หน้าวางแผนเหลือสามขั้นตอน ระบบหยิบหนังสืออัตโนมัติเปิดกล่องผ่านช่องว่างที่มองเห็นได้และเดินขึ้นลงทีละหนึ่งบล็อก
 

@@ -31,7 +31,7 @@
 
 | チェスト画面の右側のボタン | 操作 |
 | :--- | :--- |
-| `チェスト整理` | チェスト内の釣果をまとめて分類 |
+| `全て整理` (1.7.4) | 同じ物をまとめ、釣果を先頭に、他は種類順に並べます。名付けた物も移動し、空きは末尾に集めます。 |
 | `釣果を収納` → `魚` / `宝` | 種類を選び、手持ちの該当アイテムを収納 |
 | `装備を取る` | エンチャントされた道具、武器、竿を取り出す |
 
@@ -61,13 +61,13 @@
 
 ## ダウンロード
 
-### Fabric Mod 1.7.3
+### Fabric Mod 1.7.4 Universal
 
-**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [ソース ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.4 · Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt) · [ソース ZIP](https://github.com/AnsonHui6040/Stillwater/archive/refs/tags/mod-v1.7.4.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting) · [1.7.3](VERSIONS.md)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
-ゲームのバージョンに合う JAR を 1 つだけ選び、対応する Fabric API と一緒に導入してください。アプリはサーバーのバージョンを自動で検出します。手動でも選択できます。
+19 バージョン共通の Universal JAR と、ゲームに対応する Fabric API を導入してください。アプリはサーバーのバージョンを自動で検出します。
 
 ゲームを終了し、使用中のプロファイルの `mods` から旧 Stillwater または batch-grindstone の JAR を外します。新しい JAR を入れ、Fabric API を残して Fabric で起動します。
 
@@ -82,6 +82,8 @@ Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](ht
 ZIP 全体を展開し、環境に合ったファイルを実行します。自分の Microsoft アカウントでログインし、コードは共有しないでください。同じアカウントでゲームに入る前にアプリを切断します。
 
 ## 更新
+
+**[Mod 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　エンチャント名や不足している本にカーソルを合わせると入手方法が表示されます。チェスト内の名付けた物も含めてすべて整理できます。
 
 **[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　計画画面を3段階に整理しました。自動回収では隙間から見えるチェストを開き、1ブロックずつ段差を上り下りできます。
 

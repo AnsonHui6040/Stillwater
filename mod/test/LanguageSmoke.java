@@ -42,7 +42,7 @@ final class LanguageSmoke {
                 try(var input=LanguageSmoke.class.getResourceAsStream(file)) {
                     Language.loadFromJson(input,values::put);
                 }
-                assert values.size()==157;
+                assert values.size()==165;
                 assert BatchKeys.CATEGORY.label().getString().equals("Stillwater");
                 assert !key.getString().contains("Stillwater");
                 for(String hint:List.of("auto.real","auto.gear","auto.missing","auto.help","fetch.scan"))

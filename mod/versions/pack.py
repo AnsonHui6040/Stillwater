@@ -1,6 +1,4 @@
 from build import *
-out=Path('dist/mod')
-out.mkdir(parents=True,exist_ok=True)
 def pack(v):
  p=C/v
  meta=json.loads((src/'fabric.mod.json').read_text())
@@ -20,9 +18,12 @@ def pack(v):
   (p/"release.jar").unlink(missing_ok=True)
   subprocess.run(java+['-jar',C/'tiny.jar',p/'dev.jar',p/'release.jar',p/'prod.tiny','named','intermediary',p/'named.jar',p/'api-named.jar','--ignoreConflicts'],check=True)
  else:shutil.copyfile(p/'dev.jar',p/'release.jar')
- dest=out/f"Stillwater-{meta['version']}-fabric-{v}.jar"
- shutil.copyfile(p/'release.jar',dest)
 if __name__=='__main__':
  for v in sys.argv[1:] or versions:
   if not compile(v):raise RuntimeError(v)
   pack(v)
+ if not sys.argv[1:]:
+  from universal import build
+  from verify_universal import verify
+  build()
+  verify()

@@ -31,7 +31,7 @@
 
 | 開箱後點選右側按鈕 | 功能 |
 | :--- | :--- |
-| `整理箱子` | 堆疊並分類箱內漁獲 |
+| `整理全箱` (1.7.4) | 合併相同物品，漁獲優先，其他物品依種類排列，空格置後。已命名物品也會移動。 |
 | `存入漁獲` → `魚類` / `寶物` | 選擇類別，存入背包中符合的物品 |
 | `取出附魔工具` | 拿取箱內的附魔工具、武器和釣竿 |
 
@@ -61,13 +61,13 @@
 
 ## 下載
 
-### Fabric Mod 1.7.3
+### Fabric Mod 1.7.4 Universal
 
-**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [原始碼 ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.4 · Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt) · [原始碼 ZIP](https://github.com/AnsonHui6040/Stillwater/archive/refs/tags/mod-v1.7.4.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting) · [1.7.3](VERSIONS.md)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
-只安裝一個與遊戲版本相符的 JAR，以及對應的 Fabric API。桌面版可自動偵測或手動選擇伺服器版本。
+19 個版本共用一個通用 JAR。請安裝符合 Minecraft 版本的 Fabric API。桌面版仍可自動偵測伺服器版本。
 
 關閉遊戲，在遊戲實例的 `mods` 資料夾移除舊版 Stillwater 或 batch-grindstone JAR，放入新版並保留 Fabric API。使用 Fabric 啟動遊戲。
 
@@ -82,6 +82,8 @@ Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](ht
 將 ZIP 完整解壓縮後執行啟動檔。使用自己的 Microsoft 帳號登入，請勿分享登入碼。以同一個角色進入遊戲前，請先中斷應用程式的連線。
 
 ## 更新
+
+**[Mod 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　將滑鼠移到附魔名稱或缺書提示上查看取得方法。「整理全箱」會整理所有物品，包含已命名物品，空格集中在最後。
 
 **[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　附魔規劃簡化為三步。自動取書可從縫隙開箱，每步最多上下一格。
 

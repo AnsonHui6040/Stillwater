@@ -1,4 +1,14 @@
-# Stillwater · Fabric 1.7.3
+# Stillwater · Fabric Universal
+
+**[1.7.4 Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt) · [附魔書 Wiki](mod/docs/BOOKS.md)
+
+Minecraft Java 1.21–1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1 · Fabric Loader 0.20.1+
+
+新版本只更新一個通用 JAR，Fabric 會按遊戲版本揀選對應程式碼。請只安裝一份 Stillwater，並另裝符合 Minecraft 版本嘅 Fabric API。
+
+Future releases use one Universal JAR. Install only one copy of Stillwater and the Fabric API for your Minecraft version.
+
+## 歷史下載 · Fabric 1.7.3
 
 [繁體中文](README.md) · [English](README.en.md) · [Source](mod/README.md) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt)
 

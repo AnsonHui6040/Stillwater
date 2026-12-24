@@ -31,7 +31,7 @@ Usa una caña con más de 5 puntos de durabilidad. Pon otra en la barra rápida 
 
 | Botones a la derecha del cofre | Acción |
 | :--- | :--- |
-| `Ordenar` | Apila y clasifica la pesca dentro del cofre |
+| `Ordenar todo` (1.7.4) | Combina pilas iguales. Primero la pesca, después el resto por tipo y al final los huecos. Mueve también objetos con nombre. |
 | `Guardar` → `Peces` / `Tesoros` | Elige una categoría y guarda los objetos correspondientes del inventario |
 | `Sacar equipo` | Recoge herramientas, armas y cañas encantadas |
 
@@ -61,13 +61,13 @@ Para pescar con Minecraft cerrado, deja el ordenador encendido y conectado a Int
 
 ## Descargas
 
-### Fabric Mod 1.7.3
+### Fabric Mod 1.7.4 Universal
 
-**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [Código en ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.4 · Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt) · [Código en ZIP](https://github.com/AnsonHui6040/Stillwater/archive/refs/tags/mod-v1.7.4.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting) · [1.7.3](VERSIONS.md)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
-Instala solo el JAR de tu versión exacta del juego y la Fabric API correspondiente. La aplicación detecta la versión del servidor automáticamente. También puedes elegirla a mano.
+Un único JAR Universal cubre las 19 versiones. Instala la Fabric API de tu versión de Minecraft. La aplicación detecta la versión del servidor automáticamente.
 
 Cierra Minecraft. Retira el JAR anterior de Stillwater o batch-grindstone de la carpeta `mods` de tu perfil, añade el nuevo, conserva Fabric API e inicia el juego con Fabric.
 
@@ -82,6 +82,8 @@ Cierra Minecraft. Retira el JAR anterior de Stillwater o batch-grindstone de la 
 Extrae el ZIP completo y ejecuta el archivo de tu sistema. Inicia sesión con tu cuenta de Microsoft y no compartas el código. Desconecta la aplicación antes de entrar en Minecraft con la misma cuenta.
 
 ## Actualizaciones
+
+**[Mod 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　Pasa el cursor sobre un encantamiento o un libro que falta para ver dónde conseguirlo. Ordenar todo agrupa todos los objetos del cofre, incluidos los que tienen nombre.
 
 **[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　El planificador tiene tres pasos. La recogida automática permite abrir cofres visibles por rendijas y subir o bajar un bloque por paso.
 

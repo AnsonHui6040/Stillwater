@@ -31,7 +31,7 @@ Use a rod with more than 5 durability left. Put a spare rod in your hotbar and b
 
 | Buttons to the right of an open chest | Action |
 | :--- | :--- |
-| `Sort chest` | Stack and group catches inside the chest |
+| `Sort all` (1.7.4) | Merge matching stacks. Catches first, other items by type, gaps last. Named items move too. |
 | `Store loot` → `Fish` / `Treasure` | Choose a category to deposit matching items from your bag |
 | `Take gear` | Move enchanted tools, weapons and rods into your inventory |
 
@@ -60,7 +60,7 @@ Stop fishing, dismount and free up inventory space. Open and close nearby chests
 
 | What you see | What to do |
 |---|---|
-| No button | Check that the title shows `Stillwater 1.7.3`. If `Y` opens another mod, scroll to the Stillwater category in Key Binds and reassign the enchantment planner. |
+| No button | Check that the title shows `Stillwater 1.7.4`. If `Y` opens another mod, scroll to the Stillwater category in Key Binds and reassign the enchantment planner. |
 | Grey button | Read the message below the list. Select a goal first. If all books are in your inventory, go straight to the anvil. |
 | Missing books or no records | Move closer, open and close the containers, then press `Y`. Check the listed shortages, supply the missing books or lower the target level. |
 | Full inventory or offhand book | Free up enough slots, move offhand books into your inventory and reopen the planner. |
@@ -74,13 +74,13 @@ To fish with Minecraft closed, run the app on a computer that stays awake and on
 
 ## Downloads
 
-### Fabric Mod 1.7.3
+### Fabric Mod 1.7.4 Universal
 
-**[Stillwater 1.7.3 · JAR](VERSIONS.md)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt) · [Source ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-source.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting)
+**[Stillwater 1.7.4 · Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt) · [Source ZIP](https://github.com/AnsonHui6040/Stillwater/archive/refs/tags/mod-v1.7.4.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting) · [1.7.3](VERSIONS.md)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
-Install only the JAR matching your exact game version and the corresponding Fabric API. The app detects the server version automatically. You can also choose it manually.
+One Universal JAR covers all 19 versions. Install Fabric API for your game version. The desktop app can still detect the server version automatically.
 
 Close Minecraft. Remove the old Stillwater or batch-grindstone JAR from your instance’s `mods` folder. Add the new JAR, keep Fabric API installed and launch with Fabric.
 
@@ -108,6 +108,8 @@ Fishing spot → Auto-recover snags is on by default. When the hook catches a pl
 </details>
 
 ## Updates
+
+**[Mod 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　Hover over an enchantment or a missing book in the planner to see where to find it. Sort all now stacks and groups every item in the chest, including named items.
 
 **[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　The planner now has three stages. Auto fetch can reach visible chest edges through gaps and climb or descend one block at a time.
 

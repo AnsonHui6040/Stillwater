@@ -1,20 +1,38 @@
-# Stillwater Mod 1.7.3
+# Stillwater Mod 1.7.4
 
 Client-side Fabric mod for Minecraft Java Edition 1.21–26.4.1. Right-click a fishing rod to start, or use **J** to toggle fishing and lock aim. **K** toggles eating and **Y** opens the enchantment planner. Rebind them together under **Options → Controls → Key Binds → Stillwater**.
 
 [Fishing flow](docs/flows/en_us-fishing.png) · [Enchanting flow](docs/flows/en_us-enchanting.png) · [遊戲截圖與操作 · Screenshots](docs/GALLERY.md) · [檔案及流程 · Source map](docs/FILES.md) · [AI handoff](AGENTS.md) · [MIT](LICENSE)
 
+## Enchanted books and chest sorting
+
+Hover over an enchantment or a missing book in the planner to see its sources. [附魔書取得指南 · 43 種附魔](docs/BOOKS.md)
+
+**Sort all** merges matching stacks and groups every item inside the open container. Named items can move. Empty slots end up at the back. **Store loot** keeps its fishing filters and leaves the hotbar alone.
+
 ## Build from source · 從原始碼建構
 
 ### All 19 releases
 
-Use Java 25, Python 3.10+, curl and a clean Fabric Loader 0.20.1 install for 26.4. On Linux run the following command from this directory for a single target. Omit the final version to build all 19. The build uses the local Fabric libraries and downloads pinned client dependencies from Mojang, Fabric Maven and Maven Central. Keep cache files local. Only the mod and its assets go into the output JARs in `versions/dist/mod`.
+Use Java 25, Python 3.10+, curl and a clean Fabric Loader 0.20.1 install for 26.4. On Linux run the following command from this directory for a single target. Omit the final version to build all 19. The build uses the local Fabric libraries and downloads pinned client dependencies from Mojang, Fabric Maven and Maven Central. Keep cache files local. A single-target build populates the development cache only. The full build writes one distributable Universal JAR in `versions/dist/universal` and verifies all embedded targets.
 
 ~~~sh
 python3 versions/all.py "$HOME/.minecraft" 1.21.1
 ~~~
 
 The version adapters apply to the 26.4 base source. For Minecraft 1.21.x the build translates between named and intermediary classes with Tiny Remapper. [Download one file per game version](../VERSIONS.md).
+
+### Universal client JAR
+
+Run a full build from the mod directory. Keep every supported target in the registry. Published single-version downloads remain available for existing users.
+
+~~~sh
+python3 versions/all.py "$HOME/.minecraft"
+~~~
+
+Install only `versions/dist/universal/Stillwater-1.7.4-fabric-universal.jar` in the client mods folder. Remove any other Stillwater JAR from that folder first. Keep Fabric Loader 0.20.1 or later and install Fabric API for your Minecraft version. Use Java 21 for 1.21.x and Java 25 for 26.x.
+
+The outer mod owns the shared resources and requires one runtime. Fabric Loader resolves the nested runtime with the matching Minecraft dependency before client entrypoints and mixins load. Each runtime retains its original Java and Fabric API requirements. The bundle works offline and only covers releases listed in `versions/targets.json`. Adding another release requires a rebuild and testing.
 
 ### 26.4 base and smoke tests
 
@@ -34,7 +52,7 @@ Windows PowerShell
 py -3 build.py --minecraft "$env:APPDATA\.minecraft" --fabric-api "$HOME\Downloads\fabric-api-0.169.3+26.4.jar" --fetch-tools --test
 ~~~
 
-**Output**　build/Stillwater-1.7.3-fabric-26.4.jar. Choose a different destination with `--out`. On POSIX, `./build.sh` forwards the same arguments. A build never installs the mod. Omit `--test` for compile and resource checks only.
+**Local smoke-test output only**　build/Stillwater-1.7.4-fabric-26.4.jar. Choose a different destination with `--out`. On POSIX, `./build.sh` forwards the same arguments. A build never installs the mod. Omit `--test` for compile and resource checks only.
 
 **Offline builds**　The first `--fetch-tools` downloads Eclipse ECJ 3.43.0 from Maven Central and, for tests, Mockito Core 5.18.0, Byte Buddy and its agent 1.17.7, and Objenesis 3.3. SHA-256 values and filenames are pinned in build.py. For subsequent builds omit the flag. Alternatively set ECJ to the compiler JAR and TEST_DEPS to a directory holding the four test JARs. An unexpected hash stops the build. Use trusted game files and libraries.
 

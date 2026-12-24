@@ -49,8 +49,8 @@
   "stillwater.progress.store": "보관 %s",
   "stillwater.chest.take": "장비 꺼내기",
   "stillwater.chest.take_tip": "마법이 부여된 도구, 무기, 낚싯대를 가져옵니다. 이름을 바꿨거나 저주만 있는 장비도 포함합니다.\n보관함을 먼저 채운 뒤 단축바의 빈칸을 사용합니다.\n호퍼가 채우는 동안 계속하며 상자가 2초간 변하지 않으면 종료합니다.",
-  "stillwater.chest.sort": "상자 정리",
-  "stillwater.chest.sort_tip": "낚은 아이템을 쌓고 물고기, 보물, 활과 낚싯대, 잡동사니 순으로 정리합니다.\n이름을 바꾼 아이템과 관련 없는 아이템은 그대로 둡니다.",
+  "stillwater.chest.sort": "전체 정리",
+  "stillwater.chest.sort_tip": "같은 물품을 합치고 낚시품부터 종류별로 정리합니다. 이름을 붙인 물품도 옮기며 빈칸은 뒤로 보냅니다.",
   "stillwater.chest.store": "어획물 보관",
   "stillwater.chest.store_tip": "보관함 세 줄에서 보관할 종류를 선택하세요.\n직접 가져온 같은 종류의 아이템도 포함됩니다.",
   "stillwater.tip.fish": "대구, 연어, 열대어, 복어",
@@ -155,5 +155,13 @@
   "stillwater.fetch.open": "목록을 확인하고 자동 수집을 누르면 시작합니다.",
   "stillwater.fetch.scan": "주변 기록이 없습니다. 용기를 열었다 닫고 %s를 누르세요.",
   "stillwater.fetch.shortage": "책이 부족합니다. 용기를 다시 열거나 목표 레벨을 낮추세요.",
-  "stillwater.lib.level": "%s레벨"
+  "stillwater.lib.level": "%s레벨",
+  "stillwater.wiki.title": "책 위키 · 기본 획득처",
+  "stillwater.wiki.table": "마법 부여대에서 책과 청금석, 경험치 사용",
+  "stillwater.wiki.trade": "사서에게 에메랄드와 책으로 구매",
+  "stillwater.wiki.loot": "개방된 물에서 낚시하거나 일부 전리품 상자 탐색",
+  "stillwater.wiki.soul": "피글린과 금괴로 물물교환하거나 보루 잔해 상자 탐색",
+  "stillwater.wiki.swift": "고대 도시 상자 탐색",
+  "stillwater.wiki.wind": "불길한 시련 열쇠로 불길한 금고를 열고 모루에서 같은 등급의 책 합성",
+  "stillwater.wiki.custom": "서버 또는 데이터 팩 설정 확인"
 }

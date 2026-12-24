@@ -49,8 +49,8 @@
   "stillwater.progress.store": "已存入 %s 件",
   "stillwater.chest.take": "取出附魔工具",
   "stillwater.chest.take_tip": "取出附魔工具、武器和钓鱼竿，包含已重命名或只有诅咒的装备。\n优先放入物品栏，再使用快捷栏空位。\n漏斗补充物品时会继续收取，箱内物品连续 2 秒没有变化才会停止。",
-  "stillwater.chest.sort": "整理箱子",
-  "stillwater.chest.sort_tip": "堆叠同类渔获，依次排列鱼类、宝物、弓和钓鱼竿、杂物。\n已重命名和不相关的物品会留在原位。",
+  "stillwater.chest.sort": "整理全箱",
+  "stillwater.chest.sort_tip": "合并相同物品，渔获优先，其他物品按种类排列，空格放最后。已命名物品也会移动。",
   "stillwater.chest.store": "存入渔获",
   "stillwater.chest.store_tip": "选择要从物品栏三排存入的类别。\n也会存入你原本携带的同类物品。",
   "stillwater.tip.fish": "鳕鱼、鲑鱼、热带鱼和河豚",
@@ -155,5 +155,13 @@
   "stillwater.fetch.open": "查看清单后，按“自动取书”出发。",
   "stillwater.fetch.scan": "附近尚无容器记录。请先打开容器再关闭，然后按 %s。",
   "stillwater.fetch.shortage": "书本不足。请重新开箱或降低目标等级。",
-  "stillwater.lib.level": "%s 级"
+  "stillwater.lib.level": "%s 级",
+  "stillwater.wiki.title": "附魔书 Wiki · 原版来源",
+  "stillwater.wiki.table": "附魔台：书＋青金石＋经验",
+  "stillwater.wiki.trade": "图书管理员：用绿宝石和书交易",
+  "stillwater.wiki.loot": "开放水域钓鱼、部分战利品箱",
+  "stillwater.wiki.soul": "用金锭与猪灵以物易物，或搜索堡垒遗迹宝箱",
+  "stillwater.wiki.swift": "搜索远古城市宝箱",
+  "stillwater.wiki.wind": "用不祥试炼钥匙开启不祥宝库，在铁砧合并两本同级书升级",
+  "stillwater.wiki.custom": "请查阅服务器或数据包设置"
 }

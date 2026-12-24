@@ -34,13 +34,15 @@ Scroll to Stillwater. Rebind J for fishing and aim lock, K for eating or Y for t
 
 ![Key bindings](screenshots/en_us/controls.png)
 
-## 3. 整理釣魚物品 · Organize catches
+## 3. 整理全箱 · Sort all
 
-在箱子右邊選取附魔工具、整理漁獲或存入指定類別。存入時會包括背包內其他符合類別的物品，請先檢查。
+1.7.4 · 舊圖中嘅「整理箱內」已改名做「整理全箱」。The former “Sort chest” button is now “Sort all”.
 
-Use the buttons beside the chest to take enchanted tools, sort catches or deposit by category. Check your bag first because other matching items may be deposited too.
+在箱子右邊選取附魔工具、整理全箱物品或存入指定類別。存入時會包括背包內其他符合類別的物品，請先檢查。
 
-ใช้ปุ่มข้างหีบเพื่อหยิบเครื่องมือที่มีมนตร์ จัดของที่ตกได้ หรือฝากตามประเภท ตรวจของในกระเป๋าก่อนฝาก
+Use the buttons beside the chest to take enchanted tools, sort all items or deposit by category. Check your bag first because other matching items may be deposited too.
+
+ใช้ปุ่มข้างหีบเพื่อหยิบเครื่องมือที่มีมนตร์ จัดของทุกชนิดในหีบ หรือฝากตามประเภท ตรวจของในกระเป๋าก่อนฝาก
 
 [香港繁中原圖](screenshots/zh_hk/chest.png) · [English](screenshots/en_us/chest.png)
 

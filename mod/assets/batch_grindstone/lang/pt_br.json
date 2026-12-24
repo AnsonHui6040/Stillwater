@@ -49,8 +49,8 @@
   "stillwater.progress.store": "Guardado %s",
   "stillwater.chest.take": "Pegar equip.",
   "stillwater.chest.take_tip": "Retira ferramentas, armas e varas encantadas, inclusive renomeadas ou só com maldições.\nUsa primeiro o inventário e depois os espaços livres da barra rápida.\nContinua enquanto o funil abastece o baú e para após 2 segundos sem mudanças.",
-  "stillwater.chest.sort": "Organizar",
-  "stillwater.chest.sort_tip": "Empilha e ordena a pesca por peixes, tesouros, equipamentos e lixo.\nItens renomeados ou sem relação com a pesca ficam no lugar.",
+  "stillwater.chest.sort": "Organizar tudo",
+  "stillwater.chest.sort_tip": "Junta pilhas iguais. Primeiro a pesca, depois os demais por tipo e os espaços no fim. Move itens renomeados também.",
   "stillwater.chest.store": "Guardar",
   "stillwater.chest.store_tip": "Escolha o que guardar das três fileiras do inventário.\nInclui itens do mesmo tipo que você já carregava.",
   "stillwater.tip.fish": "Bacalhau, salmão, peixe tropical e baiacu",
@@ -155,5 +155,13 @@
   "stillwater.fetch.open": "Confira a lista e pressione “Coleta auto.” para começar.",
   "stillwater.fetch.scan": "Sem registros por perto. Abra e feche um recipiente e pressione %s.",
   "stillwater.fetch.shortage": "Faltam livros. Reabra os recipientes ou reduza o nível desejado.",
-  "stillwater.lib.level": "Nív. %s"
+  "stillwater.lib.level": "Nív. %s",
+  "stillwater.wiki.title": "Wiki do livro · Fontes padrão",
+  "stillwater.wiki.table": "Encante um livro com lápis-lazúli e experiência",
+  "stillwater.wiki.trade": "Troque esmeraldas e um livro com um bibliotecário",
+  "stillwater.wiki.loot": "Pesca em águas abertas e alguns baús de saque",
+  "stillwater.wiki.soul": "Troque barras de ouro com piglins ou procure baús em bastiões",
+  "stillwater.wiki.swift": "Procure baús em cidades ancestrais",
+  "stillwater.wiki.wind": "Abra cofres sombrios com a chave de desafio sombria e combine livros do mesmo nível na bigorna",
+  "stillwater.wiki.custom": "Confira as configurações do servidor ou pacote de dados"
 }

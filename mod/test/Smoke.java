@@ -193,17 +193,39 @@ public class Smoke {
             assert Group.JUNK.accepts(PotionContents.createItemStack(Items.POTION,Potions.WATER));
             assert !Group.JUNK.accepts(PotionContents.createItemStack(Items.POTION,Potions.HEALING));
 
+            for (int i=0;i<n;i++) m.getSlot(i).set(ItemStack.EMPTY);
+            m.getSlot(2).set(new ItemStack(Items.DIRT,40));
+            m.getSlot(4).set(bow.copy());
+            var named=new ItemStack(Items.DIRT,3);
+            named.set(DataComponents.CUSTOM_NAME,Component.literal("Keep"));
+            m.getSlot(6).set(named.copy());
+            m.getSlot(n-2).set(new ItemStack(Items.DIRT,35));
+            m.getSlot(n-1).set(new ItemStack(Items.COD,5));
+            var mixed=new BatchStorage(m,Mode.SORT,Group.ALL);
+            assert run(mixed,player)==Result.DONE;
+            assert mixed.at(0).is(Items.COD) && ItemStack.matches(mixed.at(1),bow);
+            int countNamed=0,full=0,rest=0;
+            for(int i=2;i<5;i++) {
+                var item=mixed.at(i);
+                assert item.is(Items.DIRT);
+                if(ItemStack.matches(item,named)) countNamed++;
+                else if(item.getCount()==64) full++;
+                else if(item.getCount()==11) rest++;
+            }
+            assert full==1 && rest==1 && countNamed==1;
+            for(int i=5;i<n;i++) assert mixed.at(i).isEmpty();
+            assert !Group.ALL.accepts(named) && !Group.ALL.accepts(new ItemStack(Items.DIRT));
             var rng=new java.util.Random(159);
             Item[] pool={Items.STRING,Items.COD,Items.BONE,Items.SALMON,Items.SADDLE,Items.BOW,
-                Items.DIRT,Items.ENCHANTED_BOOK,Items.FISHING_ROD,Items.COD,Items.AIR};
+                Items.DIRT,Items.DIRT,Items.STONE,Items.DIAMOND,Items.ENCHANTED_BOOK,Items.FISHING_ROD,Items.COD,Items.AIR};
             for(int iteration=0;iteration<30;iteration++) {
                 var totals=new java.util.HashMap<Item,Integer>();
-                ItemStack[] before=new ItemStack[n];
+
                 for(int i=0;i<n;i++) {
                     ItemStack s=new ItemStack(pool[rng.nextInt(pool.length)]);
                     if (!s.isEmpty()) s.setCount(1+rng.nextInt(s.getMaxStackSize()));
                     if (i==5) s=bow.copy();
-                    before[i]=s.copy();
+
                     if(!s.isEmpty()) totals.merge(s.getItem(),s.getCount(),Integer::sum);
                     m.getSlot(i).set(s);
                 }
@@ -213,11 +235,7 @@ public class Smoke {
                 for(int i=0;i<n;i++) {
                     ItemStack s=sort.at(i);
                     if (!s.isEmpty()) totals.merge(s.getItem(),-s.getCount(),Integer::sum);
-                    if (!before[i].isEmpty() && rank(before[i])<0) {
-                        assert ItemStack.matches(before[i],s);
-                        continue;
-                    }
-                    int key=s.isEmpty()?Integer.MAX_VALUE:rank(s);
+                    int key=sortKey(s);
                     assert key>=last;
                     last=key;
                     if (!s.isEmpty() && s.getCount()<s.getMaxStackSize())

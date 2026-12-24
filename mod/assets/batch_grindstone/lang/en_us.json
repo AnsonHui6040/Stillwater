@@ -49,8 +49,8 @@
   "stillwater.progress.store": "Stored %s",
   "stillwater.chest.take": "Take gear",
   "stillwater.chest.take_tip": "Take enchanted tools, weapons and rods, including renamed or curse-only gear.\nInventory first, then empty hotbar slots.\nWaits for hopper refills until the chest stays idle for 2 seconds.",
-  "stillwater.chest.sort": "Sort chest",
-  "stillwater.chest.sort_tip": "Stack catches and sort fish, treasure, gear and junk.\nLeave renamed and unrelated items in place.",
+  "stillwater.chest.sort": "Sort all",
+  "stillwater.chest.sort_tip": "Merge matching stacks. Catches first, other items by type, gaps last. Named items move too.",
   "stillwater.chest.store": "Store loot",
   "stillwater.chest.store_tip": "Pick a category to store from the three inventory rows.\nIncludes matching items you brought with you.",
   "stillwater.tip.fish": "Cod, salmon, tropical fish and pufferfish",
@@ -155,5 +155,13 @@
   "stillwater.fetch.open": "Review the list, then press Auto fetch to start.",
   "stillwater.fetch.scan": "No nearby records. Open and close a container, then press %s.",
   "stillwater.fetch.shortage": "Missing books. Reopen containers or lower the target level.",
-  "stillwater.lib.level": "Lv %s"
+  "stillwater.lib.level": "Lv %s",
+  "stillwater.wiki.title": "Book Wiki · Vanilla sources",
+  "stillwater.wiki.table": "Enchant a book with lapis and XP",
+  "stillwater.wiki.trade": "Librarian trades for emeralds and a book",
+  "stillwater.wiki.loot": "Open-water fishing and some loot chests",
+  "stillwater.wiki.soul": "Barter gold ingots with piglins or loot bastion remnants",
+  "stillwater.wiki.swift": "Search ancient city chests",
+  "stillwater.wiki.wind": "Unlock ominous vaults with ominous trial keys. Combine equal levels on an anvil.",
+  "stillwater.wiki.custom": "Check server or data pack settings"
 }

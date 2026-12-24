@@ -49,8 +49,8 @@
   "stillwater.progress.store": "収納 %s",
   "stillwater.chest.take": "装備を取る",
   "stillwater.chest.take_tip": "エンチャント付きの道具、武器、釣竿を取得します。名付きや呪いのみの装備も含みます。\nインベントリを優先し、次にホットバーの空きを使います。\nホッパーの補充中は続け、チェストに 2 秒間変化がなければ終了します。",
-  "stillwater.chest.sort": "チェスト整理",
-  "stillwater.chest.sort_tip": "釣果をまとめ、魚、宝、弓と釣竿、ゴミの順に整理します。\n名前を変更した物や対象外の物は動かしません。",
+  "stillwater.chest.sort": "全て整理",
+  "stillwater.chest.sort_tip": "同じ物をまとめ、釣果を先頭に、他は種類順に並べます。名付けた物も移動し、空きは末尾に集めます。",
   "stillwater.chest.store": "釣果を収納",
   "stillwater.chest.store_tip": "インベントリの 3 行から収納する種類を選びます。\n持ち込んだ同種のアイテムも対象です。",
   "stillwater.tip.fish": "タラ、鮭、熱帯魚、フグ",
@@ -155,5 +155,13 @@
   "stillwater.fetch.open": "一覧を確認してから「自動回収」を押すと開始します。",
   "stillwater.fetch.scan": "近くの記録がありません。容器を開いて閉じ、%s を押してください。",
   "stillwater.fetch.shortage": "本が足りません。容器を開き直すか、目標レベルを下げてください。",
-  "stillwater.lib.level": "%sレベル"
+  "stillwater.lib.level": "%sレベル",
+  "stillwater.wiki.title": "本の Wiki · バニラの入手先",
+  "stillwater.wiki.table": "本とラピスラズリと経験値でエンチャント",
+  "stillwater.wiki.trade": "司書にエメラルドと本を渡して取引",
+  "stillwater.wiki.loot": "開けた水域での釣り、一部の宝箱",
+  "stillwater.wiki.soul": "ピグリンと金インゴットで物々交換、砦の遺跡のチェスト",
+  "stillwater.wiki.swift": "古代都市のチェストを探す",
+  "stillwater.wiki.wind": "不吉な試練の鍵で不吉な宝物庫を開け、金床で同レベルの本を合成",
+  "stillwater.wiki.custom": "サーバーやデータパックの設定を確認"
 }

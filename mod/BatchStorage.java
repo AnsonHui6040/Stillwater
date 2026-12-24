@@ -1,6 +1,7 @@
 package hk.anson.grind;
 
 import net.minecraft.core.component.DataComponents;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.ChestMenu;
 import net.minecraft.world.inventory.ShulkerBoxMenu;
@@ -157,23 +158,31 @@ final class BatchStorage {
         return remaining ? Result.FULL : Result.DONE;
     }
 
+    // Deposits use the fishing whitelist. Sorting operates only inside the
+    // box, including renamed stacks and items registered by other mods.
+    static int sortKey(ItemStack stack) {
+        if (stack.isEmpty()) return Integer.MAX_VALUE;
+        for (Group category:CATEGORIES) {
+            int sub=category.types.indexOf(stack.getItem());
+            if (sub>=0) return category.ordinal()*100+sub;
+        }
+        return 400+BuiltInRegistries.ITEM.getId(stack.getItem());
+    }
+
     private Result sort(Batch.Click click) {
-        // Always merge leftwards first. Ignore unrelated slots, even in a full box.
         for (int i=0;i<size;i++) {
             ItemStack s=at(i);
-            if (rank(s)<0 || !s.isStackable() || s.getCount()>=s.getMaxStackSize()) continue;
+            if (s.isEmpty() || !s.isStackable() || s.getCount()>=menu.getSlot(i).getMaxStackSize(s)) continue;
             for (int j=i+1;j<size;j++) if (ItemStack.isSameItemSameComponents(s,at(j)))
                 return move(j,i,click) ? Result.MORE : Result.CHANGED;
         }
-        // Selection sort across just the empty and catch slots. Re-evaluate
-        // after each exchange because it may have displaced a partial stack.
+        // A swap can move a partial stack before a full one. Merge again
+        // on the next step and keep all empty slots at the end.
         for (int i=0;i<size;i++) {
-            int best=i, key=rank(at(i));
-            if (key<0 && !at(i).isEmpty()) continue;
-            if (key<0) key=Integer.MAX_VALUE;
+            int best=i, key=sortKey(at(i));
             for (int j=i+1;j<size;j++) {
-                int candidate=rank(at(j));
-                if (candidate>=0 && candidate<key) { best=j; key=candidate; }
+                int candidate=sortKey(at(j));
+                if (candidate<key) { best=j; key=candidate; }
             }
             if (best!=i) return move(best,i,click) ? Result.MORE : Result.CHANGED;
         }

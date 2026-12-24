@@ -49,8 +49,8 @@
   "stillwater.progress.store": "Guardado %s",
   "stillwater.chest.take": "Sacar equipo",
   "stillwater.chest.take_tip": "Recoge herramientas, armas y cañas encantadas, incluso con nombre o solo maldiciones.\nPrimero llena el inventario y luego los huecos de la barra.\nContinúa mientras la tolva repone objetos y termina tras 2 segundos sin cambios en el cofre.",
-  "stillwater.chest.sort": "Ordenar",
-  "stillwater.chest.sort_tip": "Apila y ordena la pesca por peces, tesoros, equipo y basura.\nLos objetos renombrados y ajenos a la pesca se quedan en su sitio.",
+  "stillwater.chest.sort": "Ordenar todo",
+  "stillwater.chest.sort_tip": "Combina pilas iguales. Primero la pesca, después el resto por tipo y al final los huecos. Mueve también objetos con nombre.",
   "stillwater.chest.store": "Guardar",
   "stillwater.chest.store_tip": "Elige qué guardar de las tres filas del inventario.\nIncluye los objetos del mismo tipo que ya llevabas.",
   "stillwater.tip.fish": "Bacalao, salmón, pez tropical y pez globo",
@@ -155,5 +155,13 @@
   "stillwater.fetch.open": "Revisa la lista y pulsa «Recoger auto.» para empezar.",
   "stillwater.fetch.scan": "No hay registros cercanos. Abre y cierra un contenedor y pulsa %s.",
   "stillwater.fetch.shortage": "Faltan libros. Vuelve a abrir los contenedores o baja el nivel objetivo.",
-  "stillwater.lib.level": "Niv. %s"
+  "stillwater.lib.level": "Niv. %s",
+  "stillwater.wiki.title": "Wiki del libro · Fuentes originales",
+  "stillwater.wiki.table": "Encanta un libro con lapislázuli y experiencia",
+  "stillwater.wiki.trade": "Intercambia esmeraldas y un libro con un bibliotecario",
+  "stillwater.wiki.loot": "Pesca en aguas abiertas y algunos cofres de botín",
+  "stillwater.wiki.soul": "Trueque con piglins usando lingotes de oro o cofres de bastiones",
+  "stillwater.wiki.swift": "Busca cofres en ciudades antiguas",
+  "stillwater.wiki.wind": "Abre bóvedas ominosas con su llave y combina libros del mismo nivel en un yunque",
+  "stillwater.wiki.custom": "Consulta los ajustes del servidor o paquete de datos"
 }

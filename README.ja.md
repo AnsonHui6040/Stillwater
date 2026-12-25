@@ -10,6 +10,11 @@
 
 **Stillwater は Minecraft Java 版の自動釣り Mod です。** 水面に竿を向けて右クリックするだけで、魚が食いつくたびに巻き取って投げ直します。マウスの長押しも J の追加操作も不要です。
 
+| 最新の安定版 | ダウンロード |
+| --- | --- |
+| **Fabric 1.7.4** · ゲーム内の釣り・整理・エンチャント | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [Fabric API](https://modrinth.com/mod/fabric-api/versions) |
+| **Desktop 0.5.0** · 釣り専用アプリ | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
+
 ![水面に竿を向ける → 右クリック 1 回 → アタリを待つ → 自動で巻き取る → 自動で投げ直す](mod/docs/flows/ja_jp-fishing.png)
 
 ## 機能
@@ -61,9 +66,9 @@
 
 ## ダウンロード
 
-### Fabric Mod 1.7.4 Universal
+### Fabric 1.7.4 Universal
 
-**[Stillwater 1.7.4 · Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt) · [ソース ZIP](https://github.com/AnsonHui6040/Stillwater/archive/refs/tags/mod-v1.7.4.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting) · [1.7.3](VERSIONS.md)
+[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10577565) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
@@ -72,6 +77,8 @@ Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](ht
 ゲームを終了し、使用中のプロファイルの `mods` から旧 Stillwater または batch-grindstone の JAR を外します。新しい JAR を入れ、Fabric API を残して Fabric で起動します。
 
 ### 単体アプリ 0.5.0
+
+[SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-SHA256.txt)
 
 | 環境 | ダウンロード | 起動ファイル |
 | :--- | :--- | :--- |

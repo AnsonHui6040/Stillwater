@@ -1,18 +1,43 @@
-# Stillwater · Fabric Universal
+# Stillwater 下載中心 · Downloads
 
-**[1.7.4 Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt) · [附魔書 Wiki](mod/docs/BOOKS.md)
+[繁體中文](README.md) · [English](README.en.md) · [所有版本與更新記錄 / Release history](https://github.com/AnsonHui6040/Stillwater/releases)
 
-Minecraft Java 1.21–1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1 · Fabric Loader 0.20.1+
+## Fabric 1.7.4 Universal
 
-新版本只更新一個通用 JAR，Fabric 會按遊戲版本揀選對應程式碼。請只安裝一份 Stillwater，並另裝符合 Minecraft 版本嘅 Fabric API。
+**[下載通用模組 / Download Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10577565) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt)
 
-Future releases use one Universal JAR. Install only one copy of Stillwater and the Fabric API for your Minecraft version.
+在遊戲內自動釣魚、整理箱子、規劃附魔及取書。19 個版本共用一個 JAR。請移除舊版 Stillwater，將通用版放入客戶端的 `mods` 資料夾。
 
-## 歷史下載 · Fabric 1.7.3
+For in-game fishing, sorting, enchantment planning and book retrieval, install one Universal JAR in the client’s `mods` folder. Remove previous Stillwater JARs first.
+
+- **Minecraft Java** 1.21–1.21.11 (Java 21) · 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1 (Java 25)
+- **Fabric Loader 0.20.1+** · [Fabric API 需與遊戲版本相符 / Match your Minecraft version](https://modrinth.com/mod/fabric-api/versions)
+- [附魔書 Wiki](mod/docs/BOOKS.md) · [多人測試 / Multiplayer tests](mod/docs/TESTS-1.7.4.md) · [Release notes](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)
+
+## Desktop 0.5.0
+
+獨立桌面版只提供釣魚功能，無須安裝 Fabric。請完整解壓縮 ZIP，然後執行啟動檔案。
+
+For standalone fishing, extract the entire ZIP and run the launcher. Fabric is optional and the mod runs separately.
+
+| 系統 / Platform | 下載 / Download | 啟動檔案 / Launcher |
+| --- | --- | --- |
+| Windows x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) | `Stillwater.exe` |
+| macOS Apple silicon | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) | `Stillwater.command` |
+| Linux x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) | `./Stillwater.sh` |
+
+[SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-SHA256.txt) · [Release notes](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.5.0)
+
+`.swupdate` 僅供桌面版更新使用。首次安裝請選擇上方的 ZIP。GitHub 的 Source code 壓縮檔僅供開發用途。
+
+Use `.swupdate` only for an existing desktop installation. GitHub’s source archives are for developers.
+
+<details>
+<summary>歷史下載 · Fabric 1.7.3 · 19 個分版 / Previous builds</summary>
 
 [繁體中文](README.md) · [English](README.en.md) · [Source](mod/README.md) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-SHA256.txt)
 
-只裝對應版本嘅一個 JAR，另裝同版 Fabric API。請先移走舊版 Stillwater。
+僅供需要舊版的玩家使用。請選擇與遊戲版本完全相符的單一檔案，切勿與通用版同時安裝。
 
 Choose one client JAR for the exact Minecraft release. Remove older copies of Stillwater. Install Fabric Loader 0.20.1 or later and the matching [Fabric API](https://modrinth.com/mod/fabric-api/versions). Tests use Java 25.
 
@@ -38,4 +63,4 @@ Choose one client JAR for the exact Minecraft release. Remove older copies of St
 | 26.4 | [JAR · 26.4](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-fabric-26.4.jar) | 0.169.3+26.4 | 25+ |
 | 26.4.1 | [JAR · 26.4.1](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.3/Stillwater-1.7.3-fabric-26.4.1.jar) | 0.170.1+26.4.1 | 25+ |
 
-[Standalone app 0.5.0](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.5.0) supports fishing. The planner, book retrieval and anvil controls require the Fabric mod.
+</details>

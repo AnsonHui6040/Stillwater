@@ -10,6 +10,11 @@
 
 **Stillwater เป็นม็อดตกปลาอัตโนมัติสำหรับ Minecraft Java** ถือเบ็ดเล็งไปที่น้ำแล้วคลิกขวาครั้งเดียว เมื่อปลากินเบ็ด ม็อดจะดึงเบ็ดและเหวี่ยงใหม่เอง ไม่ต้องกดเมาส์ค้างหรือกด J ซ้ำ
 
+| รุ่นเสถียรล่าสุด | ดาวน์โหลด |
+| --- | --- |
+| **Fabric 1.7.4** · ตกปลา จัดเก็บไอเทม และร่ายมนตร์ในเกม | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [Fabric API](https://modrinth.com/mod/fabric-api/versions) |
+| **Desktop 0.5.0** · แอปตกปลาแยกต่างหาก | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
+
 ![เล็งเบ็ดไปที่น้ำ → คลิกขวาครั้งเดียว → รอปลากินเบ็ด → ดึงเบ็ดอัตโนมัติ → เหวี่ยงเบ็ดอีกครั้ง](mod/docs/flows/th_th-fishing.png)
 
 ## ฟีเจอร์
@@ -74,9 +79,9 @@
 
 ## ดาวน์โหลด
 
-### Fabric Mod 1.7.4 Universal
+### Fabric 1.7.4 Universal
 
-**[Stillwater 1.7.4 · Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt) · [ซอร์สโค้ด ZIP](https://github.com/AnsonHui6040/Stillwater/archive/refs/tags/mod-v1.7.4.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting) · [1.7.3](VERSIONS.md)
+[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10577565) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
@@ -85,6 +90,8 @@ Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](ht
 ปิดเกม นำไฟล์ JAR รุ่นเก่าของ Stillwater หรือ batch-grindstone ออกจากโฟลเดอร์ `mods` ของโปรไฟล์ที่ใช้ ใส่ไฟล์ใหม่ เก็บ Fabric API ไว้ แล้วเปิดเกมด้วย Fabric
 
 ### แอปแยก 0.5.0
+
+[SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-SHA256.txt)
 
 | ระบบ | ดาวน์โหลด | ไฟล์ที่เปิด |
 | :--- | :--- | :--- |

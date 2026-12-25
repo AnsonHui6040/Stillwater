@@ -10,6 +10,11 @@
 
 **Stillwater automatiza la pesca en Minecraft Java.** Apunta la caña al agua y haz clic derecho una vez. Cuando pique un pez, el mod recogerá el sedal y volverá a lanzar la caña. Puedes soltar el botón sin pulsar J después.
 
+| Versiones estables | Descargas |
+| --- | --- |
+| **Fabric 1.7.4** · Pesca, organización y encantamientos en el juego | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [Fabric API](https://modrinth.com/mod/fabric-api/versions) |
+| **Desktop 0.5.0** · Pesca independiente | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
+
 ![Apunta al agua → Un clic derecho → Espera el pique → Recogida automática → Lanzar de nuevo](mod/docs/flows/es_es-fishing.png)
 
 ## Funciones
@@ -61,9 +66,9 @@ Para pescar con Minecraft cerrado, deja el ordenador encendido y conectado a Int
 
 ## Descargas
 
-### Fabric Mod 1.7.4 Universal
+### Fabric 1.7.4 Universal
 
-**[Stillwater 1.7.4 · Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt) · [Código en ZIP](https://github.com/AnsonHui6040/Stillwater/archive/refs/tags/mod-v1.7.4.zip) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting) · [1.7.3](VERSIONS.md)
+[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10577565) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt)
 
 Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
 
@@ -72,6 +77,8 @@ Un único JAR Universal cubre las 19 versiones. Instala la Fabric API de tu vers
 Cierra Minecraft. Retira el JAR anterior de Stillwater o batch-grindstone de la carpeta `mods` de tu perfil, añade el nuevo, conserva Fabric API e inicia el juego con Fabric.
 
 ### Aplicación independiente 0.5.0
+
+[SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-SHA256.txt)
 
 | Sistema | Descargas | Archivo de inicio |
 | :--- | :--- | :--- |

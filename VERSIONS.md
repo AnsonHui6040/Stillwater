@@ -2,7 +2,17 @@
 
 [繁體中文](README.md) · [English](README.en.md) · [所有版本與更新記錄 / Release history](https://github.com/AnsonHui6040/Stillwater/releases)
 
-**請按載入器選擇一個 JAR，切勿同時安裝兩個版本。** Choose one JAR for your loader. Desktop downloads are listed separately below.
+**請按載入器選擇一個 JAR，切勿同時安裝多個版本。** Choose one JAR for your loader. Desktop downloads are listed separately below.
+
+## Forge 1.8.1 Universal
+
+**[下載 Forge 通用版 / Download Forge JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-SHA256.txt) · [18 個版本的測試記錄 / Tested loaders](mod/docs/TESTS-1.8.1.md)
+
+Minecraft Java 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1
+
+請將 Forge 通用 JAR 放入客戶端的 `mods` 資料夾。只安裝一個 Stillwater 版本。Minecraft 1.21.2 請選用 Fabric 或 NeoForge。無須安裝 Fabric API。
+
+Place only the Forge Universal JAR in your client’s `mods` folder. For Minecraft 1.21.2, use Fabric or NeoForge. No Fabric API is required.
 
 ## NeoForge 1.8.0 Universal
 

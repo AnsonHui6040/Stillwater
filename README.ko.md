@@ -12,6 +12,7 @@
 
 | 최신 정식 버전 | 다운로드 |
 | --- | --- |
+| **Forge 1.8.1** · 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1 · 게임 내 낚시, 정리 및 마법 부여 | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar)** · [Forge](https://files.minecraftforge.net/) |
 | **NeoForge 1.8.0** · 게임 내 낚시, 정리 및 마법 부여 | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar)** · [NeoForge](https://neoforged.net/) |
 | **Fabric 1.7.4** · 게임 내 낚시, 정리 및 마법 부여 | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [Fabric API](https://modrinth.com/mod/fabric-api/versions) |
 | **Desktop 0.5.0** · 독립형 낚시 앱 | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
@@ -67,6 +68,12 @@
 
 ## 다운로드
 
+### Forge 1.8.1 Universal
+
+[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-SHA256.txt) · [Minecraft × Forge](mod/docs/TESTS-1.8.1.md)
+
+클라이언트의 `mods` 폴더에는 Stillwater의 Forge용 통합 JAR 하나만 설치하세요. Minecraft 1.21.2에서는 Fabric 또는 NeoForge를 사용하세요.
+
 ### NeoForge 1.8.0 Universal
 
 [Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-SHA256.txt) · [Minecraft × NeoForge](mod/docs/TESTS-1.8.0.md)
@@ -96,6 +103,8 @@ Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](ht
 ZIP 전체를 풀고 운영 체제에 맞는 파일을 실행하세요. 본인의 Microsoft 계정으로 로그인하고 코드는 공유하지 마세요. 같은 계정으로 게임에 접속하기 전에는 앱 연결을 끊으세요.
 
 ## 업데이트
+
+**[Forge 1.8.1 Universal](mod/docs/TESTS-1.8.1.md)** · Minecraft Java 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1
 
 **[NeoForge 1.8.0 Universal](mod/docs/TESTS-1.8.0.md)** · Minecraft Java 1.21–26.4.1
 

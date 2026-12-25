@@ -12,6 +12,7 @@
 
 | Versiones estables | Descargas |
 | --- | --- |
+| **Forge 1.8.1** · 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1 · Pesca, organización y encantamientos en el juego | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar)** · [Forge](https://files.minecraftforge.net/) |
 | **NeoForge 1.8.0** · Pesca, organización y encantamientos en el juego | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar)** · [NeoForge](https://neoforged.net/) |
 | **Fabric 1.7.4** · Pesca, organización y encantamientos en el juego | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [Fabric API](https://modrinth.com/mod/fabric-api/versions) |
 | **Desktop 0.5.0** · Pesca independiente | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
@@ -67,6 +68,12 @@ Para pescar con Minecraft cerrado, deja el ordenador encendido y conectado a Int
 
 ## Descargas
 
+### Forge 1.8.1 Universal
+
+[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-SHA256.txt) · [Minecraft × Forge](mod/docs/TESTS-1.8.1.md)
+
+Instala solo el JAR universal de Stillwater para Forge en la carpeta `mods` del cliente. Para Minecraft 1.21.2, usa Fabric o NeoForge.
+
 ### NeoForge 1.8.0 Universal
 
 [Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-SHA256.txt) · [Minecraft × NeoForge](mod/docs/TESTS-1.8.0.md)
@@ -96,6 +103,8 @@ Cierra Minecraft. Retira el JAR anterior de Stillwater o batch-grindstone de la 
 Extrae el ZIP completo y ejecuta el archivo de tu sistema. Inicia sesión con tu cuenta de Microsoft y no compartas el código. Desconecta la aplicación antes de entrar en Minecraft con la misma cuenta.
 
 ## Actualizaciones
+
+**[Forge 1.8.1 Universal](mod/docs/TESTS-1.8.1.md)** · Minecraft Java 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1
 
 **[NeoForge 1.8.0 Universal](mod/docs/TESTS-1.8.0.md)** · Minecraft Java 1.21–26.4.1
 

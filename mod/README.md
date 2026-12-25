@@ -1,6 +1,6 @@
-# Stillwater · Fabric 1.7.4 / NeoForge 1.8.0
+# Stillwater · Fabric 1.7.4 / NeoForge 1.8.0 / Forge 1.8.1
 
-[NeoForge build instructions](neoforge/README.md) · [NeoForge test matrix](docs/TESTS-1.8.0.md) · [Downloads](../VERSIONS.md)
+[Forge build instructions](forge/README.md) · [Forge tests (excludes 1.21.2)](docs/TESTS-1.8.1.md) · [NeoForge build instructions](neoforge/README.md) · [NeoForge test matrix](docs/TESTS-1.8.0.md) · [Downloads](../VERSIONS.md)
 
 Client-side mod for Minecraft Java Edition 1.21–26.4.1. Right-click a fishing rod to start, or use **J** to toggle fishing and lock aim. **K** toggles eating and **Y** opens the enchantment planner. Rebind them together under **Options → Controls → Key Binds → Stillwater**.
 

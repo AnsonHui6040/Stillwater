@@ -12,6 +12,7 @@
 
 | Versões estáveis | Downloads |
 | --- | --- |
+| **NeoForge 1.8.0** · Pesca, organização e encantamentos no jogo | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar)** · [NeoForge](https://neoforged.net/) |
 | **Fabric 1.7.4** · Pesca, organização e encantamentos no jogo | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [Fabric API](https://modrinth.com/mod/fabric-api/versions) |
 | **Desktop 0.5.0** · Aplicativo de pesca independente | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
 
@@ -66,6 +67,12 @@ Para pescar com o Minecraft fechado, deixe o computador ligado e conectado à in
 
 ## Downloads
 
+### NeoForge 1.8.0 Universal
+
+[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-SHA256.txt) · [Minecraft × NeoForge](mod/docs/TESTS-1.8.0.md)
+
+Escolha apenas um JAR do Stillwater para o seu carregador. Com NeoForge, coloque o JAR universal na pasta `mods` do cliente. Não é necessário instalar a Fabric API. Algumas versões do NeoForge estão em fase beta.
+
 ### Fabric 1.7.4 Universal
 
 [Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10577565) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt)
@@ -90,7 +97,9 @@ Extraia todo o ZIP e execute o arquivo do seu sistema. Entre com sua própria co
 
 ## Atualizações
 
-**[Mod 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　Passe o mouse sobre um encantamento ou livro em falta para ver onde obtê-lo. Organizar tudo agrupa todos os itens do baú, inclusive os renomeados.
+**[NeoForge 1.8.0 Universal](mod/docs/TESTS-1.8.0.md)** · Minecraft Java 1.21–26.4.1
+
+**[Fabric 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　Passe o mouse sobre um encantamento ou livro em falta para ver onde obtê-lo. Organizar tudo agrupa todos os itens do baú, inclusive os renomeados.
 
 **[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　O planejador tem três etapas. A coleta automática abre baús visíveis por frestas e sobe ou desce um bloco por vez.
 

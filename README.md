@@ -12,6 +12,7 @@
 
 | 最新正式版 | 下載 |
 | --- | --- |
+| **NeoForge 1.8.0** · 遊戲內釣魚、整理及附魔 | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar)** · [NeoForge](https://neoforged.net/) |
 | **Fabric 1.7.4** · 遊戲內釣魚、整理及附魔 | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [Fabric API](https://modrinth.com/mod/fabric-api/versions) |
 | **Desktop 0.5.0** · 獨立釣魚程式 | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
 
@@ -67,7 +68,7 @@
 
 | 情況 | 處理方法 |
 |---|---|
-| 找不到按鈕 | 確認面板標題顯示 `Stillwater 1.7.4`。若 `Y` 與其他模組衝突，請在按鍵設定的 Stillwater 分類重新指定「附魔規劃」。 |
+| 找不到按鈕 | 確認面板標題顯示 `Stillwater 1.7.4` (Fabric) / `Stillwater 1.8.0` (NeoForge)。若 `Y` 與其他模組衝突，請在按鍵設定的 Stillwater 分類重新指定「附魔規劃」。 |
 | 按鈕無法使用 | 查看清單下方的提示，確認已選擇附魔目標。若所需書籍均在背包內，可直接使用鐵砧。 |
 | 缺書或沒有記錄 | 靠近箱子，重新開啟並關閉。按 `Y` 查看尚欠的數量，補齊材料或調低目標等級。 |
 | 背包已滿或書籍位於副手 | 預留空間，將副手的書籍移至背包，再按 `Y`。 |
@@ -80,6 +81,12 @@
 桌面版可在 Minecraft 客戶端關閉時連接伺服器釣魚，支援自動換竿、儲存方向及斷線重試。使用期間電腦須保持開機及連線，無須安裝模組。
 
 ## 下載
+
+### NeoForge 1.8.0 Universal
+
+[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-SHA256.txt) · [Minecraft × NeoForge](mod/docs/TESTS-1.8.0.md)
+
+請依據模組載入器選擇一個 Stillwater 檔案。使用 NeoForge 時，請將通用 JAR 放入客戶端的 `mods` 資料夾，無須安裝 Fabric API。部分遊戲版本使用測試版載入器，詳見測試記錄。
 
 ### Fabric 1.7.4 Universal
 
@@ -122,7 +129,9 @@ App 在你的電腦上連接伺服器，透過本機瀏覽器面板操作。可�
 
 ## 更新
 
-**[Mod 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　附魔規劃器可顯示附魔書的取得方法。「整理全箱」涵蓋所有物品，包括已命名的物品，並將空格集中於最後。
+**[NeoForge 1.8.0 Universal](mod/docs/TESTS-1.8.0.md)** · Minecraft Java 1.21–26.4.1
+
+**[Fabric 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　附魔規劃器可顯示附魔書的取得方法。「整理全箱」涵蓋所有物品，包括已命名的物品，並將空格集中於最後。
 
 **[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　附魔規劃分為選擇附魔、取書及檢視鐵砧步驟。自動取書支援透過縫隙開箱，並可逐格上落。
 

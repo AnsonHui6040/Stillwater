@@ -12,6 +12,7 @@
 
 | รุ่นเสถียรล่าสุด | ดาวน์โหลด |
 | --- | --- |
+| **NeoForge 1.8.0** · ตกปลา จัดเก็บไอเทม และร่ายมนตร์ในเกม | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar)** · [NeoForge](https://neoforged.net/) |
 | **Fabric 1.7.4** · ตกปลา จัดเก็บไอเทม และร่ายมนตร์ในเกม | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [Fabric API](https://modrinth.com/mod/fabric-api/versions) |
 | **Desktop 0.5.0** · แอปตกปลาแยกต่างหาก | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
 
@@ -65,7 +66,7 @@
 
 | ปัญหา | วิธีแก้ |
 |---|---|
-| ไม่พบปุ่ม | ตรวจว่าชื่อหน้าจอแสดง `Stillwater 1.7.4` หากกด `Y` แล้วเปิดม็อดอื่น ให้เลื่อนไปที่หมวด Stillwater ในหน้าตั้งค่าปุ่มและเปลี่ยนปุ่มวางแผนมนตร์ |
+| ไม่พบปุ่ม | ตรวจว่าชื่อหน้าจอแสดง `Stillwater 1.7.4` (Fabric) / `Stillwater 1.8.0` (NeoForge) หากกด `Y` แล้วเปิดม็อดอื่น ให้เลื่อนไปที่หมวด Stillwater ในหน้าตั้งค่าปุ่มและเปลี่ยนปุ่มวางแผนมนตร์ |
 | ปุ่มเป็นสีเทา | อ่านข้อความใต้รายการ เลือกเป้าหมายก่อน หากมีหนังสือครบในกระเป๋าแล้วให้ไปที่ทั่งได้เลย |
 | หนังสือไม่ครบหรือไม่มีข้อมูล | เข้าใกล้กล่อง เปิดแล้วปิดกล่อง จากนั้นกด `Y` ตรวจรายการที่ขาด หาหนังสือเพิ่มหรือลดระดับเป้าหมาย |
 | กระเป๋าเต็มหรือหนังสืออยู่ในมือรอง | เว้นช่องว่างให้พอ ย้ายหนังสือจากมือรองเข้ากระเป๋า แล้วเปิดหน้าวางแผนอีกครั้ง |
@@ -78,6 +79,12 @@
 ใช้แอปแยกเพื่อตกปลาขณะปิดเกม คอมพิวเตอร์ต้องเปิดอยู่และเชื่อมต่ออินเทอร์เน็ต แอปเปลี่ยนเบ็ด บันทึกทิศทาง และเชื่อมต่อใหม่ได้โดยไม่ต้องลงม็อด
 
 ## ดาวน์โหลด
+
+### NeoForge 1.8.0 Universal
+
+[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-SHA256.txt) · [Minecraft × NeoForge](mod/docs/TESTS-1.8.0.md)
+
+เลือกไฟล์ Stillwater เพียงไฟล์เดียวให้ตรงกับตัวโหลด สำหรับ NeoForge ให้วางไฟล์ Universal JAR ในโฟลเดอร์ `mods` ของไคลเอนต์ โดยไม่ต้องติดตั้ง Fabric API บางเวอร์ชันทดสอบกับ NeoForge รุ่นเบตา
 
 ### Fabric 1.7.4 Universal
 
@@ -116,7 +123,9 @@ Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](ht
 
 ## อัปเดต
 
-**[Mod 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　ชี้ที่ชื่อมนตร์หรือหนังสือที่ขาดเพื่อดูวิธีหา ปุ่มจัดทั้งหมดจะรวมและจัดของทุกชนิดในหีบ รวมทั้งของที่ตั้งชื่อไว้
+**[NeoForge 1.8.0 Universal](mod/docs/TESTS-1.8.0.md)** · Minecraft Java 1.21–26.4.1
+
+**[Fabric 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　ชี้ที่ชื่อมนตร์หรือหนังสือที่ขาดเพื่อดูวิธีหา ปุ่มจัดทั้งหมดจะรวมและจัดของทุกชนิดในหีบ รวมทั้งของที่ตั้งชื่อไว้
 
 **[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　หน้าวางแผนเหลือสามขั้นตอน ระบบหยิบหนังสืออัตโนมัติเปิดกล่องผ่านช่องว่างที่มองเห็นได้และเดินขึ้นลงทีละหนึ่งบล็อก
 

@@ -2,6 +2,16 @@
 
 [繁體中文](README.md) · [English](README.en.md) · [所有版本與更新記錄 / Release history](https://github.com/AnsonHui6040/Stillwater/releases)
 
+**請按載入器選擇一個 JAR，切勿同時安裝兩個版本。** Choose one JAR for your loader. Desktop downloads are listed separately below.
+
+## NeoForge 1.8.0 Universal
+
+**[下載 NeoForge 通用版 / Download NeoForge JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-SHA256.txt) · [19 個版本的測試記錄 / Tested loaders](mod/docs/TESTS-1.8.0.md)
+
+在客戶端安裝與遊戲版本相符的 NeoForge，將 JAR 放入 `mods` 資料夾。無須安裝 Fabric API。支援自動釣魚、整理、取書及附魔。部分遊戲版本使用 NeoForge 測試版，請先參閱測試記錄。
+
+Install [NeoForge](https://neoforged.net/) for your Minecraft version and place the JAR in the client’s `mods` folder. No Fabric API is required. The test report lists the exact loader builds, including betas. Use automation only where permitted.
+
 ## Fabric 1.7.4 Universal
 
 **[下載通用模組 / Download Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10577565) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt)
@@ -18,7 +28,7 @@ For in-game fishing, sorting, enchantment planning and book retrieval, install o
 
 獨立桌面版只提供釣魚功能，無須安裝 Fabric。請完整解壓縮 ZIP，然後執行啟動檔案。
 
-For standalone fishing, extract the entire ZIP and run the launcher. Fabric is optional and the mod runs separately.
+For standalone fishing, extract the entire ZIP and run the launcher. The desktop app runs independently of either mod loader.
 
 | 系統 / Platform | 下載 / Download | 啟動檔案 / Launcher |
 | --- | --- | --- |

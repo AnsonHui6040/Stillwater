@@ -12,6 +12,7 @@
 
 | Latest releases | Downloads |
 | --- | --- |
+| **NeoForge 1.8.0** · In-game fishing, sorting and enchanting | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar)** · [NeoForge](https://neoforged.net/) |
 | **Fabric 1.7.4** · In-game fishing, sorting and enchanting | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [Fabric API](https://modrinth.com/mod/fabric-api/versions) |
 | **Desktop 0.5.0** · Standalone fishing | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
 
@@ -65,7 +66,7 @@ Stop fishing, dismount and free up inventory space. Open and close nearby chests
 
 | What you see | What to do |
 |---|---|
-| No button | Check that the title shows `Stillwater 1.7.4`. If `Y` opens another mod, scroll to the Stillwater category in Key Binds and reassign the enchantment planner. |
+| No button | Check that the title shows `Stillwater 1.7.4` (Fabric) / `Stillwater 1.8.0` (NeoForge). If `Y` opens another mod, scroll to the Stillwater category in Key Binds and reassign the enchantment planner. |
 | Grey button | Read the message below the list. Select a goal first. If all books are in your inventory, go straight to the anvil. |
 | Missing books or no records | Move closer, open and close the containers, then press `Y`. Check the listed shortages, supply the missing books or lower the target level. |
 | Full inventory or offhand book | Free up enough slots, move offhand books into your inventory and reopen the planner. |
@@ -78,6 +79,12 @@ Stop fishing, dismount and free up inventory space. Open and close nearby chests
 To fish with Minecraft closed, run the app on a computer that stays awake and online. It can switch rods, save your aim and reconnect after a disconnect. It works independently of the mod.
 
 ## Downloads
+
+### NeoForge 1.8.0 Universal
+
+[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-SHA256.txt) · [Minecraft × NeoForge](mod/docs/TESTS-1.8.0.md)
+
+Choose one Stillwater JAR for your loader. With NeoForge, place the Universal JAR in your client’s `mods` folder. Fabric API is unnecessary. Check the tested loader versions below, including beta builds.
 
 ### Fabric 1.7.4 Universal
 
@@ -116,7 +123,9 @@ Fishing spot → Auto-recover snags is on by default. When the hook catches a pl
 
 ## Updates
 
-**[Mod 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　Hover over an enchantment or a missing book in the planner to see where to find it. Sort all now stacks and groups every item in the chest, including named items.
+**[NeoForge 1.8.0 Universal](mod/docs/TESTS-1.8.0.md)** · Minecraft Java 1.21–26.4.1
+
+**[Fabric 1.7.4 Universal](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)**　Hover over an enchantment or a missing book in the planner to see where to find it. Sort all now stacks and groups every item in the chest, including named items.
 
 **[Mod 1.7.3](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.3)**　The planner now has three stages. Auto fetch can reach visible chest edges through gaps and climb or descend one block at a time.
 

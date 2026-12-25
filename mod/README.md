@@ -1,6 +1,8 @@
-# Stillwater Mod 1.7.4
+# Stillwater · Fabric 1.7.4 / NeoForge 1.8.0
 
-Client-side Fabric mod for Minecraft Java Edition 1.21–26.4.1. Right-click a fishing rod to start, or use **J** to toggle fishing and lock aim. **K** toggles eating and **Y** opens the enchantment planner. Rebind them together under **Options → Controls → Key Binds → Stillwater**.
+[NeoForge build instructions](neoforge/README.md) · [NeoForge test matrix](docs/TESTS-1.8.0.md) · [Downloads](../VERSIONS.md)
+
+Client-side mod for Minecraft Java Edition 1.21–26.4.1. Right-click a fishing rod to start, or use **J** to toggle fishing and lock aim. **K** toggles eating and **Y** opens the enchantment planner. Rebind them together under **Options → Controls → Key Binds → Stillwater**.
 
 [Fishing flow](docs/flows/en_us-fishing.png) · [Enchanting flow](docs/flows/en_us-enchanting.png) · [遊戲截圖與操作 · Screenshots](docs/GALLERY.md) · [檔案及流程 · Source map](docs/FILES.md) · [AI handoff](AGENTS.md) · [MIT](LICENSE)
 
@@ -10,7 +12,7 @@ Hover over an enchantment or a missing book in the planner to see its sources. [
 
 **Sort all** merges matching stacks and groups every item inside the open container. Named items can move. Empty slots end up at the back. **Store loot** keeps its fishing filters and leaves the hotbar alone.
 
-## Build from source · 從原始碼建構
+## Fabric build from source · 從原始碼建構
 
 ### All 19 releases
 

@@ -348,7 +348,7 @@ final class BatchPlannerScreen extends Screen {
         int bottom=top+80+per*21;
         g.fill(x-6,top-4,x+w+6,bottom+39,0xf3111e2a);
         g.fill(x-6,top-4,x+w+6,top-2,ICE);
-        g.centeredText(font,fit("Stillwater 1.7.4   ·   "+tr("lib.title"),w),width/2,top+3,GOLD);
+        g.centeredText(font,fit("Stillwater 1.9   ·   "+tr("lib.title"),w),width/2,top+3,GOLD);
         g.text(font,fit(summary,w),x,top+63,accent);
         g.text(font,fit(hint,w),x,bottom,DIM);
         g.centeredText(font,(page+1)+" / "+Math.max(1,(entries.size()+per-1)/per),x+59,bottom+20,ICE);

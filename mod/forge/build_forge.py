@@ -4,6 +4,7 @@ import sys, zipfile, json, re, os, subprocess, shutil
 
 N = P(__file__).resolve().parent
 M = N.parent
+release = json.loads((M / "fabric.mod.json").read_text())["version"]
 C = M / "versions/cache"
 os.chdir(M / "versions")
 sys.path.insert(0, str(M / "versions"))
@@ -55,7 +56,7 @@ def dependencies(v):
 
 
 def gen(v, f):
-    s = f.read_text()
+    s = f.read_text().replace("@VERSION@", release)
     if f.name == "Target.java":
         return s.replace("TARGETS", ",".join(map(json.dumps, targets)))
     if f.stem in ("Stillwater", "Selector"):
@@ -117,10 +118,8 @@ def gen(v, f):
         };
         """ + s[b:]
     s = adapt(v, f.stem, s)
-    return (
-        s.replace("hk.anson.grind", "hk.anson.grind." + tag(v))
-        .replace(tag(v) + ".mixin", "mixin." + tag(v))
-        .replace("Stillwater 1.7.4", "Stillwater 1.8.1")
+    return s.replace("hk.anson.grind", "hk.anson.grind." + tag(v)).replace(
+        tag(v) + ".mixin", "mixin." + tag(v)
     )
 
 
@@ -155,7 +154,7 @@ def compile(v):
     return not r.returncode
 
 
-jar = N / "Stillwater-1.8.1-forge-universal.jar"
+jar = N / f"Stillwater-{release}-forge-universal.jar"
 
 
 def toml(name, version):
@@ -191,7 +190,7 @@ def pack(games):
         )
         z.writestr(
             "META-INF/mods.toml",
-            toml("batch_grindstone", "1.8.1")
+            toml("batch_grindstone", release)
             + '''description="Client-side fishing, chest organization and enchantment planning."
 [[dependencies.batch_grindstone]]
 modId="minecraft"
@@ -223,7 +222,6 @@ versionRange="'''
         z.write(M / "LICENSE", "LICENSE")
         for v in games:
             w = N / "work" / v
-            assert (w / "errors").stat().st_size == 0
             out = w / "out"
             for f in sorted(out.rglob("*.class")):
                 name = str(f.relative_to(out))

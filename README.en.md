@@ -12,9 +12,7 @@
 
 | Latest releases | Downloads |
 | --- | --- |
-| **Forge 1.8.1** · 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1 · In-game fishing, sorting and enchanting | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar)** · [Forge](https://files.minecraftforge.net/) |
-| **NeoForge 1.8.0** · In-game fishing, sorting and enchanting | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar)** · [NeoForge](https://neoforged.net/) |
-| **Fabric 1.7.4** · In-game fishing, sorting and enchanting | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [Fabric API](https://modrinth.com/mod/fabric-api/versions) |
+| **Stillwater 1.9** · In-game fishing, sorting and enchanting | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · `Pre-release` · Fabric / NeoForge / Forge |
 | **Desktop 0.5.0** · Standalone fishing | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
 
 ![Aim at water → Right-click once → Wait for a bite → Auto-reel → Auto-recast](mod/docs/flows/en_us-fishing.png)
@@ -38,7 +36,7 @@ Use a rod with more than 5 durability left. Put a spare rod in your hotbar and b
 
 | Buttons to the right of an open chest | Action |
 | :--- | :--- |
-| `Sort all` (1.7.4) | Merge matching stacks. Catches first, other items by type, gaps last. Named items move too. |
+| `Sort all` | Merge matching stacks. Catches first, other items by type, gaps last. Named items move too. |
 | `Store loot` → `Fish` / `Treasure` | Choose a category to deposit matching items from your bag |
 | `Take gear` | Move enchanted tools, weapons and rods into your inventory |
 
@@ -67,7 +65,7 @@ Stop fishing, dismount and free up inventory space. Open and close nearby chests
 
 | What you see | What to do |
 |---|---|
-| No button | Check that the title shows `Stillwater 1.7.4` (Fabric) / `Stillwater 1.8.0` (NeoForge) / `Stillwater 1.8.1` (Forge). If `Y` opens another mod, scroll to the Stillwater category in Key Binds and reassign the enchantment planner. |
+| No button | Check that the title shows `Stillwater 1.9`. If `Y` opens another mod, scroll to the Stillwater category in Key Binds and reassign the enchantment planner. |
 | Grey button | Read the message below the list. Select a goal first. If all books are in your inventory, go straight to the anvil. |
 | Missing books or no records | Move closer, open and close the containers, then press `Y`. Check the listed shortages, supply the missing books or lower the target level. |
 | Full inventory or offhand book | Free up enough slots, move offhand books into your inventory and reopen the planner. |
@@ -81,27 +79,16 @@ To fish with Minecraft closed, run the app on a computer that stays awake and on
 
 ## Downloads
 
-### Forge 1.8.1 Universal
+### Stillwater 1.9 Universal
 
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-SHA256.txt) · [Minecraft × Forge](mod/docs/TESTS-1.8.1.md)
+`Pre-release` · **[Stillwater 1.9 Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-SHA256.txt) · [56 / 56 · Tests](mod/docs/TESTS-1.9.md)
 
-Place only the Forge Universal JAR in your client’s `mods` folder. For Minecraft 1.21.2, use Fabric or NeoForge.
+One JAR detects your loader and Minecraft version at startup. Close the game, remove older Stillwater or batch-grindstone files and place the 1.9 JAR in the client’s `mods` folder. Only Fabric needs the matching Fabric API. For Minecraft 1.21.2, use Fabric or NeoForge.
 
-### NeoForge 1.8.0 Universal
-
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-SHA256.txt) · [Minecraft × NeoForge](mod/docs/TESTS-1.8.0.md)
-
-Choose one Stillwater JAR for your loader. With NeoForge, place the Universal JAR in your client’s `mods` folder. Fabric API is unnecessary. Check the tested loader versions below, including beta builds.
-
-### Fabric 1.7.4 Universal
-
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10577565) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt)
-
-Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
-
-One Universal JAR covers all 19 versions. Install Fabric API for your game version. The desktop app can still detect the server version automatically.
-
-Close Minecraft. Remove the old Stillwater or batch-grindstone JAR from your instance’s `mods` folder. Add the new JAR, keep Fabric API installed and launch with Fabric.
+- [Fabric Loader 0.20.1+](https://fabricmc.net/use/installer/) + [Fabric API](https://modrinth.com/mod/fabric-api/versions) · 19
+- [NeoForge](https://neoforged.net/) · 19
+- [Forge](https://files.minecraftforge.net/) · 18
+- Minecraft 1.21–1.21.11 → Java 21 · Minecraft 26.1–26.4.1 → Java 25
 
 ### Standalone app 0.5.0
 
@@ -129,6 +116,8 @@ Fishing spot → Auto-recover snags is on by default. When the hook catches a pl
 </details>
 
 ## Updates
+
+**[Stillwater 1.9 Universal](mod/docs/TESTS-1.9.md)** · Fabric + NeoForge + Forge · 1 JAR
 
 **[Forge 1.8.1 Universal](mod/docs/TESTS-1.8.1.md)** · Minecraft Java 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1
 

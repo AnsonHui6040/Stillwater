@@ -12,6 +12,6 @@ public final class Stillwater {
         if(!FMLLoader.getDist().isClient())return;
         String variant=Target.variant();
         Class.forName("hk.anson.grind."+variant+".ForgeEvents").getMethod("install",FMLJavaModLoadingContext.class).invoke(null,context);
-        System.out.println("Stillwater Forge 1.8.1 loaded "+variant);
+        System.out.println("Stillwater Forge @VERSION@ loaded "+variant);
     }
 }

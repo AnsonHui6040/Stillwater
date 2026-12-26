@@ -1,6 +1,6 @@
 # Stillwater for NeoForge
 
-Install only one Stillwater JAR in the client profile. Use the [tested NeoForge build](../docs/TESTS-1.8.0.md) for your Minecraft version. The NeoForge edition does not require Fabric API. Keep the server unchanged.
+Install only one Stillwater JAR in the client profile. Use the [tested NeoForge build](../docs/TESTS-1.9.md) for your Minecraft version. NeoForge does not require Fabric API. Keep the server unchanged.
 
 ## Build
 
@@ -10,7 +10,7 @@ Use Java 25, Python 3.11 or later, curl and the [shared build prerequisites](../
     python3 neoforge/build_neo.py
     python3 neoforge/verify_neo.py
 
-The first step prepares the named game classes, compiler and MixinExtras. The second reads the pinned NeoForge installer manifests, fetches the declared compile dependencies and verifies their checksums. It writes the Universal JAR in this directory. Only the project classes, resources, metadata and licence belong in the distribution.
+The first step prepares the named game classes, compiler and MixinExtras. The second reads the pinned NeoForge installer manifests, fetches the declared compile dependencies and verifies their checksums. It writes a loader-specific input in this directory. Run the [universal build](../README.md) for the single distribution JAR. Only the project classes, resources, metadata and licence belong in the distribution.
 
 ## Version selection
 

@@ -12,9 +12,7 @@
 
 | 最新の安定版 | ダウンロード |
 | --- | --- |
-| **Forge 1.8.1** · 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1 · ゲーム内の釣り・整理・エンチャント | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar)** · [Forge](https://files.minecraftforge.net/) |
-| **NeoForge 1.8.0** · ゲーム内の釣り・整理・エンチャント | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar)** · [NeoForge](https://neoforged.net/) |
-| **Fabric 1.7.4** · ゲーム内の釣り・整理・エンチャント | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [Fabric API](https://modrinth.com/mod/fabric-api/versions) |
+| **Stillwater 1.9** · ゲーム内の釣り・整理・エンチャント | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · `Pre-release` · Fabric / NeoForge / Forge |
 | **Desktop 0.5.0** · 釣り専用アプリ | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
 
 ![水面に竿を向ける → 右クリック 1 回 → アタリを待つ → 自動で巻き取る → 自動で投げ直す](mod/docs/flows/ja_jp-fishing.png)
@@ -38,7 +36,7 @@
 
 | チェスト画面の右側のボタン | 操作 |
 | :--- | :--- |
-| `全て整理` (1.7.4) | 同じ物をまとめ、釣果を先頭に、他は種類順に並べます。名付けた物も移動し、空きは末尾に集めます。 |
+| `全て整理` | 同じ物をまとめ、釣果を先頭に、他は種類順に並べます。名付けた物も移動し、空きは末尾に集めます。 |
 | `釣果を収納` → `魚` / `宝` | 種類を選び、手持ちの該当アイテムを収納 |
 | `装備を取る` | エンチャントされた道具、武器、竿を取り出す |
 
@@ -68,27 +66,16 @@
 
 ## ダウンロード
 
-### Forge 1.8.1 Universal
+### Stillwater 1.9 Universal
 
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-SHA256.txt) · [Minecraft × Forge](mod/docs/TESTS-1.8.1.md)
+`Pre-release` · **[Stillwater 1.9 Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-SHA256.txt) · [56 / 56 · Tests](mod/docs/TESTS-1.9.md)
 
-クライアントの `mods` フォルダーには Stillwater の Forge 版 JAR だけを入れてください。Minecraft 1.21.2 では Fabric または NeoForge を使用してください。
+1 つの JAR が起動時にローダーと Minecraft のバージョンを自動判別します。ゲームを終了し、古い Stillwater または batch-grindstone を削除してから、クライアントの `mods` フォルダーに 1.9 の JAR を入れてください。Fabric を使用する場合のみ、対応する Fabric API が必要です。Minecraft 1.21.2 では Fabric または NeoForge を使用してください。
 
-### NeoForge 1.8.0 Universal
-
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-SHA256.txt) · [Minecraft × NeoForge](mod/docs/TESTS-1.8.0.md)
-
-使用するローダーに合わせて Stillwater の JAR を一つだけ選択してください。NeoForge ではクライアントの `mods` フォルダーに共通 JAR を配置します。Fabric API は不要です。一部のバージョンでは NeoForge のベータ版を使用しています。
-
-### Fabric 1.7.4 Universal
-
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10577565) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt)
-
-Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
-
-19 バージョン共通の Universal JAR と、ゲームに対応する Fabric API を導入してください。アプリはサーバーのバージョンを自動で検出します。
-
-ゲームを終了し、使用中のプロファイルの `mods` から旧 Stillwater または batch-grindstone の JAR を外します。新しい JAR を入れ、Fabric API を残して Fabric で起動します。
+- [Fabric Loader 0.20.1+](https://fabricmc.net/use/installer/) + [Fabric API](https://modrinth.com/mod/fabric-api/versions) · 19
+- [NeoForge](https://neoforged.net/) · 19
+- [Forge](https://files.minecraftforge.net/) · 18
+- Minecraft 1.21–1.21.11 → Java 21 · Minecraft 26.1–26.4.1 → Java 25
 
 ### 単体アプリ 0.5.0
 
@@ -103,6 +90,8 @@ Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](ht
 ZIP 全体を展開し、環境に合ったファイルを実行します。自分の Microsoft アカウントでログインし、コードは共有しないでください。同じアカウントでゲームに入る前にアプリを切断します。
 
 ## 更新
+
+**[Stillwater 1.9 Universal](mod/docs/TESTS-1.9.md)** · Fabric + NeoForge + Forge · 1 JAR
 
 **[Forge 1.8.1 Universal](mod/docs/TESTS-1.8.1.md)** · Minecraft Java 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1
 

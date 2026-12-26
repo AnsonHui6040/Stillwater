@@ -1,6 +1,6 @@
 # Stillwater for Forge
 
-Install only one Stillwater JAR in the client profile. Use the [tested Forge build](../docs/TESTS-1.8.1.md) for your Minecraft version. The Forge edition does not require Fabric API. Keep the server unchanged. Forge is unavailable for Minecraft 1.21.2. Use Fabric or NeoForge for that version.
+Install only one Stillwater JAR in the client profile. Use the [tested Forge build](../docs/TESTS-1.9.md) for your Minecraft version. Forge does not require Fabric API. Keep the server unchanged. Forge is unavailable for Minecraft 1.21.2. Use Fabric or NeoForge for that version.
 
 ## Build
 
@@ -10,7 +10,7 @@ Use Java 25, Python 3.11 or later, curl and the [shared build prerequisites](../
     python3 forge/build_forge.py
     python3 forge/verify_forge.py
 
-The first step prepares the named game classes, compiler and MixinExtras. The second reads the pinned Forge installer manifests, fetches the declared compile dependencies and verifies their checksums. It writes the Universal JAR in this directory. Only the project classes, resources, metadata and licence belong in the distribution.
+The first step prepares the named game classes, compiler and MixinExtras. The second reads the pinned Forge installer manifests, fetches the declared compile dependencies and verifies their checksums. It writes a loader-specific input in this directory. Run the [universal build](../README.md) for the single distribution JAR. Only the project classes, resources, metadata and licence belong in the distribution.
 
 ## Version selection
 

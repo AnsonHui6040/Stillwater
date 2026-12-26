@@ -12,9 +12,7 @@
 
 | รุ่นเสถียรล่าสุด | ดาวน์โหลด |
 | --- | --- |
-| **Forge 1.8.1** · 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1 · ตกปลา จัดเก็บไอเทม และร่ายมนตร์ในเกม | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar)** · [Forge](https://files.minecraftforge.net/) |
-| **NeoForge 1.8.0** · ตกปลา จัดเก็บไอเทม และร่ายมนตร์ในเกม | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar)** · [NeoForge](https://neoforged.net/) |
-| **Fabric 1.7.4** · ตกปลา จัดเก็บไอเทม และร่ายมนตร์ในเกม | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [Fabric API](https://modrinth.com/mod/fabric-api/versions) |
+| **Stillwater 1.9** · ตกปลา จัดเก็บไอเทม และร่ายมนตร์ในเกม | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · `Pre-release` · Fabric / NeoForge / Forge |
 | **Desktop 0.5.0** · แอปตกปลาแยกต่างหาก | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
 
 ![เล็งเบ็ดไปที่น้ำ → คลิกขวาครั้งเดียว → รอปลากินเบ็ด → ดึงเบ็ดอัตโนมัติ → เหวี่ยงเบ็ดอีกครั้ง](mod/docs/flows/th_th-fishing.png)
@@ -38,7 +36,7 @@
 
 | ปุ่มด้านขวาเมื่อเปิดหีบ | การทำงาน |
 | :--- | :--- |
-| `จัดทั้งหมด` (1.7.4) | รวมกองที่เหมือนกัน เรียงของตกปลาก่อน แล้วจัดของอื่นตามชนิด ย้ายของที่ตั้งชื่อด้วยและเว้นช่องว่างไว้ท้ายสุด |
+| `จัดทั้งหมด` | รวมกองที่เหมือนกัน เรียงของตกปลาก่อน แล้วจัดของอื่นตามชนิด ย้ายของที่ตั้งชื่อด้วยและเว้นช่องว่างไว้ท้ายสุด |
 | `เก็บของ` → `ปลา` / `สมบัติ` | เลือกประเภทเพื่อฝากของที่ตรงกันจากกระเป๋า |
 | `รับอุปกรณ์` | หยิบเครื่องมือ อาวุธ และเบ็ดที่มีมนตร์เข้ากระเป๋า |
 
@@ -67,7 +65,7 @@
 
 | ปัญหา | วิธีแก้ |
 |---|---|
-| ไม่พบปุ่ม | ตรวจว่าชื่อหน้าจอแสดง `Stillwater 1.7.4` (Fabric) / `Stillwater 1.8.0` (NeoForge) / `Stillwater 1.8.1` (Forge) หากกด `Y` แล้วเปิดม็อดอื่น ให้เลื่อนไปที่หมวด Stillwater ในหน้าตั้งค่าปุ่มและเปลี่ยนปุ่มวางแผนมนตร์ |
+| ไม่พบปุ่ม | ตรวจว่าชื่อหน้าจอแสดง `Stillwater 1.9` หากกด `Y` แล้วเปิดม็อดอื่น ให้เลื่อนไปที่หมวด Stillwater ในหน้าตั้งค่าปุ่มและเปลี่ยนปุ่มวางแผนมนตร์ |
 | ปุ่มเป็นสีเทา | อ่านข้อความใต้รายการ เลือกเป้าหมายก่อน หากมีหนังสือครบในกระเป๋าแล้วให้ไปที่ทั่งได้เลย |
 | หนังสือไม่ครบหรือไม่มีข้อมูล | เข้าใกล้กล่อง เปิดแล้วปิดกล่อง จากนั้นกด `Y` ตรวจรายการที่ขาด หาหนังสือเพิ่มหรือลดระดับเป้าหมาย |
 | กระเป๋าเต็มหรือหนังสืออยู่ในมือรอง | เว้นช่องว่างให้พอ ย้ายหนังสือจากมือรองเข้ากระเป๋า แล้วเปิดหน้าวางแผนอีกครั้ง |
@@ -81,27 +79,16 @@
 
 ## ดาวน์โหลด
 
-### Forge 1.8.1 Universal
+### Stillwater 1.9 Universal
 
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-SHA256.txt) · [Minecraft × Forge](mod/docs/TESTS-1.8.1.md)
+`Pre-release` · **[Stillwater 1.9 Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-SHA256.txt) · [56 / 56 · Tests](mod/docs/TESTS-1.9.md)
 
-ติดตั้งเฉพาะไฟล์ Universal JAR ของ Stillwater สำหรับ Forge ในโฟลเดอร์ `mods` ของไคลเอนต์ สำหรับ Minecraft 1.21.2 ให้ใช้ Fabric หรือ NeoForge
+ไฟล์ JAR เดียวจะตรวจหาตัวโหลดและเวอร์ชัน Minecraft โดยอัตโนมัติเมื่อเริ่มเกม ปิดเกม นำ Stillwater หรือ batch-grindstone รุ่นเก่าออก แล้ววาง JAR รุ่น 1.9 ในโฟลเดอร์ `mods` ของไคลเอนต์ เฉพาะ Fabric เท่านั้นที่ต้องติดตั้ง Fabric API ให้ตรงกับเวอร์ชันเกม สำหรับ Minecraft 1.21.2 ให้ใช้ Fabric หรือ NeoForge
 
-### NeoForge 1.8.0 Universal
-
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-SHA256.txt) · [Minecraft × NeoForge](mod/docs/TESTS-1.8.0.md)
-
-เลือกไฟล์ Stillwater เพียงไฟล์เดียวให้ตรงกับตัวโหลด สำหรับ NeoForge ให้วางไฟล์ Universal JAR ในโฟลเดอร์ `mods` ของไคลเอนต์ โดยไม่ต้องติดตั้ง Fabric API บางเวอร์ชันทดสอบกับ NeoForge รุ่นเบตา
-
-### Fabric 1.7.4 Universal
-
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10577565) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt)
-
-Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
-
-ทั้ง 19 เวอร์ชันใช้ไฟล์ Universal JAR เดียวกัน ติดตั้ง Fabric API ให้ตรงกับเกม แอปตรวจหาเวอร์ชันเซิร์ฟเวอร์โดยอัตโนมัติ
-
-ปิดเกม นำไฟล์ JAR รุ่นเก่าของ Stillwater หรือ batch-grindstone ออกจากโฟลเดอร์ `mods` ของโปรไฟล์ที่ใช้ ใส่ไฟล์ใหม่ เก็บ Fabric API ไว้ แล้วเปิดเกมด้วย Fabric
+- [Fabric Loader 0.20.1+](https://fabricmc.net/use/installer/) + [Fabric API](https://modrinth.com/mod/fabric-api/versions) · 19
+- [NeoForge](https://neoforged.net/) · 19
+- [Forge](https://files.minecraftforge.net/) · 18
+- Minecraft 1.21–1.21.11 → Java 21 · Minecraft 26.1–26.4.1 → Java 25
 
 ### แอปแยก 0.5.0
 
@@ -129,6 +116,8 @@ Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](ht
 </details>
 
 ## อัปเดต
+
+**[Stillwater 1.9 Universal](mod/docs/TESTS-1.9.md)** · Fabric + NeoForge + Forge · 1 JAR
 
 **[Forge 1.8.1 Universal](mod/docs/TESTS-1.8.1.md)** · Minecraft Java 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1
 

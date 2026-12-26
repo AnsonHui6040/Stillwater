@@ -12,9 +12,7 @@
 
 | 최신 정식 버전 | 다운로드 |
 | --- | --- |
-| **Forge 1.8.1** · 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1 · 게임 내 낚시, 정리 및 마법 부여 | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar)** · [Forge](https://files.minecraftforge.net/) |
-| **NeoForge 1.8.0** · 게임 내 낚시, 정리 및 마법 부여 | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar)** · [NeoForge](https://neoforged.net/) |
-| **Fabric 1.7.4** · 게임 내 낚시, 정리 및 마법 부여 | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [Fabric API](https://modrinth.com/mod/fabric-api/versions) |
+| **Stillwater 1.9** · 게임 내 낚시, 정리 및 마법 부여 | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · `Pre-release` · Fabric / NeoForge / Forge |
 | **Desktop 0.5.0** · 독립형 낚시 앱 | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
 
 ![수면을 조준 → 한 번 우클릭 → 입질 대기 → 자동으로 감기 → 다시 던지기](mod/docs/flows/ko_kr-fishing.png)
@@ -38,7 +36,7 @@
 
 | 상자를 열면 오른쪽에 있는 버튼 | 동작 |
 | :--- | :--- |
-| `전체 정리` (1.7.4) | 같은 물품을 합치고 낚시품부터 종류별로 정리합니다. 이름을 붙인 물품도 옮기며 빈칸은 뒤로 보냅니다. |
+| `전체 정리` | 같은 물품을 합치고 낚시품부터 종류별로 정리합니다. 이름을 붙인 물품도 옮기며 빈칸은 뒤로 보냅니다. |
 | `어획물 보관` → `물고기` / `보물` | 종류를 골라 가방에 있는 같은 종류의 아이템 보관 |
 | `장비 꺼내기` | 마법이 부여된 도구와 무기, 낚싯대를 가방으로 가져오기 |
 
@@ -68,27 +66,16 @@
 
 ## 다운로드
 
-### Forge 1.8.1 Universal
+### Stillwater 1.9 Universal
 
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-SHA256.txt) · [Minecraft × Forge](mod/docs/TESTS-1.8.1.md)
+`Pre-release` · **[Stillwater 1.9 Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-SHA256.txt) · [56 / 56 · Tests](mod/docs/TESTS-1.9.md)
 
-클라이언트의 `mods` 폴더에는 Stillwater의 Forge용 통합 JAR 하나만 설치하세요. Minecraft 1.21.2에서는 Fabric 또는 NeoForge를 사용하세요.
+하나의 JAR이 시작 시 로더와 Minecraft 버전을 자동으로 감지합니다. 게임을 종료하고 기존 Stillwater 또는 batch-grindstone을 제거한 뒤 클라이언트의 `mods` 폴더에 1.9 JAR을 넣으세요. Fabric을 사용할 때만 해당 버전의 Fabric API가 필요합니다. Minecraft 1.21.2에서는 Fabric 또는 NeoForge를 사용하세요.
 
-### NeoForge 1.8.0 Universal
-
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-SHA256.txt) · [Minecraft × NeoForge](mod/docs/TESTS-1.8.0.md)
-
-사용하는 로더에 맞는 Stillwater JAR 하나만 설치하세요. NeoForge에서는 클라이언트의 `mods` 폴더에 범용 JAR을 넣으세요. Fabric API는 필요하지 않습니다. 일부 버전은 NeoForge 베타 빌드로 테스트했습니다.
-
-### Fabric 1.7.4 Universal
-
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10577565) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt)
-
-Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
-
-19개 버전에서 같은 Universal JAR을 사용합니다. 게임 버전에 맞는 Fabric API를 설치하세요. 앱은 서버 버전을 자동 감지합니다.
-
-게임을 종료하고 해당 프로필의 `mods` 폴더에서 이전 Stillwater 또는 batch-grindstone JAR을 제거하세요. 새 JAR을 넣고 Fabric API를 유지한 채 Fabric으로 시작하세요.
+- [Fabric Loader 0.20.1+](https://fabricmc.net/use/installer/) + [Fabric API](https://modrinth.com/mod/fabric-api/versions) · 19
+- [NeoForge](https://neoforged.net/) · 19
+- [Forge](https://files.minecraftforge.net/) · 18
+- Minecraft 1.21–1.21.11 → Java 21 · Minecraft 26.1–26.4.1 → Java 25
 
 ### 독립 실행 앱 0.5.0
 
@@ -103,6 +90,8 @@ Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](ht
 ZIP 전체를 풀고 운영 체제에 맞는 파일을 실행하세요. 본인의 Microsoft 계정으로 로그인하고 코드는 공유하지 마세요. 같은 계정으로 게임에 접속하기 전에는 앱 연결을 끊으세요.
 
 ## 업데이트
+
+**[Stillwater 1.9 Universal](mod/docs/TESTS-1.9.md)** · Fabric + NeoForge + Forge · 1 JAR
 
 **[Forge 1.8.1 Universal](mod/docs/TESTS-1.8.1.md)** · Minecraft Java 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1
 

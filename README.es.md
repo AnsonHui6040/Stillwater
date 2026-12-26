@@ -12,9 +12,7 @@
 
 | Versiones estables | Descargas |
 | --- | --- |
-| **Forge 1.8.1** · 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1 · Pesca, organización y encantamientos en el juego | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar)** · [Forge](https://files.minecraftforge.net/) |
-| **NeoForge 1.8.0** · Pesca, organización y encantamientos en el juego | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar)** · [NeoForge](https://neoforged.net/) |
-| **Fabric 1.7.4** · Pesca, organización y encantamientos en el juego | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar)** · [Fabric API](https://modrinth.com/mod/fabric-api/versions) |
+| **Stillwater 1.9** · Pesca, organización y encantamientos en el juego | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · `Pre-release` · Fabric / NeoForge / Forge |
 | **Desktop 0.5.0** · Pesca independiente | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
 
 ![Apunta al agua → Un clic derecho → Espera el pique → Recogida automática → Lanzar de nuevo](mod/docs/flows/es_es-fishing.png)
@@ -38,7 +36,7 @@ Usa una caña con más de 5 puntos de durabilidad. Pon otra en la barra rápida 
 
 | Botones a la derecha del cofre | Acción |
 | :--- | :--- |
-| `Ordenar todo` (1.7.4) | Combina pilas iguales. Primero la pesca, después el resto por tipo y al final los huecos. Mueve también objetos con nombre. |
+| `Ordenar todo` | Combina pilas iguales. Primero la pesca, después el resto por tipo y al final los huecos. Mueve también objetos con nombre. |
 | `Guardar` → `Peces` / `Tesoros` | Elige una categoría y guarda los objetos correspondientes del inventario |
 | `Sacar equipo` | Recoge herramientas, armas y cañas encantadas |
 
@@ -68,27 +66,16 @@ Para pescar con Minecraft cerrado, deja el ordenador encendido y conectado a Int
 
 ## Descargas
 
-### Forge 1.8.1 Universal
+### Stillwater 1.9 Universal
 
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-SHA256.txt) · [Minecraft × Forge](mod/docs/TESTS-1.8.1.md)
+`Pre-release` · **[Stillwater 1.9 Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-SHA256.txt) · [56 / 56 · Tests](mod/docs/TESTS-1.9.md)
 
-Instala solo el JAR universal de Stillwater para Forge en la carpeta `mods` del cliente. Para Minecraft 1.21.2, usa Fabric o NeoForge.
+Un único JAR detecta el cargador y la versión de Minecraft al iniciar el juego. Cierra el juego, elimina las versiones anteriores de Stillwater o batch-grindstone y coloca el JAR 1.9 en la carpeta `mods` del cliente. Solo Fabric necesita la versión correspondiente de Fabric API. Para Minecraft 1.21.2, usa Fabric o NeoForge.
 
-### NeoForge 1.8.0 Universal
-
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-SHA256.txt) · [Minecraft × NeoForge](mod/docs/TESTS-1.8.0.md)
-
-Elige un solo JAR de Stillwater según tu cargador. Con NeoForge, coloca el JAR universal en la carpeta `mods` del cliente. No requiere Fabric API. Algunas versiones de NeoForge son beta.
-
-### Fabric 1.7.4 Universal
-
-[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10577565) · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-SHA256.txt)
-
-Minecraft Java **1.21–26.4.1** · Fabric Loader **0.20.1+** · [Fabric API](https://modrinth.com/mod/fabric-api/versions)
-
-Un único JAR Universal cubre las 19 versiones. Instala la Fabric API de tu versión de Minecraft. La aplicación detecta la versión del servidor automáticamente.
-
-Cierra Minecraft. Retira el JAR anterior de Stillwater o batch-grindstone de la carpeta `mods` de tu perfil, añade el nuevo, conserva Fabric API e inicia el juego con Fabric.
+- [Fabric Loader 0.20.1+](https://fabricmc.net/use/installer/) + [Fabric API](https://modrinth.com/mod/fabric-api/versions) · 19
+- [NeoForge](https://neoforged.net/) · 19
+- [Forge](https://files.minecraftforge.net/) · 18
+- Minecraft 1.21–1.21.11 → Java 21 · Minecraft 26.1–26.4.1 → Java 25
 
 ### Aplicación independiente 0.5.0
 
@@ -103,6 +90,8 @@ Cierra Minecraft. Retira el JAR anterior de Stillwater o batch-grindstone de la 
 Extrae el ZIP completo y ejecuta el archivo de tu sistema. Inicia sesión con tu cuenta de Microsoft y no compartas el código. Desconecta la aplicación antes de entrar en Minecraft con la misma cuenta.
 
 ## Actualizaciones
+
+**[Stillwater 1.9 Universal](mod/docs/TESTS-1.9.md)** · Fabric + NeoForge + Forge · 1 JAR
 
 **[Forge 1.8.1 Universal](mod/docs/TESTS-1.8.1.md)** · Minecraft Java 1.21 · 1.21.1 · 1.21.3–1.21.11 · 26.1–26.4.1
 

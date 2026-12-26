@@ -2,7 +2,43 @@
 
 [繁體中文](README.md) · [English](README.en.md) · [所有版本與更新記錄 / Release history](https://github.com/AnsonHui6040/Stillwater/releases)
 
-**請按載入器選擇一個 JAR，切勿同時安裝多個版本。** Choose one JAR for your loader. Desktop downloads are listed separately below.
+## Stillwater 1.9 Universal · Fabric / NeoForge / Forge
+
+`Pre-release` · **[Stillwater 1.9 Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-SHA256.txt) · [56 / 56 · Tests](mod/docs/TESTS-1.9.md) · [附魔書 Wiki / Book guide](mod/docs/BOOKS.md)
+
+三款載入器共用一個檔案。關閉遊戲，移除舊版 Stillwater 或 batch-grindstone，將 1.9 JAR 放入客戶端的 `mods` 資料夾。啟動時會自動識別載入器及遊戲版本。只有 Fabric 需要安裝與遊戲版本相符的 Fabric API。Minecraft 1.21.2 請使用 Fabric 或 NeoForge。
+
+One JAR detects your loader and Minecraft version at startup. Close the game, remove older Stillwater or batch-grindstone files and place the 1.9 JAR in the client’s `mods` folder. Only Fabric needs the matching Fabric API. For Minecraft 1.21.2, use Fabric or NeoForge.
+
+- [Fabric Loader 0.20.1+](https://fabricmc.net/use/installer/) + [Fabric API](https://modrinth.com/mod/fabric-api/versions) · 19
+- [NeoForge](https://neoforged.net/) · 19
+- [Forge](https://files.minecraftforge.net/) · 18
+- Minecraft 1.21–1.21.11 → Java 21 · Minecraft 26.1–26.4.1 → Java 25
+
+[各載入器獨立版本 / Loader-specific downloads](#loader-downloads)
+
+## Desktop 0.5.0
+
+獨立桌面版只提供釣魚功能，無須安裝 Fabric。請完整解壓縮 ZIP，然後執行啟動檔案。
+
+For standalone fishing, extract the entire ZIP and run the launcher. The desktop app runs independently of either mod loader.
+
+| 系統 / Platform | 下載 / Download | 啟動檔案 / Launcher |
+| --- | --- | --- |
+| Windows x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) | `Stillwater.exe` |
+| macOS Apple silicon | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) | `Stillwater.command` |
+| Linux x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) | `./Stillwater.sh` |
+
+[SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-SHA256.txt) · [Release notes](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.5.0)
+
+`.swupdate` 僅供桌面版更新使用。首次安裝請選擇上方的 ZIP。GitHub 的 Source code 壓縮檔僅供開發用途。
+
+Use `.swupdate` only for an existing desktop installation. GitHub’s source archives are for developers.
+
+<a id="loader-downloads"></a>
+
+<details>
+<summary>各載入器獨立版本 / Loader-specific downloads</summary>
 
 ## Forge 1.8.1 Universal
 
@@ -34,23 +70,7 @@ For in-game fishing, sorting, enchantment planning and book retrieval, install o
 - **Fabric Loader 0.20.1+** · [Fabric API 需與遊戲版本相符 / Match your Minecraft version](https://modrinth.com/mod/fabric-api/versions)
 - [附魔書 Wiki](mod/docs/BOOKS.md) · [多人測試 / Multiplayer tests](mod/docs/TESTS-1.7.4.md) · [Release notes](https://github.com/AnsonHui6040/Stillwater/releases/tag/mod-v1.7.4)
 
-## Desktop 0.5.0
-
-獨立桌面版只提供釣魚功能，無須安裝 Fabric。請完整解壓縮 ZIP，然後執行啟動檔案。
-
-For standalone fishing, extract the entire ZIP and run the launcher. The desktop app runs independently of either mod loader.
-
-| 系統 / Platform | 下載 / Download | 啟動檔案 / Launcher |
-| --- | --- | --- |
-| Windows x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) | `Stillwater.exe` |
-| macOS Apple silicon | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) | `Stillwater.command` |
-| Linux x64 | [ZIP](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) | `./Stillwater.sh` |
-
-[SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-SHA256.txt) · [Release notes](https://github.com/AnsonHui6040/Stillwater/releases/tag/v0.5.0)
-
-`.swupdate` 僅供桌面版更新使用。首次安裝請選擇上方的 ZIP。GitHub 的 Source code 壓縮檔僅供開發用途。
-
-Use `.swupdate` only for an existing desktop installation. GitHub’s source archives are for developers.
+</details>
 
 <details>
 <summary>歷史下載 · Fabric 1.7.3 · 19 個分版 / Previous builds</summary>

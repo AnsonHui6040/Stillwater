@@ -8,7 +8,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent
 targets = json.loads((root / "targets.json").read_text())
 games = json.loads((root.parent / "versions/targets.json").read_text())
-version = "1.8.1"
+version = json.loads((root.parent / "fabric.mod.json").read_text())["version"]
 artifact = root / f"Stillwater-{version}-forge-universal.jar"
 
 

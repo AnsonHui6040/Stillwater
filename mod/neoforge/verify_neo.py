@@ -8,7 +8,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent
 targets = json.loads((root / "targets.json").read_text())
 games = json.loads((root.parent / "versions/targets.json").read_text())
-version = "1.8.0"
+version = json.loads((root.parent / "fabric.mod.json").read_text())["version"]
 artifact = root / f"Stillwater-{version}-neoforge-universal.jar"
 
 
@@ -59,7 +59,8 @@ with zipfile.ZipFile(artifact) as archive:
             "NeoEvents",
         ):
             require(
-                f"hk/anson/grind/{variant}/{cls}.class" in names, f"{v} missing {cls}"
+                f"hk/anson/neo/grind/{variant}/{cls}.class" in names,
+                f"{v} missing {cls}",
             )
         for cls in (
             "BatchHookAccessor",
@@ -69,7 +70,7 @@ with zipfile.ZipFile(artifact) as archive:
             "BatchXPlusMixin",
         ):
             require(
-                f"hk/anson/grind/mixin/{variant}/{cls}.class" in names,
+                f"hk/anson/neo/grind/mixin/{variant}/{cls}.class" in names,
                 f"{v} missing {cls}",
             )
         for path in out.rglob("*.class"):

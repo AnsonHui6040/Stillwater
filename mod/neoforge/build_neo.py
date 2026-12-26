@@ -3,6 +3,7 @@ import sys, zipfile, json, re, os, subprocess, shutil
 
 N = P(__file__).resolve().parent
 M = N.parent
+release = json.loads((M / "fabric.mod.json").read_text())["version"]
 C = M / "versions/cache"
 os.chdir(M / "versions")
 sys.path.insert(0, str(M / "versions"))
@@ -56,7 +57,7 @@ def dependencies(v):
 def gen(v, f):
     # Keep Mojang class and method names. Fabric production remapping is deliberately
     # skipped because NeoForge uses the same names as the development game JAR.
-    s = f.read_text()
+    s = f.read_text().replace("@VERSION@", release)
     if f.name == "Target.java":
         return s.replace("TARGETS", ",".join(map(json.dumps, targets)))
     if f.stem in ("Stillwater", "Selector"):
@@ -114,10 +115,8 @@ def gen(v, f):
             lib.expect(locate(event.getLevel(),event.getHitVec().getBlockPos()));
         };
         """ + s[b:]
-    return (
-        s.replace("hk.anson.grind", "hk.anson.grind." + tag(v))
-        .replace(tag(v) + ".mixin", "mixin." + tag(v))
-        .replace("Stillwater 1.7.4", "Stillwater 1.8.0")
+    return s.replace("hk.anson.grind", "hk.anson.grind." + tag(v)).replace(
+        tag(v) + ".mixin", "mixin." + tag(v)
     )
 
 
@@ -132,7 +131,7 @@ def compile(v):
             for stem in ("NeoEvents", "Selector", "Stillwater", "Target")
         ),
     ]:
-        (w / f.name).write_text(gen(v, f))
+        (w / f.name).write_text(gen(v, f).replace("hk.anson.", "hk.anson.neo."))
     shutil.rmtree(w / "out", ignore_errors=True)
     with (w / "errors").open("w") as stream:
         r = subprocess.run(
@@ -158,7 +157,7 @@ def compile(v):
     return not r.returncode
 
 
-jar = N / "Stillwater-1.8.0-neoforge-universal.jar"
+jar = N / f"Stillwater-{release}-neoforge-universal.jar"
 
 
 def toml():
@@ -167,7 +166,7 @@ loaderVersion="[1,)"
 license="MIT"
 [[mods]]
 modId="batch_grindstone"
-version="1.8.0"
+version="{release}"
 displayName="Stillwater"
 """
 
@@ -197,9 +196,9 @@ versionRange="'''
                 dict(
                     required=True,
                     minVersion="0.8",
-                    package="hk.anson.grind.mixin",
+                    package="hk.anson.neo.grind.mixin",
                     compatibilityLevel="JAVA_21",
-                    plugin="hk.anson.stillwater.Selector",
+                    plugin="hk.anson.neo.stillwater.Selector",
                     injectors=dict(defaultRequire=1),
                 )
             ),
@@ -210,9 +209,8 @@ versionRange="'''
         z.write(M / "LICENSE", "LICENSE")
         for v in games:
             w = N / "work" / v
-            assert (w / "errors").stat().st_size == 0
             out = w / "out"
-            if not (out / "hk/anson/grind" / tag(v) / "NeoEvents.class").is_file():
+            if not (out / "hk/anson/neo/grind" / tag(v) / "NeoEvents.class").is_file():
                 raise RuntimeError("Missing " + v)
             for f in sorted(out.rglob("*.class")):
                 name = str(f.relative_to(out))

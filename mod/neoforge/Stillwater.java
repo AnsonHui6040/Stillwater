@@ -8,6 +8,6 @@ public final class Stillwater {
     public Stillwater(IEventBus bus) throws ReflectiveOperationException {
         String variant=Target.variant();
         Class.forName("hk.anson.grind."+variant+".NeoEvents").getMethod("install",IEventBus.class).invoke(null,bus);
-        System.out.println("Stillwater NeoForge 1.8.0 loaded "+variant);
+        System.out.println("Stillwater NeoForge @VERSION@ loaded "+variant);
     }
 }

@@ -10,10 +10,12 @@
 
 **Stillwater is an auto-fishing mod for Minecraft Java.** Aim your rod at the water and right-click once. When a fish bites, Stillwater reels it in and casts again. You can release the mouse straight away. No extra key press is needed.
 
-| Latest releases | Downloads |
+| GitHub · Latest stable releases | Downloads |
 | --- | --- |
-| **Stillwater 1.9** · In-game fishing, sorting and enchanting | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · `Pre-release` · Fabric / NeoForge / Forge |
+| **Universal JAR** · In-game fishing, sorting and enchanting | [Forge 1.8.1](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar) (1.21.2 ✗) · [NeoForge 1.8.0](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [Fabric 1.7.4](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) |
 | **Desktop 0.5.0** · Standalone fishing | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
+
+`Pre-release` · **[Stillwater 1.9 Universal](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · Fabric / NeoForge / Forge · [CurseForge Beta](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10618602)
 
 ![Aim at water → Right-click once → Wait for a bite → Auto-reel → Auto-recast](mod/docs/flows/en_us-fishing.png)
 

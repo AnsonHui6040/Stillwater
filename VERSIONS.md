@@ -2,9 +2,21 @@
 
 [繁體中文](README.md) · [English](README.en.md) · [所有版本與更新記錄 / Release history](https://github.com/AnsonHui6040/Stillwater/releases)
 
+## GitHub 正式版 · Stable releases
+
+| Minecraft Java | Universal JAR | CurseForge |
+| --- | --- | --- |
+| 1.21–26.4.1 · 19 | [Fabric 1.7.4](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) | [Release · 主檔 / Main file](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10577565) |
+| 1.21–26.4.1 · 19 | [NeoForge 1.8.0](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) | [Beta](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10601133) |
+| 1.21、1.21.1、1.21.3–1.21.11、26.1–26.4.1 · 18 | [Forge 1.8.1](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar) | [Beta](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10603668) |
+
+請只安裝一個與載入器相符的 JAR。只有 Fabric 需要另裝 [Fabric API](https://modrinth.com/mod/fabric-api/versions)。Minecraft 1.21.2 請使用 Fabric 或 NeoForge。
+
+Install one JAR for your loader. Only Fabric requires Fabric API. Use Fabric or NeoForge for Minecraft 1.21.2.
+
 ## Stillwater 1.9 Universal · Fabric / NeoForge / Forge
 
-`Pre-release` · **[Stillwater 1.9 Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-SHA256.txt) · [56 / 56 · Tests](mod/docs/TESTS-1.9.md) · [附魔書 Wiki / Book guide](mod/docs/BOOKS.md)
+`Pre-release` · [CurseForge Beta](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10618602) · **[Stillwater 1.9 Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · [SHA-256](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-SHA256.txt) · [56 / 56 · Tests](mod/docs/TESTS-1.9.md) · [附魔書 Wiki / Book guide](mod/docs/BOOKS.md)
 
 三款載入器共用一個檔案。關閉遊戲，移除舊版 Stillwater 或 batch-grindstone，將 1.9 JAR 放入客戶端的 `mods` 資料夾。啟動時會自動識別載入器及遊戲版本。只有 Fabric 需要安裝與遊戲版本相符的 Fabric API。Minecraft 1.21.2 請使用 Fabric 或 NeoForge。
 

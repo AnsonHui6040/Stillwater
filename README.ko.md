@@ -10,10 +10,12 @@
 
 **Stillwater는 마인크래프트 자바 에디션용 자동 낚시 모드입니다.** 낚싯대를 들고 수면을 향해 한 번 우클릭하세요. 물고기가 물면 자동으로 감고 다시 던집니다. 계속 누르거나 J를 따로 누를 필요가 없습니다.
 
-| 최신 정식 버전 | 다운로드 |
+| GitHub · 최신 정식 버전 | 다운로드 |
 | --- | --- |
-| **Stillwater 1.9** · 게임 내 낚시, 정리 및 마법 부여 | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · `Pre-release` · Fabric / NeoForge / Forge |
+| **Universal JAR** · 게임 내 낚시, 정리 및 마법 부여 | [Forge 1.8.1](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar) (1.21.2 ✗) · [NeoForge 1.8.0](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [Fabric 1.7.4](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) |
 | **Desktop 0.5.0** · 독립형 낚시 앱 | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
+
+`Pre-release` · **[Stillwater 1.9 Universal](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · Fabric / NeoForge / Forge · [CurseForge Beta](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10618602)
 
 ![수면을 조준 → 한 번 우클릭 → 입질 대기 → 자동으로 감기 → 다시 던지기](mod/docs/flows/ko_kr-fishing.png)
 

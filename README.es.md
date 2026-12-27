@@ -10,10 +10,12 @@
 
 **Stillwater automatiza la pesca en Minecraft Java.** Apunta la caña al agua y haz clic derecho una vez. Cuando pique un pez, el mod recogerá el sedal y volverá a lanzar la caña. Puedes soltar el botón sin pulsar J después.
 
-| Versiones estables | Descargas |
+| GitHub · Versiones estables | Descargas |
 | --- | --- |
-| **Stillwater 1.9** · Pesca, organización y encantamientos en el juego | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · `Pre-release` · Fabric / NeoForge / Forge |
+| **Universal JAR** · Pesca, organización y encantamientos en el juego | [Forge 1.8.1](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar) (1.21.2 ✗) · [NeoForge 1.8.0](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [Fabric 1.7.4](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) |
 | **Desktop 0.5.0** · Pesca independiente | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
+
+`Pre-release` · **[Stillwater 1.9 Universal](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · Fabric / NeoForge / Forge · [CurseForge Beta](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10618602)
 
 ![Apunta al agua → Un clic derecho → Espera el pique → Recogida automática → Lanzar de nuevo](mod/docs/flows/es_es-fishing.png)
 

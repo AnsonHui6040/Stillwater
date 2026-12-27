@@ -10,10 +10,12 @@
 
 **Stillwater เป็นม็อดตกปลาอัตโนมัติสำหรับ Minecraft Java** ถือเบ็ดเล็งไปที่น้ำแล้วคลิกขวาครั้งเดียว เมื่อปลากินเบ็ด ม็อดจะดึงเบ็ดและเหวี่ยงใหม่เอง ไม่ต้องกดเมาส์ค้างหรือกด J ซ้ำ
 
-| รุ่นเสถียรล่าสุด | ดาวน์โหลด |
+| GitHub · รุ่นเสถียรล่าสุด | ดาวน์โหลด |
 | --- | --- |
-| **Stillwater 1.9** · ตกปลา จัดเก็บไอเทม และร่ายมนตร์ในเกม | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · `Pre-release` · Fabric / NeoForge / Forge |
+| **Universal JAR** · ตกปลา จัดเก็บไอเทม และร่ายมนตร์ในเกม | [Forge 1.8.1](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar) (1.21.2 ✗) · [NeoForge 1.8.0](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [Fabric 1.7.4](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) |
 | **Desktop 0.5.0** · แอปตกปลาแยกต่างหาก | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
+
+`Pre-release` · **[Stillwater 1.9 Universal](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · Fabric / NeoForge / Forge · [CurseForge Beta](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10618602)
 
 ![เล็งเบ็ดไปที่น้ำ → คลิกขวาครั้งเดียว → รอปลากินเบ็ด → ดึงเบ็ดอัตโนมัติ → เหวี่ยงเบ็ดอีกครั้ง](mod/docs/flows/th_th-fishing.png)
 

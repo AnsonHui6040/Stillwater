@@ -10,10 +10,12 @@
 
 **Stillwater は Minecraft Java 版の自動釣り Mod です。** 水面に竿を向けて右クリックするだけで、魚が食いつくたびに巻き取って投げ直します。マウスの長押しも J の追加操作も不要です。
 
-| 最新の安定版 | ダウンロード |
+| GitHub · 最新の安定版 | ダウンロード |
 | --- | --- |
-| **Stillwater 1.9** · ゲーム内の釣り・整理・エンチャント | **[Universal JAR](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · `Pre-release` · Fabric / NeoForge / Forge |
+| **Universal JAR** · ゲーム内の釣り・整理・エンチャント | [Forge 1.8.1](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.1/Stillwater-1.8.1-forge-universal.jar) (1.21.2 ✗) · [NeoForge 1.8.0](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.8.0/Stillwater-1.8.0-neoforge-universal.jar) · [Fabric 1.7.4](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.7.4/Stillwater-1.7.4-fabric-universal.jar) |
 | **Desktop 0.5.0** · 釣り専用アプリ | [Windows x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Windows-x64.zip) · [macOS Apple silicon](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-macOS-arm64.zip) · [Linux x64](https://github.com/AnsonHui6040/Stillwater/releases/download/v0.5.0/Stillwater-0.5.0-Linux-x64.zip) |
+
+`Pre-release` · **[Stillwater 1.9 Universal](https://github.com/AnsonHui6040/Stillwater/releases/download/mod-v1.9.0/Stillwater-1.9-universal.jar)** · Fabric / NeoForge / Forge · [CurseForge Beta](https://www.curseforge.com/minecraft/mc-mods/stillwater-fishing-enchanting/files/10618602)
 
 ![水面に竿を向ける → 右クリック 1 回 → アタリを待つ → 自動で巻き取る → 自動で投げ直す](mod/docs/flows/ja_jp-fishing.png)
 
